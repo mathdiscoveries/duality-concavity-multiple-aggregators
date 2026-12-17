@@ -1,0 +1,738 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsAdmissibleTriple",
+      "type": "ℝ × ℝ × ℝ → Prop",
+      "value": "fun (t : ℝ × ℝ × ℝ) => 0 < t.1 ∧ 0 ≤ t.2.1 ∧ 0 < t.2.2"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsConcaveOnPos",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ∀ (θ : ℝ) (u v : Fin n → ℝ),\n    0 ≤ θ →\n      θ ≤ 1 →\n        DualityConcavityMultipleAggregators.IsPosVec u →\n          DualityConcavityMultipleAggregators.IsPosVec v →\n            θ * ψ u + (1 - θ) * ψ v ≤ ψ fun (i : Fin n) => θ * u i + (1 - θ) * v i"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsConcaveYieldAggregator",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  DualityConcavityMultipleAggregators.IsYieldAggregator ψ ∧ DualityConcavityMultipleAggregators.IsConcaveOnPos ψ"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsMonotoneOnPos",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ∀ (y z : Fin n → ℝ),\n    DualityConcavityMultipleAggregators.IsPosVec y →\n      DualityConcavityMultipleAggregators.IsPosVec z → (∀ (i : Fin n), y i ≤ z i) → ψ y ≤ ψ z"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsNonnegVec",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (y : Fin n → ℝ) => ∀ (i : Fin n), 0 ≤ y i"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsNormalized",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) => ψ (DualityConcavityMultipleAggregators.onesVec n) = 1"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsPosHomog",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ∀ (c : ℝ) (y : Fin n → ℝ),\n    0 < c → DualityConcavityMultipleAggregators.IsPosVec y → (ψ fun (i : Fin n) => c * y i) = c * ψ y"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsPosMap",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) => ∀ (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → 0 < ψ y"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsPosPairVec",
+      "type": "{n : ℕ} → (Fin n → ℝ × ℝ) → Prop",
+      "value": "fun {n : ℕ} (xs : Fin n → ℝ × ℝ) => ∀ (i : Fin n), 0 < (xs i).1 ∧ 0 < (xs i).2"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsPosVec",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (y : Fin n → ℝ) => ∀ (i : Fin n), 0 < y i"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsProbSimplex",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (w : Fin n → ℝ) => (∀ (j : Fin n), 0 ≤ w j) ∧ ∑ j : Fin n, w j = 1"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ∀ (y z : Fin n → ℝ),\n    DualityConcavityMultipleAggregators.IsPosVec y →\n      DualityConcavityMultipleAggregators.IsPosVec z →\n        (∀ (i : Fin n), y i ≤ z i) → (∃ (i : Fin n), y i < z i) → ψ y < ψ z"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsSuperadditiveOnPos",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ∀ (u v : Fin n → ℝ),\n    DualityConcavityMultipleAggregators.IsPosVec u →\n      DualityConcavityMultipleAggregators.IsPosVec v → ψ u + ψ v ≤ ψ fun (i : Fin n) => u i + v i"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsSymmetric",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ∀ (π : Equiv.Perm (Fin n)) (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → ψ (y ∘ ⇑π) = ψ y",
+      "value_typed": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ∀ (π : Equiv.Perm (Fin n)) (y : Fin n → ℝ),\n    DualityConcavityMultipleAggregators.IsPosVec y → ψ (y ∘ (⇑π : Fin n → Fin n)) = ψ y"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.IsYieldAggregator",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  DualityConcavityMultipleAggregators.IsPosMap ψ ∧\n    DualityConcavityMultipleAggregators.IsSymmetric ψ ∧\n      DualityConcavityMultipleAggregators.IsPosHomog ψ ∧\n        DualityConcavityMultipleAggregators.IsMonotoneOnPos ψ ∧ DualityConcavityMultipleAggregators.IsNormalized ψ"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.balancedDeviationMean",
+      "type": "(n : ℕ) → (Fin n → ℝ) → ℝ",
+      "value": "fun (n : ℕ) (y : Fin n → ℝ) =>\n  Classical.epsilon fun (t : ℝ) => 0 < t ∧ DualityConcavityMultipleAggregators.balancedScoreSum y t = 0"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.balancedDomain",
+      "type": "(n : ℕ) → Set (Fin n → ℝ)",
+      "value": "fun (n : ℕ) =>\n  {y : Fin n → ℝ |\n    DualityConcavityMultipleAggregators.IsNonnegVec y ∧ n < 2 * (DualityConcavityMultipleAggregators.posIdx y).card}"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.balancedScore",
+      "type": "ℝ → ℝ",
+      "value": "fun (u : ℝ) => if u ≤ 1 then u - 1 else 1 - u⁻¹"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.balancedScoreSum",
+      "type": "{n : ℕ} → (Fin n → ℝ) → ℝ → ℝ",
+      "value": "fun {n : ℕ} (y : Fin n → ℝ) (t : ℝ) => ∑ i : Fin n, DualityConcavityMultipleAggregators.balancedScore (y i / t)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.centralElemSymQuot",
+      "type": "(n : ℕ) → (Fin n → ℝ) → ℝ",
+      "value": "fun (n : ℕ) (y : Fin n → ℝ) =>\n  if n % 2 = 1 then\n    DualityConcavityMultipleAggregators.elemSym (n / 2 + 1) y / DualityConcavityMultipleAggregators.elemSym (n / 2) y\n  else\n    √(DualityConcavityMultipleAggregators.elemSym (n / 2 + 1) y /\n        DualityConcavityMultipleAggregators.elemSym (n / 2 - 1) y)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.centralQuotientDomain",
+      "type": "(n : ℕ) → Set (Fin n → ℝ)",
+      "value": "fun (n : ℕ) =>\n  if n % 2 = 1 then\n    {y : Fin n → ℝ |\n      0 < DualityConcavityMultipleAggregators.elemSym (n / 2) y ∧\n        0 < DualityConcavityMultipleAggregators.elemSym (n / 2 + 1) y}\n  else\n    {y : Fin n → ℝ |\n      0 < DualityConcavityMultipleAggregators.elemSym (n / 2 - 1) y ∧\n        0 < DualityConcavityMultipleAggregators.elemSym (n / 2 + 1) y}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.cvar",
+      "type": "(n : ℕ) → ℕ → (Fin n → ℝ) → ℝ",
+      "value": "fun (n m : ℕ) (y : Fin n → ℝ) => (↑m)⁻¹ * ∑ j : Fin n with ↑j < m, DualityConcavityMultipleAggregators.orderStat y j",
+      "value_typed": "fun (n m : ℕ) (y : Fin n → ℝ) =>\n  (↑m : ℝ)⁻¹ * ∑ j : Fin n with (↑j : ℕ) < m, DualityConcavityMultipleAggregators.orderStat y j"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.cvarWeights",
+      "type": "(n : ℕ) → ℕ → Fin n → ℝ",
+      "value": "fun (n m : ℕ) (j : Fin n) => if ↑j < m then (↑m)⁻¹ else 0",
+      "value_typed": "fun (n m : ℕ) (j : Fin n) => if (↑j : ℕ) < m then (↑m : ℝ)⁻¹ else 0"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.deleteCoord",
+      "type": "{m : ℕ} → (Fin (m + 1) → ℝ) → Fin (m + 1) → Fin m → ℝ",
+      "value": "fun {m : ℕ} (y : Fin (m + 1) → ℝ) (i : Fin (m + 1)) => y ∘ i.succAbove"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.dropVec",
+      "type": "(n : ℕ) → ℕ → ℝ → Fin n → ℝ",
+      "value": "fun (n k : ℕ) (ε : ℝ) (i : Fin n) => if ↑i < n - k then 1 else ε",
+      "value_typed": "fun (n k : ℕ) (ε : ℝ) (i : Fin n) => if (↑i : ℕ) < n - k then 1 else ε"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.dualDistortion",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → ENNReal",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  max (DualityConcavityMultipleAggregators.dualityUpper ψ) (DualityConcavityMultipleAggregators.dualityLower ψ)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.dualityLower",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → ENNReal",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ⨆ (y : Fin n → ℝ),\n    ⨆ (_ : DualityConcavityMultipleAggregators.IsPosVec y),\n      ENNReal.ofReal (ψ y * ψ (DualityConcavityMultipleAggregators.invVec y))⁻¹"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.dualityUpper",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → ENNReal",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) =>\n  ⨆ (y : Fin n → ℝ),\n    ⨆ (_ : DualityConcavityMultipleAggregators.IsPosVec y),\n      ENNReal.ofReal (ψ y * ψ (DualityConcavityMultipleAggregators.invVec y))"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.elemSym",
+      "type": "{n : ℕ} → ℕ → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (y : Fin n → ℝ) => ∑ S ∈ Finset.powersetCard k Finset.univ, ∏ i ∈ S, y i"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.elemSymQuot",
+      "type": "(n : ℕ) → ℕ → (Fin n → ℝ) → ℝ",
+      "value": "fun (n k : ℕ) (y : Fin n → ℝ) =>\n  DualityConcavityMultipleAggregators.elemSym k y / DualityConcavityMultipleAggregators.elemSym (k - 1) y"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.filteredAM",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (P E : Fin n → ℝ) =>\n  (∑ i ∈ DualityConcavityMultipleAggregators.posIdx E, P i / E i) / ↑(DualityConcavityMultipleAggregators.posIdx E).card",
+      "value_typed": "fun {n : ℕ} (P E : Fin n → ℝ) =>\n  (∑ i ∈ DualityConcavityMultipleAggregators.posIdx E, P i / E i) /\n    (↑(DualityConcavityMultipleAggregators.posIdx E).card : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.filteredAgg",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (P E : Fin n → ℝ) =>\n  (∑ i ∈ DualityConcavityMultipleAggregators.posIdx E, P i) / ∑ i ∈ DualityConcavityMultipleAggregators.posIdx E, E i"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.filteredHM",
+      "type": "{n : ℕ} → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (y : Fin n → ℝ) =>\n  ↑(DualityConcavityMultipleAggregators.posIdx y).card / ∑ i ∈ DualityConcavityMultipleAggregators.posIdx y, y i",
+      "value_typed": "fun {n : ℕ} (y : Fin n → ℝ) =>\n  (↑(DualityConcavityMultipleAggregators.posIdx y).card : ℝ) / ∑ i ∈ DualityConcavityMultipleAggregators.posIdx y, y i"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.geomCVaR",
+      "type": "(r : ℕ) → (Fin (2 * r) → ℝ) → ℝ",
+      "value": "fun (r : ℕ) (y : Fin (2 * r) → ℝ) =>\n  √(DualityConcavityMultipleAggregators.cvar (2 * r) r y * DualityConcavityMultipleAggregators.cvar (2 * r) (r + 1) y)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.invVec",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Fin n → ℝ",
+      "value": "fun {n : ℕ} (y : Fin n → ℝ) (i : Fin n) => (y i)⁻¹"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.lEstimator",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (w y : Fin n → ℝ) => ∑ j : Fin n, w j * DualityConcavityMultipleAggregators.orderStat y j"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.maxSupportOne",
+      "type": "{n : ℕ} → (Fin n → ℝ) → ℕ",
+      "value": "fun {n : ℕ} (w : Fin n → ℝ) => {j : Fin n | 0 < w j}.sup fun (j : Fin n) => ↑j + 1",
+      "value_typed": "fun {n : ℕ} (w : Fin n → ℝ) => {j : Fin n | 0 < w j}.sup fun (j : Fin n) => (↑j : ℕ) + 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "DualityConcavityMultipleAggregators.mergeLastTwoPairs.eq_1",
+          "statement": "∀ {k : ℕ} (xs : Fin (k + 2) → ℝ × ℝ) (i : Fin (k + 1)), DualityConcavityMultipleAggregators.mergeLastTwoPairs xs i = if h : (↑i : ℕ) < k then xs ⟨(↑i : ℕ), ⋯⟩ else ((xs ⟨k, ⋯⟩).1 + (xs ⟨k + 1, ⋯⟩).1, (xs ⟨k, ⋯⟩).2 + (xs ⟨k + 1, ⋯⟩).2)"
+        }
+      ],
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.mergeLastTwoPairs",
+      "type": "{k : ℕ} → (Fin (k + 2) → ℝ × ℝ) → Fin (k + 1) → ℝ × ℝ",
+      "value": "fun {k : ℕ} (xs : Fin (k + 2) → ℝ × ℝ) (i : Fin (k + 1)) =>\n  if h : ↑i < k then xs ⟨↑i, ⋯⟩ else ((xs ⟨k, ⋯⟩).1 + (xs ⟨k + 1, ⋯⟩).1, (xs ⟨k, ⋯⟩).2 + (xs ⟨k + 1, ⋯⟩).2)",
+      "value_typed": "fun {k : ℕ} (xs : Fin (k + 2) → ℝ × ℝ) (i : Fin (k + 1)) =>\n  if h : (↑i : ℕ) < k then xs ⟨(↑i : ℕ), ⋯⟩ else ((xs ⟨k, ⋯⟩).1 + (xs ⟨k + 1, ⋯⟩).1, (xs ⟨k, ⋯⟩).2 + (xs ⟨k + 1, ⋯⟩).2)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.mergeLastTwoTriples",
+      "type": "{k : ℕ} → (Fin (k + 2) → ℝ × ℝ × ℝ) → Fin (k + 1) → ℝ × ℝ × ℝ",
+      "value": "fun {k : ℕ} (xs : Fin (k + 2) → ℝ × ℝ × ℝ) (i : Fin (k + 1)) =>\n  if h : ↑i < k then xs ⟨↑i, ⋯⟩\n  else ((xs ⟨k, ⋯⟩).1 + (xs ⟨k + 1, ⋯⟩).1, (xs ⟨k, ⋯⟩).2.1 + (xs ⟨k + 1, ⋯⟩).2.1, (xs ⟨k, ⋯⟩).2.2 + (xs ⟨k + 1, ⋯⟩).2.2)",
+      "value_typed": "fun {k : ℕ} (xs : Fin (k + 2) → ℝ × ℝ × ℝ) (i : Fin (k + 1)) =>\n  if h : (↑i : ℕ) < k then xs ⟨(↑i : ℕ), ⋯⟩\n  else ((xs ⟨k, ⋯⟩).1 + (xs ⟨k + 1, ⋯⟩).1, (xs ⟨k, ⋯⟩).2.1 + (xs ⟨k + 1, ⋯⟩).2.1, (xs ⟨k, ⋯⟩).2.2 + (xs ⟨k + 1, ⋯⟩).2.2)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.mmTaxMultiple",
+      "type": "ℝ → {n : ℕ} → (Fin n → ℝ × ℝ × ℝ) → ℝ",
+      "value": "fun (τ : ℝ) {n : ℕ} (xs : Fin n → ℝ × ℝ × ℝ) =>\n  (∑ i : Fin n, ((xs i).1 + (1 - τ) * (xs i).2.1)) / ∑ i : Fin n, (xs i).2.2"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.onesVec",
+      "type": "(n : ℕ) → Fin n → ℝ",
+      "value": "fun (n : ℕ) (x : Fin n) => 1"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.orderStat",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Fin n → ℝ",
+      "value": "fun {n : ℕ} (y : Fin n → ℝ) (j : Fin n) => y ((Tuple.sort y) j)",
+      "value_typed": "fun {n : ℕ} (y : Fin n → ℝ) (j : Fin n) => y ((Tuple.sort y : Fin n → Fin n) j)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.parallelSum",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (a b : ℝ) => a * b / (a + b)"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.posIdx",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Finset (Fin n)",
+      "value": "fun {n : ℕ} (y : Fin n → ℝ) => {i : Fin n | 0 < y i}"
+    },
+    {
+      "kind": "def",
+      "name": "DualityConcavityMultipleAggregators.survivalFactor",
+      "type": "{n : ℕ} → ((Fin n → ℝ) → ℝ) → ℕ → ℝ",
+      "value": "fun {n : ℕ} (ψ : (Fin n → ℝ) → ℝ) (k : ℕ) =>\n  sInf {r : ℝ | ∃ (ε : ℝ), 0 < ε ∧ r = ψ (DualityConcavityMultipleAggregators.dropVec n k ε)}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "DualityConcavityMultipleAggregators.balancedDeviationMean",
+      "details": [
+        "Classical.epsilon"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.balancedScore",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.balancedScoreSum",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuot",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuot",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuot",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuot",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralQuotientDomain",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralQuotientDomain",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.centralQuotientDomain",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.cvar",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.cvarWeights",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.dropVec",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.dualityLower",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.dualityLower",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.dualityUpper",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.elemSymQuot",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.elemSymQuot",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.filteredAM",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.filteredAgg",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.filteredHM",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.geomCVaR",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
+      "details": [
+        "ENNReal.toReal",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.invVec",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.maxSupportOne",
+      "details": [
+        "Finset.sup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.mmTaxMultiple",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.parallelSum",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.recipMultipleAgg",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.survivalFactor",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
+      "statement": "(∀ (n : ℕ), 2 ≤ n → DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.centralElemSymQuot n) ∧ DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos (DualityConcavityMultipleAggregators.centralElemSymQuot n) ∧ (∀ (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → DualityConcavityMultipleAggregators.centralElemSymQuot n y * DualityConcavityMultipleAggregators.centralElemSymQuot n (DualityConcavityMultipleAggregators.invVec y) = 1) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.centralElemSymQuot n) = 1) ∧\n  (∀ (r : ℕ), 1 ≤ r → (∀ (k : ℕ), 1 ≤ k → k ≤ 2 * r + 1 → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) k = if k ≤ r then (↑r + 1 - ↑k) / (↑r + 1) else 0) ∧ ∀ (k : ℕ), 1 ≤ k → k ≤ 2 * r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r)) k = if k ≤ r - 1 then √((↑r - ↑k) * (↑r + 1 - ↑k) / (↑r * (↑r + 1))) else 0) ∧\n    (∀ (r : ℕ), 1 ≤ r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) r = 1 / (↑r + 1) ∧ DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) r = DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r + 1)) r ∧ ∀ (k : ℕ), 1 ≤ k → k < r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r + 1)) k - DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) k = ↑k * (↑r - ↑k) / ((2 * ↑r + 1 - ↑k) * (↑r + 1)) ∧ 0 < DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r + 1)) k - DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) k) ∧\n      ∀ (r : ℕ),\n        2 ≤ r →\n          ∀ (k : ℕ),\n            1 ≤ k →\n              k ≤ r - 1 →\n                have d := ↑r - ↑k;\n                DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r)) k ^ 2 - DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r)) k ^ 2 = d * (↑r - d) * ((3 * d - 1) * ↑r + d * (d + 1)) / ((↑r + d) ^ 2 * ↑r * (↑r + 1)) ∧ 0 < DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r)) k ^ 2 - DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r)) k ^ 2",
+      "statement_sha256": "909098831220a282f9b9778bf2540e2f10daaea6796d2a98f61d2d1c5d93cb6d",
+      "statement_typed": "(∀ (n : ℕ), 2 ≤ n → DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.centralElemSymQuot n) ∧ DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos (DualityConcavityMultipleAggregators.centralElemSymQuot n) ∧ (∀ (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → DualityConcavityMultipleAggregators.centralElemSymQuot n y * DualityConcavityMultipleAggregators.centralElemSymQuot n (DualityConcavityMultipleAggregators.invVec y) = 1) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.centralElemSymQuot n) = 1) ∧\n  (∀ (r : ℕ), 1 ≤ r → (∀ (k : ℕ), 1 ≤ k → k ≤ 2 * r + 1 → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) k = if k ≤ r then ((↑r : ℝ) + 1 - (↑k : ℝ)) / ((↑r : ℝ) + 1) else 0) ∧ ∀ (k : ℕ), 1 ≤ k → k ≤ 2 * r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r)) k = if k ≤ r - 1 then √(((↑r : ℝ) - (↑k : ℝ)) * ((↑r : ℝ) + 1 - (↑k : ℝ)) / ((↑r : ℝ) * ((↑r : ℝ) + 1))) else 0) ∧\n    (∀ (r : ℕ), 1 ≤ r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) r = 1 / ((↑r : ℝ) + 1) ∧ DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) r = DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r + 1)) r ∧ ∀ (k : ℕ), 1 ≤ k → k < r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r + 1)) k - DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) k = (↑k : ℝ) * ((↑r : ℝ) - (↑k : ℝ)) / ((2 * (↑r : ℝ) + 1 - (↑k : ℝ)) * ((↑r : ℝ) + 1)) ∧ 0 < DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r + 1)) k - DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r + 1)) k) ∧\n      ∀ (r : ℕ),\n        2 ≤ r →\n          ∀ (k : ℕ),\n            1 ≤ k →\n              k ≤ r - 1 →\n                have d := (↑r : ℝ) - (↑k : ℝ);\n                DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r)) k ^ 2 - DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r)) k ^ 2 = d * ((↑r : ℝ) - d) * ((3 * d - 1) * (↑r : ℝ) + d * (d + 1)) / (((↑r : ℝ) + d) ^ 2 * (↑r : ℝ) * ((↑r : ℝ) + 1)) ∧ 0 < DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r)) k ^ 2 - DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r)) k ^ 2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "DualityConcavityMultipleAggregators.coherent_owa_concavity_and_minimax_duality",
+      "statement": "(∀ (n : ℕ), 1 ≤ n → ∀ (w : Fin n → ℝ), DualityConcavityMultipleAggregators.IsProbSimplex w → (DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator w) ↔ Antitone w)) ∧ ∀ (r : ℕ), 1 ≤ r → DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.cvar (2 * r + 1) (r + 1)) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.cvar (2 * r + 1) (r + 1)) = ENNReal.ofReal ((↑r + 1) ^ 2) ∧ ∀ (w : Fin (2 * r + 1) → ℝ), DualityConcavityMultipleAggregators.IsProbSimplex w → DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator w) → ENNReal.ofReal ((↑r + 1) ^ 2) ≤ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) ∧ (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal ((↑r + 1) ^ 2) ↔ w = DualityConcavityMultipleAggregators.cvarWeights (2 * r + 1) (r + 1))",
+      "statement_sha256": "e44bd888538f28d733d8620c2ff256854003a1675445c4a9e6d4fb2e61f8bc1d",
+      "statement_typed": "(∀ (n : ℕ), 1 ≤ n → ∀ (w : Fin n → ℝ), DualityConcavityMultipleAggregators.IsProbSimplex w → (DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator w) ↔ Antitone w)) ∧ ∀ (r : ℕ), 1 ≤ r → DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.cvar (2 * r + 1) (r + 1)) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.cvar (2 * r + 1) (r + 1)) = ENNReal.ofReal (((↑r : ℝ) + 1) ^ 2) ∧ ∀ (w : Fin (2 * r + 1) → ℝ), DualityConcavityMultipleAggregators.IsProbSimplex w → DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator w) → ENNReal.ofReal (((↑r : ℝ) + 1) ^ 2) ≤ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) ∧ (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (((↑r : ℝ) + 1) ^ 2) ↔ w = DualityConcavityMultipleAggregators.cvarWeights (2 * r + 1) (r + 1))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean",
+      "statement": "(∀ (n : ℕ), 3 ≤ n → ∀ (ψ : (Fin n → ℝ) → ℝ), DualityConcavityMultipleAggregators.IsPosMap ψ → DualityConcavityMultipleAggregators.IsSymmetric ψ → DualityConcavityMultipleAggregators.IsPosHomog ψ → DualityConcavityMultipleAggregators.IsConcaveOnPos ψ → ∀ (k : ℕ), 1 ≤ k → 2 * k < n → ENNReal.ofReal ((↑n - ↑k) / (↑n - 2 * ↑k) * DualityConcavityMultipleAggregators.survivalFactor ψ k) ≤ DualityConcavityMultipleAggregators.dualityUpper ψ * DualityConcavityMultipleAggregators.dualityLower ψ ^ (1 / 2) ∧ ENNReal.ofReal ((↑n - ↑k) / (↑n - 2 * ↑k) * DualityConcavityMultipleAggregators.survivalFactor ψ k) ≤ DualityConcavityMultipleAggregators.dualDistortion ψ ^ (3 / 2) ∧ (DualityConcavityMultipleAggregators.dualDistortion ψ = 1 → DualityConcavityMultipleAggregators.survivalFactor ψ k ≤ (↑n - 2 * ↑k) / (↑n - ↑k))) ∧ ∀ (n : ℕ), 2 ≤ n → (∀ (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → 0 < DualityConcavityMultipleAggregators.balancedDeviationMean n y ∧ DualityConcavityMultipleAggregators.balancedScoreSum y (DualityConcavityMultipleAggregators.balancedDeviationMean n y) = 0 ∧ ∀ (t : ℝ), 0 < t → DualityConcavityMultipleAggregators.balancedScoreSum y t = 0 → t = DualityConcavityMultipleAggregators.balancedDeviationMean n y) ∧ DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.balancedDeviationMean n) ∧ DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos (DualityConcavityMultipleAggregators.balancedDeviationMean n) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.balancedDeviationMean n) = 1 ∧ (∀ (k : ℕ), 1 ≤ k → k < n → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean n) k = max ((↑n - 2 * ↑k) / (↑n - ↑k)) 0) ∧ DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean n) n = 0 ∧ (∀ y ∈ DualityConcavityMultipleAggregators.balancedDomain n, 0 < DualityConcavityMultipleAggregators.balancedDeviationMean n y ∧ DualityConcavityMultipleAggregators.balancedScoreSum y (DualityConcavityMultipleAggregators.balancedDeviationMean n y) = 0 ∧ ∀ (t : ℝ), 0 < t → DualityConcavityMultipleAggregators.balancedScoreSum y t = 0 → t = DualityConcavityMultipleAggregators.balancedDeviationMean n y) ∧ ContinuousOn (DualityConcavityMultipleAggregators.balancedDeviationMean n) (DualityConcavityMultipleAggregators.balancedDomain n)",
+      "statement_sha256": "c6932f4ab9ef8776e1e02dfe88236ca2ad9606a9cff9999104f40d478b4fa427",
+      "statement_typed": "(∀ (n : ℕ), 3 ≤ n → ∀ (ψ : (Fin n → ℝ) → ℝ), DualityConcavityMultipleAggregators.IsPosMap ψ → DualityConcavityMultipleAggregators.IsSymmetric ψ → DualityConcavityMultipleAggregators.IsPosHomog ψ → DualityConcavityMultipleAggregators.IsConcaveOnPos ψ → ∀ (k : ℕ), 1 ≤ k → 2 * k < n → ENNReal.ofReal (((↑n : ℝ) - (↑k : ℝ)) / ((↑n : ℝ) - 2 * (↑k : ℝ)) * DualityConcavityMultipleAggregators.survivalFactor ψ k) ≤ DualityConcavityMultipleAggregators.dualityUpper ψ * DualityConcavityMultipleAggregators.dualityLower ψ ^ (1 / 2) ∧ ENNReal.ofReal (((↑n : ℝ) - (↑k : ℝ)) / ((↑n : ℝ) - 2 * (↑k : ℝ)) * DualityConcavityMultipleAggregators.survivalFactor ψ k) ≤ DualityConcavityMultipleAggregators.dualDistortion ψ ^ (3 / 2) ∧ (DualityConcavityMultipleAggregators.dualDistortion ψ = 1 → DualityConcavityMultipleAggregators.survivalFactor ψ k ≤ ((↑n : ℝ) - 2 * (↑k : ℝ)) / ((↑n : ℝ) - (↑k : ℝ)))) ∧ ∀ (n : ℕ), 2 ≤ n → (∀ (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → 0 < DualityConcavityMultipleAggregators.balancedDeviationMean n y ∧ DualityConcavityMultipleAggregators.balancedScoreSum y (DualityConcavityMultipleAggregators.balancedDeviationMean n y) = 0 ∧ ∀ (t : ℝ), 0 < t → DualityConcavityMultipleAggregators.balancedScoreSum y t = 0 → t = DualityConcavityMultipleAggregators.balancedDeviationMean n y) ∧ DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.balancedDeviationMean n) ∧ DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos (DualityConcavityMultipleAggregators.balancedDeviationMean n) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.balancedDeviationMean n) = 1 ∧ (∀ (k : ℕ), 1 ≤ k → k < n → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean n) k = max (((↑n : ℝ) - 2 * (↑k : ℝ)) / ((↑n : ℝ) - (↑k : ℝ))) 0) ∧ DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean n) n = 0 ∧ (∀ y ∈ DualityConcavityMultipleAggregators.balancedDomain n, 0 < DualityConcavityMultipleAggregators.balancedDeviationMean n y ∧ DualityConcavityMultipleAggregators.balancedScoreSum y (DualityConcavityMultipleAggregators.balancedDeviationMean n y) = 0 ∧ ∀ (t : ℝ), 0 < t → DualityConcavityMultipleAggregators.balancedScoreSum y t = 0 → t = DualityConcavityMultipleAggregators.balancedDeviationMean n y) ∧ ContinuousOn (DualityConcavityMultipleAggregators.balancedDeviationMean n) (DualityConcavityMultipleAggregators.balancedDomain n)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
+      "statement": "∀ {r : ℕ}, 1 ≤ r → DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.geomCVaR r) ∧ DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.geomCVaR r) = 1 ∧ DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.geomCVaR r) = ENNReal.ofReal (↑r * (↑r + 1)) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.geomCVaR r) = ENNReal.ofReal (↑r * (↑r + 1)) ∧ (∀ (k : ℕ), 1 ≤ k → k ≤ 2 * r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.geomCVaR r) k = if k ≤ r - 1 then √((↑r - ↑k) * (↑r + 1 - ↑k) / (↑r * (↑r + 1))) else 0) ∧ ∀ (k : ℕ), 1 ≤ k → k ≤ r - 1 → 0 < DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.geomCVaR r) k",
+      "statement_sha256": "80eb131857e302df7864db0e4f44dbc8956175ce7bb1d5181c06058288171552",
+      "statement_typed": "∀ {r : ℕ}, 1 ≤ r → DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.geomCVaR r) ∧ DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.geomCVaR r) = 1 ∧ DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.geomCVaR r) = ENNReal.ofReal ((↑r : ℝ) * ((↑r : ℝ) + 1)) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.geomCVaR r) = ENNReal.ofReal ((↑r : ℝ) * ((↑r : ℝ) + 1)) ∧ (∀ (k : ℕ), 1 ≤ k → k ≤ 2 * r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.geomCVaR r) k = if k ≤ r - 1 then √(((↑r : ℝ) - (↑k : ℝ)) * ((↑r : ℝ) + 1 - (↑k : ℝ)) / ((↑r : ℝ) * ((↑r : ℝ) + 1))) else 0) ∧ ∀ (k : ℕ), 1 ≤ k → k ≤ r - 1 → 0 < DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.geomCVaR r) k"
+    },
+    {
+      "name": "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
+      "statement": "(∀ (n k : ℕ), 2 ≤ n → n ≤ 2 * k → k ≤ n → ∀ (ψ : (Fin n → ℝ) → ℝ), DualityConcavityMultipleAggregators.IsPosMap ψ → DualityConcavityMultipleAggregators.IsSymmetric ψ → DualityConcavityMultipleAggregators.IsPosHomog ψ → DualityConcavityMultipleAggregators.IsMonotoneOnPos ψ → (k ≤ n - 1 → DualityConcavityMultipleAggregators.dualityUpper ψ < ⊤ → ∀ (u : ℝ), 0 < u → u < 1 → ψ (DualityConcavityMultipleAggregators.dropVec n k u) ≤ √(u * (DualityConcavityMultipleAggregators.dualityUpper ψ).toReal)) ∧ (0 < DualityConcavityMultipleAggregators.survivalFactor ψ k → DualityConcavityMultipleAggregators.dualityUpper ψ = ⊤ ∧ DualityConcavityMultipleAggregators.dualDistortion ψ = ⊤)) ∧ ∀ (r : ℕ), 1 ≤ r → ∀ (u : ℝ), 0 < u → u < 1 → DualityConcavityMultipleAggregators.balancedDeviationMean (2 * r) (DualityConcavityMultipleAggregators.dropVec (2 * r) r u) = √u ∧ DualityConcavityMultipleAggregators.centralElemSymQuot (2 * r) (DualityConcavityMultipleAggregators.dropVec (2 * r) r u) = √u",
+      "statement_sha256": "d57e7bd90b42d2bb9df6fe385e37978794193e7366d2423a8a5d1e049f568873"
+    },
+    {
+      "name": "DualityConcavityMultipleAggregators.lEstimator_even_duality_infinite",
+      "statement": "∀ {r : ℕ}, 1 ≤ r → ∀ {w : Fin (2 * r) → ℝ}, DualityConcavityMultipleAggregators.IsProbSimplex w → DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ⊤ ∧ (r + 1 ≤ DualityConcavityMultipleAggregators.maxSupportOne w → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w ≤ r → DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ⊤ ∧ DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = 1)",
+      "statement_sha256": "f66e58da31aabf1d4a513eacb3ae990bc85d7ed48b10a44792fb5092ad883d6e"
+    },
+    {
+      "name": "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness",
+      "statement": "∀ {r : ℕ} (hr : 1 ≤ r) {w : Fin (2 * r + 1) → ℝ}, DualityConcavityMultipleAggregators.IsProbSimplex w → (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) < ⊤ ↔ DualityConcavityMultipleAggregators.maxSupportOne w = r + 1) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w = r + 1 ↔ 0 < w ⟨r, ⋯⟩ ∧ ∀ (j : Fin (2 * r + 1)), r < ↑j → w j = 0) ∧ (r + 2 ≤ DualityConcavityMultipleAggregators.maxSupportOne w → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w ≤ r → DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w = r + 1 → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = 1 ∧ DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (w ⟨r, ⋯⟩ ^ 2)⁻¹ ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (w ⟨r, ⋯⟩ ^ 2)⁻¹) ∧ (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = 1 ↔ w = Pi.single ⟨r, ⋯⟩ 1) ∧ ¬DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator (Pi.single ⟨r, ⋯⟩ 1))",
+      "statement_sha256": "9146c54500c91f610b41718c4ff305716b3652cd5cca4312d124440b88b3a8a5",
+      "statement_typed": "∀ {r : ℕ} (hr : 1 ≤ r) {w : Fin (2 * r + 1) → ℝ}, DualityConcavityMultipleAggregators.IsProbSimplex w → (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) < ⊤ ↔ DualityConcavityMultipleAggregators.maxSupportOne w = r + 1) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w = r + 1 ↔ 0 < w ⟨r, ⋯⟩ ∧ ∀ (j : Fin (2 * r + 1)), r < (↑j : ℕ) → w j = 0) ∧ (r + 2 ≤ DualityConcavityMultipleAggregators.maxSupportOne w → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w ≤ r → DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w = r + 1 → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = 1 ∧ DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (w ⟨r, ⋯⟩ ^ 2)⁻¹ ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (w ⟨r, ⋯⟩ ^ 2)⁻¹) ∧ (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = 1 ↔ w = Pi.single ⟨r, ⋯⟩ 1) ∧ ¬DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator (Pi.single ⟨r, ⋯⟩ 1))"
+    },
+    {
+      "name": "DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap",
+      "statement": "∀ {τ : ℝ}, 0 ≤ τ → τ < 1 → (∀ (G : (n : ℕ) → (Fin n → ℝ × ℝ × ℝ) → ℝ), (∀ (P X : ℝ), 0 < P → 0 < X → (G 1 fun (x : Fin 1) => (P, 0, X)) = P / X) → (∀ (k : ℕ) (xs : Fin (k + 2) → ℝ × ℝ × ℝ), (∀ (i : Fin (k + 2)), DualityConcavityMultipleAggregators.IsAdmissibleTriple (xs i)) → G (k + 2) xs = G (k + 1) (DualityConcavityMultipleAggregators.mergeLastTwoTriples xs)) → (∀ (P D P' D' X : ℝ), 0 < P → 0 ≤ D → 0 < P' → 0 ≤ D' → 0 < X → P' + (1 - τ) * D' = P + (1 - τ) * D → (G 1 fun (x : Fin 1) => (P', D', X)) = G 1 fun (x : Fin 1) => (P, D, X)) → ∀ (n : ℕ), 1 ≤ n → ∀ (xs : Fin n → ℝ × ℝ × ℝ), (∀ (i : Fin n), DualityConcavityMultipleAggregators.IsAdmissibleTriple (xs i)) → G n xs = DualityConcavityMultipleAggregators.mmTaxMultiple τ xs) ∧ (∀ (P X : ℝ), 0 < P → 0 < X → (DualityConcavityMultipleAggregators.mmTaxMultiple τ fun (x : Fin 1) => (P, 0, X)) = P / X) ∧ (∀ (k : ℕ) (xs : Fin (k + 2) → ℝ × ℝ × ℝ), (∀ (i : Fin (k + 2)), DualityConcavityMultipleAggregators.IsAdmissibleTriple (xs i)) → DualityConcavityMultipleAggregators.mmTaxMultiple τ xs = DualityConcavityMultipleAggregators.mmTaxMultiple τ (DualityConcavityMultipleAggregators.mergeLastTwoTriples xs)) ∧ (∀ (n : ℕ) (xs : Fin n → ℝ × ℝ × ℝ) (i : Fin n) (P' D' : ℝ), (∀ (j : Fin n), DualityConcavityMultipleAggregators.IsAdmissibleTriple (xs j)) → 0 < P' → 0 ≤ D' → P' + (1 - τ) * D' = (xs i).1 + (1 - τ) * (xs i).2.1 → DualityConcavityMultipleAggregators.mmTaxMultiple τ (Function.update xs i (P', D', (xs i).2.2)) = DualityConcavityMultipleAggregators.mmTaxMultiple τ xs) ∧ ∀ (n : ℕ), 1 ≤ n → ∀ (xs : Fin n → ℝ × ℝ × ℝ), (∀ (i : Fin n), DualityConcavityMultipleAggregators.IsAdmissibleTriple (xs i)) → DualityConcavityMultipleAggregators.mmTaxMultiple 0 xs - DualityConcavityMultipleAggregators.mmTaxMultiple τ xs = τ * ((∑ i : Fin n, (xs i).2.1) / ∑ i : Fin n, (xs i).2.2) ∧ 0 ≤ DualityConcavityMultipleAggregators.mmTaxMultiple 0 xs - DualityConcavityMultipleAggregators.mmTaxMultiple τ xs ∧ (0 < τ → 0 < ∑ i : Fin n, (xs i).2.1 → 0 < DualityConcavityMultipleAggregators.mmTaxMultiple 0 xs - DualityConcavityMultipleAggregators.mmTaxMultiple τ xs)",
+      "statement_sha256": "67b6761b16632843c388bb122356f7f59c06d84849dc58f34db1deda1b23332b"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
+      "statement": "(∀ (m k : ℕ), 1 ≤ m → 2 ≤ k → k ≤ m + 1 → ∀ (y : Fin (m + 1) → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → DualityConcavityMultipleAggregators.elemSymQuot (m + 1) k y = (↑k)⁻¹ * ∑ i : Fin (m + 1), DualityConcavityMultipleAggregators.parallelSum (y i) (DualityConcavityMultipleAggregators.elemSymQuot m (k - 1) (DualityConcavityMultipleAggregators.deleteCoord y i))) ∧ (∀ (a b c d : ℝ), 0 < a → 0 < b → 0 < c → 0 < d → DualityConcavityMultipleAggregators.parallelSum (a + c) (b + d) - (DualityConcavityMultipleAggregators.parallelSum a b + DualityConcavityMultipleAggregators.parallelSum c d) = (a * d - b * c) ^ 2 / ((a + b) * (c + d) * (a + b + c + d)) ∧ 0 ≤ DualityConcavityMultipleAggregators.parallelSum (a + c) (b + d) - (DualityConcavityMultipleAggregators.parallelSum a b + DualityConcavityMultipleAggregators.parallelSum c d)) ∧ (∀ (a b a' b' : ℝ), 0 < a → 0 < b → 0 < a' → 0 < b' → a ≤ a' → b ≤ b' → a < a' ∨ b < b' → DualityConcavityMultipleAggregators.parallelSum a b < DualityConcavityMultipleAggregators.parallelSum a' b') ∧ ∀ (n k : ℕ), 1 ≤ n → 1 ≤ k → k ≤ n → DualityConcavityMultipleAggregators.IsSuperadditiveOnPos (DualityConcavityMultipleAggregators.elemSymQuot n k) ∧ DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.elemSymQuot n k) ∧ DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos (DualityConcavityMultipleAggregators.elemSymQuot n k)",
+      "statement_sha256": "bcc379fd8234a2f30abb5e2602ce25761861f70960ed6cb88aacd35612a5b6fe",
+      "statement_typed": "(∀ (m k : ℕ), 1 ≤ m → 2 ≤ k → k ≤ m + 1 → ∀ (y : Fin (m + 1) → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → DualityConcavityMultipleAggregators.elemSymQuot (m + 1) k y = (↑k : ℝ)⁻¹ * ∑ i : Fin (m + 1), DualityConcavityMultipleAggregators.parallelSum (y i) (DualityConcavityMultipleAggregators.elemSymQuot m (k - 1) (DualityConcavityMultipleAggregators.deleteCoord y i))) ∧ (∀ (a b c d : ℝ), 0 < a → 0 < b → 0 < c → 0 < d → DualityConcavityMultipleAggregators.parallelSum (a + c) (b + d) - (DualityConcavityMultipleAggregators.parallelSum a b + DualityConcavityMultipleAggregators.parallelSum c d) = (a * d - b * c) ^ 2 / ((a + b) * (c + d) * (a + b + c + d)) ∧ 0 ≤ DualityConcavityMultipleAggregators.parallelSum (a + c) (b + d) - (DualityConcavityMultipleAggregators.parallelSum a b + DualityConcavityMultipleAggregators.parallelSum c d)) ∧ (∀ (a b a' b' : ℝ), 0 < a → 0 < b → 0 < a' → 0 < b' → a ≤ a' → b ≤ b' → a < a' ∨ b < b' → DualityConcavityMultipleAggregators.parallelSum a b < DualityConcavityMultipleAggregators.parallelSum a' b') ∧ ∀ (n k : ℕ), 1 ≤ n → 1 ≤ k → k ≤ n → DualityConcavityMultipleAggregators.IsSuperadditiveOnPos (DualityConcavityMultipleAggregators.elemSymQuot n k) ∧ DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.elemSymQuot n k) ∧ DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos (DualityConcavityMultipleAggregators.elemSymQuot n k)"
+    },
+    {
+      "name": "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
+      "statement": "(∀ (ρ : ℝ), 1 ≤ ρ → ∀ (F : (n : ℕ) → (Fin n → ℝ × ℝ) → ℝ), (∀ (V X : ℝ), 0 < V → 0 < X → (F 1 fun (x : Fin 1) => (V, X)) = V / X) → (∀ (k : ℕ) (xs : Fin (k + 2) → ℝ × ℝ), DualityConcavityMultipleAggregators.IsPosPairVec xs → ρ⁻¹ * F (k + 1) (DualityConcavityMultipleAggregators.mergeLastTwoPairs xs) ≤ F (k + 2) xs ∧ F (k + 2) xs ≤ ρ * F (k + 1) (DualityConcavityMultipleAggregators.mergeLastTwoPairs xs)) → (∀ (n : ℕ), 1 ≤ n → ∀ (xs : Fin n → ℝ × ℝ), DualityConcavityMultipleAggregators.IsPosPairVec xs → ρ⁻¹ ^ (n - 1) * ((∑ i : Fin n, (xs i).1) / ∑ i : Fin n, (xs i).2) ≤ F n xs ∧ F n xs ≤ ρ ^ (n - 1) * ((∑ i : Fin n, (xs i).1) / ∑ i : Fin n, (xs i).2)) ∧ (ρ = 1 → ∀ (n : ℕ), 1 ≤ n → ∀ (xs : Fin n → ℝ × ℝ), DualityConcavityMultipleAggregators.IsPosPairVec xs → F n xs = (∑ i : Fin n, (xs i).1) / ∑ i : Fin n, (xs i).2) ∧ ∀ (n : ℕ), 1 ≤ n → ∀ (xs : Fin n → ℝ × ℝ), DualityConcavityMultipleAggregators.IsPosPairVec xs → ∀ (i : Fin n), Filter.Tendsto (fun (V : ℝ) => F n (Function.update xs i (V, (xs i).2))) Filter.atTop Filter.atTop ∧ Filter.Tendsto (fun (X : ℝ) => F n (Function.update xs i ((xs i).1, X))) Filter.atTop (nhds 0)) ∧\n  ∀ (ρ : ℝ),\n    1 ≤ ρ →\n      have Fplus := fun (n : ℕ) (xs : Fin n → ℝ × ℝ) => ρ ^ (n - 1) * ((∑ i : Fin n, (xs i).1) / ∑ i : Fin n, (xs i).2);\n      have Fminus := fun (n : ℕ) (xs : Fin n → ℝ × ℝ) => ρ⁻¹ ^ (n - 1) * ((∑ i : Fin n, (xs i).1) / ∑ i : Fin n, (xs i).2);\n      (∀ (V X : ℝ), 0 < V → 0 < X → (Fplus 1 fun (x : Fin 1) => (V, X)) = V / X) ∧ (∀ (k : ℕ) (xs : Fin (k + 2) → ℝ × ℝ), DualityConcavityMultipleAggregators.IsPosPairVec xs → ρ⁻¹ * Fplus (k + 1) (DualityConcavityMultipleAggregators.mergeLastTwoPairs xs) ≤ Fplus (k + 2) xs ∧ Fplus (k + 2) xs ≤ ρ * Fplus (k + 1) (DualityConcavityMultipleAggregators.mergeLastTwoPairs xs)) ∧ (∀ (V X : ℝ), 0 < V → 0 < X → (Fminus 1 fun (x : Fin 1) => (V, X)) = V / X) ∧ ∀ (k : ℕ) (xs : Fin (k + 2) → ℝ × ℝ), DualityConcavityMultipleAggregators.IsPosPairVec xs → ρ⁻¹ * Fminus (k + 1) (DualityConcavityMultipleAggregators.mergeLastTwoPairs xs) ≤ Fminus (k + 2) xs ∧ Fminus (k + 2) xs ≤ ρ * Fminus (k + 1) (DualityConcavityMultipleAggregators.mergeLastTwoPairs xs)",
+      "statement_sha256": "186f721be27105e0d0b9cb1e00aabf471130139815ae94ddf72c9e33a95f712d"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
+      "statement": "(∀ (n : ℕ),\n    2 ≤ n →\n      ∀ (P E : Fin n → ℝ) (i₀ : Fin n),\n        (∀ (i : Fin n), 0 < P i) →\n          (∀ (i : Fin n), i ≠ i₀ → 0 < E i) →\n            have E_eps := fun (ε : ℝ) => Function.update E i₀ ε;\n            have y_eps := fun (ε : ℝ) (i : Fin n) => E_eps ε i / P i;\n            have limPlusHM := ↑n / ∑ i ∈ Finset.univ.erase i₀, E i / P i;\n            have limMinusHM := (↑n - 1) / ∑ i ∈ Finset.univ.erase i₀, E i / P i;\n            have limPlusAgg := (∑ i : Fin n, P i) / ∑ i ∈ Finset.univ.erase i₀, E i;\n            have limMinusAgg := (∑ i ∈ Finset.univ.erase i₀, P i) / ∑ i ∈ Finset.univ.erase i₀, E i;\n            have limMinusAM := (∑ i ∈ Finset.univ.erase i₀, P i / E i) / (↑n - 1);\n            Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredHM (y_eps ε)) (nhdsWithin 0 (Set.Ioi 0)) (nhds limPlusHM) ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredHM (y_eps ε)) (nhdsWithin 0 (Set.Iio 0)) (nhds limMinusHM) ∧ limMinusHM / limPlusHM = (↑n - 1) / ↑n ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredAgg P (E_eps ε)) (nhdsWithin 0 (Set.Ioi 0)) (nhds limPlusAgg) ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredAgg P (E_eps ε)) (nhdsWithin 0 (Set.Iio 0)) (nhds limMinusAgg) ∧ limMinusAgg / limPlusAgg = 1 - P i₀ / ∑ i : Fin n, P i ∧ (1 - P i₀ / ∑ i : Fin n, P i = (↑n - 1) / ↑n ↔ P i₀ = (∑ i ∈ Finset.univ.erase i₀, P i) / (↑n - 1)) ∧ (∀ (ε : ℝ), 0 < ε → DualityConcavityMultipleAggregators.filteredAM P (E_eps ε) = P i₀ / (↑n * ε) + (∑ i ∈ Finset.univ.erase i₀, P i / E i) / ↑n) ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredAM P (E_eps ε)) (nhdsWithin 0 (Set.Ioi 0)) Filter.atTop ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredAM P (E_eps ε)) (nhdsWithin 0 (Set.Iio 0)) (nhds limMinusAM)) ∧\n  (∀ (n : ℕ), 3 ≤ n → IsOpen (DualityConcavityMultipleAggregators.centralQuotientDomain n) ∧ (∀ (c : ℝ) (y : Fin n → ℝ), 0 < c → y ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n → (fun (i : Fin n) => c * y i) ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n) ∧ (∀ (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsNonnegVec y → (y ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n ↔ n / 2 + 1 ≤ (DualityConcavityMultipleAggregators.posIdx y).card)) ∧ (∀ y ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n, 0 < DualityConcavityMultipleAggregators.centralElemSymQuot n y ∧ 0 < (DualityConcavityMultipleAggregators.centralElemSymQuot n y)⁻¹) ∧ AnalyticOnNhd ℝ (DualityConcavityMultipleAggregators.centralElemSymQuot n) (DualityConcavityMultipleAggregators.centralQuotientDomain n) ∧ AnalyticOnNhd ℝ (fun (y : Fin n → ℝ) => (DualityConcavityMultipleAggregators.centralElemSymQuot n y)⁻¹) (DualityConcavityMultipleAggregators.centralQuotientDomain n) ∧ ∀ y ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n, DualityConcavityMultipleAggregators.IsNonnegVec y → ∀ (i : Fin n), y i = 0 → ∃ (dQ : ℝ) (dM : ℝ), 0 < dQ ∧ dM < 0 ∧ HasDerivAt (fun (t : ℝ) => DualityConcavityMultipleAggregators.centralElemSymQuot n (Function.update y i t)) dQ 0 ∧ HasDerivAt (fun (t : ℝ) => (DualityConcavityMultipleAggregators.centralElemSymQuot n (Function.update y i t))⁻¹) dM 0) ∧\n    (∀ (y₁ : ℝ), 0 < y₁ → DualityConcavityMultipleAggregators.centralElemSymQuot 2 ![y₁, 0] = 0) ∧\n      (have yBad := ![4, -1, -1, 0];\n        yBad ∈ DualityConcavityMultipleAggregators.centralQuotientDomain 4 ∧ HasDerivAt (fun (t : ℝ) => DualityConcavityMultipleAggregators.elemSym 3 (Function.update yBad 3 t) / DualityConcavityMultipleAggregators.elemSym 1 (Function.update yBad 3 t)) (-9 / 2) 0 ∧ HasDerivAt (fun (t : ℝ) => DualityConcavityMultipleAggregators.centralElemSymQuot 4 (Function.update yBad 3 t)) (-9 / (4 * √2)) 0) ∧\n        ∀ (y₁ y₂ y₃ : ℝ), 0 < y₁ → 0 < y₂ → (![y₁, y₂, y₃] ∈ DualityConcavityMultipleAggregators.centralQuotientDomain 3 ↔ -DualityConcavityMultipleAggregators.parallelSum y₁ y₂ < y₃)",
+      "statement_sha256": "70b0a2cde67c27a95132082d492509feb52b7e4453c3fbc151fcb823984d4bb3",
+      "statement_typed": "(∀ (n : ℕ),\n    2 ≤ n →\n      ∀ (P E : Fin n → ℝ) (i₀ : Fin n),\n        (∀ (i : Fin n), 0 < P i) →\n          (∀ (i : Fin n), i ≠ i₀ → 0 < E i) →\n            have E_eps := fun (ε : ℝ) => Function.update E i₀ ε;\n            have y_eps := fun (ε : ℝ) (i : Fin n) => E_eps ε i / P i;\n            have limPlusHM := (↑n : ℝ) / ∑ i ∈ Finset.univ.erase i₀, E i / P i;\n            have limMinusHM := ((↑n : ℝ) - 1) / ∑ i ∈ Finset.univ.erase i₀, E i / P i;\n            have limPlusAgg := (∑ i : Fin n, P i) / ∑ i ∈ Finset.univ.erase i₀, E i;\n            have limMinusAgg := (∑ i ∈ Finset.univ.erase i₀, P i) / ∑ i ∈ Finset.univ.erase i₀, E i;\n            have limMinusAM := (∑ i ∈ Finset.univ.erase i₀, P i / E i) / ((↑n : ℝ) - 1);\n            Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredHM (y_eps ε)) (nhdsWithin 0 (Set.Ioi 0)) (nhds limPlusHM) ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredHM (y_eps ε)) (nhdsWithin 0 (Set.Iio 0)) (nhds limMinusHM) ∧ limMinusHM / limPlusHM = ((↑n : ℝ) - 1) / (↑n : ℝ) ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredAgg P (E_eps ε)) (nhdsWithin 0 (Set.Ioi 0)) (nhds limPlusAgg) ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredAgg P (E_eps ε)) (nhdsWithin 0 (Set.Iio 0)) (nhds limMinusAgg) ∧ limMinusAgg / limPlusAgg = 1 - P i₀ / ∑ i : Fin n, P i ∧ (1 - P i₀ / ∑ i : Fin n, P i = ((↑n : ℝ) - 1) / (↑n : ℝ) ↔ P i₀ = (∑ i ∈ Finset.univ.erase i₀, P i) / ((↑n : ℝ) - 1)) ∧ (∀ (ε : ℝ), 0 < ε → DualityConcavityMultipleAggregators.filteredAM P (E_eps ε) = P i₀ / ((↑n : ℝ) * ε) + (∑ i ∈ Finset.univ.erase i₀, P i / E i) / (↑n : ℝ)) ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredAM P (E_eps ε)) (nhdsWithin 0 (Set.Ioi 0)) Filter.atTop ∧ Filter.Tendsto (fun (ε : ℝ) => DualityConcavityMultipleAggregators.filteredAM P (E_eps ε)) (nhdsWithin 0 (Set.Iio 0)) (nhds limMinusAM)) ∧\n  (∀ (n : ℕ), 3 ≤ n → IsOpen (DualityConcavityMultipleAggregators.centralQuotientDomain n) ∧ (∀ (c : ℝ) (y : Fin n → ℝ), 0 < c → y ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n → (fun (i : Fin n) => c * y i) ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n) ∧ (∀ (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsNonnegVec y → (y ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n ↔ n / 2 + 1 ≤ (DualityConcavityMultipleAggregators.posIdx y).card)) ∧ (∀ y ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n, 0 < DualityConcavityMultipleAggregators.centralElemSymQuot n y ∧ 0 < (DualityConcavityMultipleAggregators.centralElemSymQuot n y)⁻¹) ∧ AnalyticOnNhd ℝ (DualityConcavityMultipleAggregators.centralElemSymQuot n) (DualityConcavityMultipleAggregators.centralQuotientDomain n) ∧ AnalyticOnNhd ℝ (fun (y : Fin n → ℝ) => (DualityConcavityMultipleAggregators.centralElemSymQuot n y)⁻¹) (DualityConcavityMultipleAggregators.centralQuotientDomain n) ∧ ∀ y ∈ DualityConcavityMultipleAggregators.centralQuotientDomain n, DualityConcavityMultipleAggregators.IsNonnegVec y → ∀ (i : Fin n), y i = 0 → ∃ (dQ : ℝ) (dM : ℝ), 0 < dQ ∧ dM < 0 ∧ HasDerivAt (fun (t : ℝ) => DualityConcavityMultipleAggregators.centralElemSymQuot n (Function.update y i t)) dQ 0 ∧ HasDerivAt (fun (t : ℝ) => (DualityConcavityMultipleAggregators.centralElemSymQuot n (Function.update y i t))⁻¹) dM 0) ∧\n    (∀ (y₁ : ℝ), 0 < y₁ → DualityConcavityMultipleAggregators.centralElemSymQuot 2 ![y₁, 0] = 0) ∧\n      (have yBad := ![4, -1, -1, 0];\n        yBad ∈ DualityConcavityMultipleAggregators.centralQuotientDomain 4 ∧ HasDerivAt (fun (t : ℝ) => DualityConcavityMultipleAggregators.elemSym 3 (Function.update yBad 3 t) / DualityConcavityMultipleAggregators.elemSym 1 (Function.update yBad 3 t)) (-9 / 2) 0 ∧ HasDerivAt (fun (t : ℝ) => DualityConcavityMultipleAggregators.centralElemSymQuot 4 (Function.update yBad 3 t)) (-9 / (4 * √2)) 0) ∧\n        ∀ (y₁ y₂ y₃ : ℝ), 0 < y₁ → 0 < y₂ → (![y₁, y₂, y₃] ∈ DualityConcavityMultipleAggregators.centralQuotientDomain 3 ↔ -DualityConcavityMultipleAggregators.parallelSum y₁ y₂ < y₃)"
+    }
+  ]
+}

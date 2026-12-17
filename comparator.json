@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DualityConcavityMultipleAggregators.lEstimator_even_duality_infinite",
+    "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness",
+    "DualityConcavityMultipleAggregators.coherent_owa_concavity_and_minimax_duality",
+    "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
+    "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean",
+    "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
+    "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
+    "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
+    "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
+    "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
+    "DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

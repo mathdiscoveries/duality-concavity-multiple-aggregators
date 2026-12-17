@@ -1,0 +1,152 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Yield-Multiple Duality Impossibility, L-Estimator Parity Dichotomy, and Breakdown-Optimal Concave Peer-Multiple Aggregators",
+  "description": "Pure-kernel Lean 4 formalization of deterministic peer-multiple aggregation on positive yield vectors under Yield-Multiple Duality Distortion and k-peer zero-earnings survival factors. Establishes the L-estimator parity dichotomy (infinite distortion for all even n = 2r; exact odd support characterization, median uniqueness, non-concavity, and sharp coherent-OWA minimax constant (r + 1)^2 uniquely attained by lower-tail CVaR), even-n Geometric-CVaR with distortion r(r + 1), the universal concave duality-breakdown trade-off D_+ D_-^(1/2) >= ((n - k)/(n - 2k)) c_k simultaneously attained at every admissible (n, k) by the Balanced-Score Deviation Mean B_n, half-sample breakdown impossibility for k >= n/2, Marcus-Lopes parallel-sum concavity (Classical Background Lemma 13), central elementary symmetric quotients Q_n^* with exact gaps to B_n, real-analytic zero-earnings continuation on Omega_n and simultaneous-zero positive slopes of Q_n^* on the nonnegative face R_{>=0}^n cap Omega_n versus positive-filtered valuation cliffs, and two companion variadic merge-invariance propositions. Companion page: https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "valuation multiples",
+    "ordered weighted averages",
+    "reciprocal duality",
+    "breakdown point",
+    "elementary symmetric polynomials",
+    "deviation means"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.4153/CJM-1957-037-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/S0013091500021921",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9939-1961-0121374-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://zbmath.org/3844434",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0024-3795(84)90075-2",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/03081088408817613",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1803.10141",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0378-4266(02)00281-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.3386/w5104",
+      "relation": "references",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://www.jstor.org/stable/1809167",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1257/jep.2.4.99",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01818688",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://zbmath.org/3981716",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01836086",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1214/009053604000001138",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jeconom.2021.07.010",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.7153/mia-2018-21-43",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.2139/ssrn.827345",
+      "relation": "references",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://doi.org/10.1111/1475-679X.00042",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.2469/faj.v63.n2.4522",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.2139/ssrn.947436",
+      "relation": "references",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://doi.org/10.5791/21-00002",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF03396674",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1111/j.1745-6622.2012.00387.x",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Generated and checked by AI systems directed by the author. Covers all 8 core theorems, 1 classical background lemma, and 2 companion axiomatic propositions (11 of 11 compared declarations) in pure-kernel Lean 4 (zero sorry outside Challenge.lean, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."
+}

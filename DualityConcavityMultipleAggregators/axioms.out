@@ -1,0 +1,291 @@
+'DualityConcavityMultipleAggregators.abel_sum_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.balancedDeviationMean_dropVec_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedDeviationMean_eq_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedDeviationMean_exists_unique_on_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedDeviationMean_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScoreSum_continuousOn_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScoreSum_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScore_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScore_continuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScore_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScore_le_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScore_le_tangent_gt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScore_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScore_strictMonoOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.balancedScore_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.card_filter_le_comp_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.card_powersetCard_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.centralElemSymQuot_core_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.centralElemSymQuot_even_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.centralElemSymQuot_even_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.centralElemSymQuot_odd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.choose_ratio_succ_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.coherent_owa_concavity_and_minimax_duality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.cvarWeights_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.cvarWeights_isProbSimplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.cvar_dropVec_of_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.cvar_eq_lEstimator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.cvar_isConcaveYieldAggregator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.def3_heterogeneous_survivor_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.deleteCoord_card_posIdx_of_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.dualDistortion_eq_one_of_selfDual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.dualityLower_eq_top_of_inf_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.dualityLower_ge_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.dualityUpper_eq_one_of_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.dualityUpper_eq_top_of_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.dualityUpper_ge_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSymQuot_isPosHomog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSymQuot_marcusLopes_ind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.elemSymQuot_parallel_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.elemSymQuot_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_comp_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_contDiff_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_dropVec_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_dropVec_vanish_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_eq_zero_of_le_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_invVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_newton_logconcave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_of_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_one_sq_ge_two_elemSym_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_onesVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_pos_iff_card_posIdx_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_split_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_update_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.elemSym_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.eq_of_monotone_of_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.exists_adjacent_lt_of_not_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.exists_swap_disjoint_finsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.half_sample_impossibility_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.hasDerivAt_elemSym_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.hasDerivAt_elemSym_zero_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.invVec_evenSelfRecipVec_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.invVec_invVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.invVec_oddSelfRecipVec_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.invVec_onesVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.isAdmissible_mergeLastTwoTriples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.isConcaveOnPos_lEstimator_of_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.isConcaveOnPos_of_superadditive_homog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.isPosPairVec_mergeLastTwoPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_comp_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_convex_comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_dropVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_evenSelfRecipVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_invVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_mem_balancedDomain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_oddSelfRecipVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.isPosVec_onesVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.isSuperadditiveOnPos_of_concave_homog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.lEstimator_bounds_at_idx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.lEstimator_even_duality_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.lEstimator_isYieldAggregator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.lEstimator_le_sum_perm_of_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.lEstimator_product_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.maxSupportOne_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.maxSupportOne_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.maxSupportOne_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.merge_collapse_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_comp_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_dropVec_of_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_dropVec_of_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_eq_of_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_evenSelfRecipVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_invVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_mono_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_oddSelfRecipVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_onesVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.orderStat_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.parallelSum_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.parallelSum_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.parallelSum_superadditive_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.selfDual_even_half_drop_eq_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.simplex_exists_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.sqrt_mul_superadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.sum_debt_mergeLastTwoTriples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.sum_earnings_mergeLastTwoTriples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.sum_equity_mergeLastTwoTriples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.sum_filter_orderStat_le_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.sum_fst_mergeLastTwoPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.sum_le_psi_sum_of_superadditive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.sum_mul_elemSym_deleteCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.sum_snd_mergeLastTwoPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.survivalFactor_eq_of_tendsto_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.survivalFactor_le_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.survivalFactor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.survivalFactor_scale_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.tradeOff_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualityConcavityMultipleAggregators.variadic_pair_envelope_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

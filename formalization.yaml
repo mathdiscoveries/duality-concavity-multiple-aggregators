@@ -1,0 +1,293 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Yield-Multiple Duality Impossibility, L-Estimator Parity Dichotomy, and Breakdown-Optimal Concave Peer-Multiple Aggregators"
+  description: "We analyze deterministic peer-multiple aggregation on positive yields y in R_{>0}^n under reciprocal distortion Delta_dual(psi) = max(sup psi(y)psi(y^-1), sup (psi(y)psi(y^-1))^-1) and k-peer survival c_k(psi) = inf_{eps>0} psi(1_{n-k}, eps 1_k). Every even-n simplex L-estimator has Delta_dual = infty; for odd n = 2r+1 >= 3, Delta_dual < infty if and only if max support is r+1, giving Delta_dual = w_{r+1}^-2, unique nonconcave self-dual median, and concave minimax (r+1)^2 uniquely at lower-(r+1) tail average C_{r+1}. For even n = 2r >= 2, Geometric-CVaR is concave with Delta_dual = r(r+1). Positive symmetric homogeneous concave maps satisfy ((n-k)/(n-2k)) c_k <= D_+ D_-^(1/2) <= Delta_dual^(3/2) for n >= 3, 1 <= k < n/2, attained at every admissible (n, k) by Balanced-Score Deviation Mean B_n (Delta_dual = 1, c_k = (n-2k)_+/(n-k)); for n/2 <= k <= n, positive symmetric homogeneous monotone maps obey c_k > 0 => Delta_dual = infty. We formalize Marcus-Lopes concavity, central quotients Q_n^* with exact gaps to B_n, real-analytic zero-earnings continuation vs. filtered cliffs, and two companion propositions. https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["q-fin.GN", "math.CA", "math.OC"]
+  msc2020: ["91G50", "26B25", "26D15"]
+
+sources:
+  - title: "Yield-Multiple Duality Impossibility, L-Estimator Parity Dichotomy, and Breakdown-Optimal Concave Peer-Multiple Aggregators"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators"
+    type: paper
+    location: "https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion write-up and archive. Covers all 8 core theorems, 1 classical background lemma, and 2 companion axiomatic propositions (11 of 11 compared declarations in Solution.lean and the audited library use zero sorry, zero native_decide, and standard axioms only, checked locally with the Lean 4 comparator tool against Challenge.lean). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Inequalities for Symmetric Functions and Hermitian Matrices"
+    authors:
+      - "Marvin Marcus"
+      - "L. Lopes"
+    id: "https://doi.org/10.4153/CJM-1957-037-9"
+    type: paper
+    location: "https://doi.org/10.4153/CJM-1957-037-9"
+    relationship: independently-proves
+    note: "Canadian Journal of Mathematics 9 (1957), 305-312; Crossref record and secondary attribution in Sra (2018) verified, original journal PDF unread. Classical source for superadditivity and concavity of consecutive elementary symmetric quotients e_k / e_{k-1} formalized in Classical Background Lemma 13 (parallelSum_recurrence_and_marcusLopes_superadditivity) and applied to odd central quotients Q_{2r+1}^*."
+  - title: "On four Inequalities in Symmetric Functions"
+    authors:
+      - "J. B. McLeod"
+    id: "https://doi.org/10.1017/S0013091500021921"
+    type: paper
+    location: "https://doi.org/10.1017/S0013091500021921"
+    relationship: independently-proves
+    note: "Proceedings of the Edinburgh Mathematical Society 11 (1959), 211-219; Crossref record and secondary attribution in Sra (2018) verified, original PDF unread. Classical source for concavity of general elementary symmetric quotients (e_k / e_{k-l})^{1/l}, covering even central quotients Q_{2r}^* = sqrt(e_{r+1}/e_{r-1})."
+  - title: "Symmetric means and matrix inequalities"
+    authors:
+      - "P. Bullen"
+      - "M. Marcus"
+    id: "https://doi.org/10.1090/S0002-9939-1961-0121374-0"
+    type: paper
+    location: "https://doi.org/10.1090/S0002-9939-1961-0121374-0"
+    relationship: independently-proves
+    note: "Proceedings of the American Mathematical Society 12 (1961), 285-290; Crossref record and secondary attribution in Sra (2018) verified, original PDF unread. Independent classical source for concavity of symmetric function quotient means (e_k / e_{k-l})^{1/l}."
+  - title: "An inequality between symmetric function means of positive operators"
+    authors:
+      - "Tsuyoshi Ando"
+    id: "https://zbmath.org/3844434"
+    type: paper
+    location: "https://zbmath.org/3844434"
+    relationship: independently-proves
+    note: "Zbl 0532.47015 (1983); zbMATH review record read, full text unread. Displays the parallel-sum recursion for symmetric function means credited to Anderson, Morley, and Trapp."
+  - title: "Symmetric function means of positive operators"
+    authors:
+      - "William N. Anderson Jr."
+      - "Thomas D. Morley"
+      - "George E. Trapp"
+    id: "https://doi.org/10.1016/0024-3795(84)90075-2"
+    type: paper
+    location: "https://doi.org/10.1016/0024-3795(84)90075-2"
+    relationship: independently-proves
+    note: "Linear Algebra and its Applications 60 (1984), 129-143 (Zbl 0575.47001); Crossref and zbMATH review records read, paywalled journal PDF unread. Classical operator source for the parallel-sum recurrence formalized in scalar form in Classical Background Lemma 13 (parallelSum_recurrence_and_marcusLopes_superadditivity)."
+  - title: "Hermitian semidefinite matrix means and related matrix inequalities: an introduction"
+    authors:
+      - "George E. Trapp"
+    id: "https://doi.org/10.1080/03081088408817613"
+    type: paper
+    location: "https://doi.org/10.1080/03081088408817613"
+    relationship: background
+    note: "Linear and Multilinear Algebra 16 (1984), 113-123; bibliographic record and snippet read in the companion archive prior-work log, paywalled journal PDF unread. Introductory survey reviewing series-parallel representations of Marcus-Lopes symmetric function means."
+  - title: "New concavity and convexity results for symmetric polynomials and their ratios"
+    authors:
+      - "Suvrit Sra"
+    id: "https://arxiv.org/abs/1803.10141"
+    type: paper
+    location: "https://arxiv.org/abs/1803.10141"
+    relationship: adapts
+    note: "arXiv:1803.10141v1 (2018; Linear and Multilinear Algebra 2020, Zbl 1459.26027); open-access arXiv PDF read directly (Section 2, eqs. (2.1), (2.3), (2.5)-(2.8), Lemmas 1-2, Theorems 3 and 5). Uses the Anderson-Morley-Trapp parallel-sum recursion to give an inductive concavity proof for ratios of elementary symmetric polynomials and their power generalizations."
+  - title: "Spectral measures of risk: A coherent representation of subjective risk aversion"
+    authors:
+      - "Carlo Acerbi"
+    id: "https://doi.org/10.1016/S0378-4266(02)00281-9"
+    type: paper
+    location: "https://doi.org/10.1016/S0378-4266(02)00281-9"
+    relationship: background
+    note: "Journal of Banking & Finance 26(7) (2002), 1505-1518; Crossref record read, paywalled PDF unread (open-access companion arXiv:cond-mat/0107190 Section 5 read). Classical spectral-risk coherence characterization matching Part 1 of Theorem 9 (coherent_owa_concavity_and_minimax_duality) under the yield-payoff sign convention."
+  - title: "Axiomatic and Economic Approaches to Elementary Price Indexes"
+    authors:
+      - "W. Erwin Diewert"
+    id: "https://doi.org/10.3386/w5104"
+    type: paper
+    location: "https://doi.org/10.3386/w5104"
+    relationship: background
+    note: "NBER Working Paper 5104 (1995); Crossref record read, full text unread. Classical index-number context for time-reversal / reciprocal duality tests."
+  - title: "Corporate Income Taxes and the Cost of Capital: A Correction"
+    authors:
+      - "Franco Modigliani"
+      - "Merton H. Miller"
+    id: "https://www.jstor.org/stable/1809167"
+    type: paper
+    location: "https://www.jstor.org/stable/1809167"
+    relationship: background
+    note: "American Economic Review 53(3) (1963), 433-443; standard historical anchor for the perpetual-debt tax-shield conservation law V_L = V_U + tau D stipulated in Companion Proposition 17 (mm_tau_enterprise_multiple_uniqueness_and_gap; journal PDF unread)."
+  - title: "The Modigliani-Miller Propositions After Thirty Years"
+    authors:
+      - "Merton H. Miller"
+    id: "https://doi.org/10.1257/jep.2.4.99"
+    type: paper
+    location: "https://doi.org/10.1257/jep.2.4.99"
+    relationship: background
+    note: "Journal of Economic Perspectives 2(4) (1988), 99-120; Crossref record read, journal full text unread. Retrospective review of the 1963 Modigliani-Miller perpetual-debt tax-shield conservation law."
+  - title: "A general inequality for means"
+    authors:
+      - "Zoltán Daróczy"
+    id: "https://doi.org/10.1007/BF01818688"
+    type: paper
+    location: "https://doi.org/10.1007/BF01818688"
+    relationship: background
+    note: "Aequationes Mathematicae 7(1) (1971), 16-21; Crossref bibliographic record and secondary citation in Páles and Pasteczka (2018, Section 2.2) read, journal full text unread. Original zero-sum definition of deviation means situating B_n."
+  - title: "Generalized-homogeneous deviation means"
+    authors:
+      - "Zoltán Daróczy"
+      - "Zsolt Páles"
+    id: "https://zbmath.org/3981716"
+    type: paper
+    location: "https://zbmath.org/3981716"
+    relationship: background
+    note: "Publicationes Mathematicae Debrecen 33(1-2) (1986), 53-65 (Zbl 0607.39003); zbMATH bibliographic record read, journal full text unread. Studies a related stronger generalized-homogeneous (product-array) deviation-mean condition distinct from ordinary degree-one homogeneity."
+  - title: "On homogeneous quasideviation means"
+    authors:
+      - "Zsolt Páles"
+    id: "https://doi.org/10.1007/BF01836086"
+    type: paper
+    location: "https://doi.org/10.1007/BF01836086"
+    relationship: background
+    note: "Aequationes Mathematicae 36(2-3) (1988), 132-152; Crossref bibliographic record and secondary citation in Páles and Pasteczka (2018, Section 2.2) read, journal full text unread. Characterization of ordinary positively homogeneous deviation and quasideviation means E(x, t) = g(t) f(x/t) situating B_n."
+  - title: "Breakdown and groups"
+    authors:
+      - "P. Laurie Davies"
+      - "Ursula Gather"
+    id: "https://doi.org/10.1214/009053604000001138"
+    type: paper
+    location: "https://doi.org/10.1214/009053604000001138"
+    relationship: background
+    note: "The Annals of Statistics 33(3) (2005), 977-1035 (with discussion and rejoinder); Crossref bibliographic record read, journal full text unread. Group-equivariant finite-sample breakdown bounds contextualizing the logarithmic-coordinate half-sample wall of Theorem 12."
+  - title: "Smoothed quantile regression with large-scale inference"
+    authors:
+      - "Xuming He"
+      - "Xiaoou Pan"
+      - "Kean Ming Tan"
+      - "Wen-Xin Zhou"
+    id: "https://doi.org/10.1016/j.jeconom.2021.07.010"
+    type: paper
+    location: "https://arxiv.org/abs/2012.05187"
+    relationship: background
+    note: "Journal of Econometrics 232(2) (2023), 367-388 (arXiv:2012.05187); Crossref and arXiv bibliographic records verified, journal PDF unread. Convolution-smoothed quantile regression framework whose intercept-only median with unit-bandwidth Laplace kernel gives the same score sgn(x)(1 - exp(-|x|)) on log yields as log B_n."
+  - title: "On the best Hardy constant for quasi-arithmetic means and homogeneous deviation means"
+    authors:
+      - "Zsolt Páles"
+      - "Paweł Pasteczka"
+    id: "https://doi.org/10.7153/mia-2018-21-43"
+    type: paper
+    location: "https://arxiv.org/abs/1710.02060"
+    relationship: background
+    note: "Mathematical Inequalities & Applications 21(2) (2018), 585-599 (arXiv:1710.02060); Crossref record and open-access arXiv:1710.02060 Section 2.2 (Theorem 2.3) read. Homogeneous Daróczy-Páles deviation means defined by sum f(y_i / t) = 0, giving homogeneity, continuity, monotonicity, and concavity on R_{>0}^n for strictly increasing concave generators vanishing at 1 and situating B_n in Theorem 11 Part 2 (concave_duality_breakdown_tradeoff_and_balanced_mean)."
+  - title: "The Value of Tax Shields with a Fixed Book-Value Leverage Ratio"
+    authors:
+      - "Pablo Fernández"
+    id: "https://doi.org/10.2139/ssrn.827345"
+    type: paper
+    location: "https://doi.org/10.2139/ssrn.827345"
+    relationship: background
+    note: "SSRN 827345 (2005); Crossref record and abstract read, full text unread. Shows tax-shield valuation depends on the debt policy process, scoping Companion Proposition 17 (mm_tau_enterprise_multiple_uniqueness_and_gap) to the perpetual-debt Modigliani-Miller setting."
+  - title: "Equity Valuation Using Multiples"
+    authors:
+      - "Jing Liu"
+      - "Doron Nissim"
+      - "Jacob Thomas"
+    id: "https://doi.org/10.1111/1475-679X.00042"
+    type: paper
+    location: "https://doi.org/10.1111/1475-679X.00042"
+    relationship: background
+    note: "Journal of Accounting Research 40(1) (2002), 135-172; Crossref record and abstract read, paywalled journal PDF unread. Foundational empirical study of harmonic-mean valuation multiples."
+  - title: "Is Cash Flow King in Valuations?"
+    authors:
+      - "Jing Liu"
+      - "Doron Nissim"
+      - "Jacob Thomas"
+    id: "https://doi.org/10.2469/faj.v63.n2.4522"
+    type: paper
+    location: "https://doi.org/10.2469/faj.v63.n2.4522"
+    relationship: background
+    note: "Financial Analysts Journal 63(2) (2007), 56-68; Crossref bibliographic record only, full text unread. Empirical follow-up comparing earnings and cash-flow valuation multiples."
+  - title: "Biases and Error Measures: How to Compare Valuation Methods"
+    authors:
+      - "Ingolf Dittmann"
+      - "Ernst G. Maug"
+    id: "https://doi.org/10.2139/ssrn.947436"
+    type: paper
+    location: "https://doi.org/10.2139/ssrn.947436"
+    relationship: background
+    note: "SSRN 947436 (2006); Crossref record and abstract read, full text unread. Compares harmonic, arithmetic, median, and geometric peer-multiple aggregators under statistical error measures."
+  - title: "When Averaging Multiples, the Arithmetic Mean Is Inferior to the Harmonic Mean"
+    authors:
+      - "Gilbert E. Matthews"
+    id: "https://doi.org/10.5791/21-00002"
+    type: paper
+    location: "https://doi.org/10.5791/21-00002"
+    relationship: background
+    note: "Business Valuation Review 40(2) (2021), 61-67; Crossref record and abstract/snippet read, paywalled full text unread. Practitioner synthesis on harmonic versus arithmetic and median multiple averaging."
+  - title: "Pricing with Performance-Controlled Multiples"
+    authors:
+      - "Volker Herrmann"
+      - "Frank Richter"
+    id: "https://doi.org/10.1007/BF03396674"
+    type: paper
+    location: "https://doi.org/10.1007/BF03396674"
+    relationship: background
+    note: "Schmalenbach Business Review 55(3) (2003), 194-219; Crossref bibliographic record only, full text unread. Empirical corporate-finance background on comparable-peer valuation multiples."
+  - title: "Valuation with Market Multiples: How to Avoid Pitfalls When Identifying and Using Comparable Companies"
+    authors:
+      - "Robert W. Holthausen"
+      - "Mark E. Zmijewski"
+    id: "https://doi.org/10.1111/j.1745-6622.2012.00387.x"
+    type: paper
+    location: "https://doi.org/10.1111/j.1745-6622.2012.00387.x"
+    relationship: background
+    note: "Journal of Applied Corporate Finance 24(3) (2012), 26-38; Crossref record and abstract read, paywalled full text unread. Corporate-finance background on enterprise multiples and comparable-peer selection."
+
+related_formalizations: []
+
+status:
+  scope: "Pure-kernel Lean 4 formalization (Solution.lean and the audited library have zero sorry, zero native_decide, and standard axioms only; local replay compares Solution.lean against Challenge.lean via comparator.json). Covers all 8 core theorems, 1 classical background lemma, and 2 companion axiomatic propositions (11 of 11 compared declarations) of the companion write-up."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems operated by the author"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Goal-directed mathematical discovery and pure-kernel Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems operated by the author"
+  notes: "In addition to local mechanical kernel checking via lake build, DualityConcavityMultipleAggregators/Verify.lean (133 audited library declarations with zero sorry, zero native_decide, and standard axioms only), and local comparator replay against Challenge.lean via comparator.json, an automated statement-fidelity assessment recorded in the companion archive (https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators) examined all 46 project-local definitions (45 theorem-reachable plus recipMultipleAgg), all 11 compared declarations (8 core theorems, 1 classical background lemma, and 2 companion axiomatic propositions), all 107 declarations in DualityConcavityMultipleAggregators/Sanity.lean (46 affirmative and 46 negative definition checks, 11 concrete theorem applications, and 4 hypothesis-satisfiability witnesses), and all 50 merged static/kernel footgun flags by mapping and comparing each formal declaration against the informal mathematical statements of the companion write-up (11 of 11 exact, 0 blocking findings). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "DualityConcavityMultipleAggregators"
+  theorems:
+    - name: "lEstimator_even_duality_infinite"
+      informal: "Theorem 7 (L-estimator even-parity duality impossibility): for every r >= 1 (even n = 2r >= 2) and probability simplex weight w on Fin (2r), dualDistortion (lEstimator w) = infty, with dualityUpper = infty if maxSupportOne w >= r + 1 and dualityLower = infty, dualityUpper = 1 if maxSupportOne w <= r."
+    - name: "lEstimator_odd_support_and_median_uniqueness"
+      informal: "Theorem 8 (L-estimator odd-parity support characterization and median uniqueness): for every r >= 1 (odd n = 2r + 1 >= 3) and probability simplex w on Fin (2r + 1), dualDistortion < infty if and only if maxSupportOne w = r + 1 if and only if 1-based weight w_{r+1} (0-based Fin index r) > 0 with all higher weights zero, in which case dualityUpper = 1 and dualDistortion = dualityLower = (w_{r+1}^2)^-1; dualDistortion = 1 if and only if w is the unit median weight, which fails concavity on R_{>0}^{2r+1}."
+    - name: "coherent_owa_concavity_and_minimax_duality"
+      informal: "Theorem 9 (Coherent-OWA concavity and sharp minimax duality constant): for n >= 1 and simplex w, lEstimator w is concave on R_{>0}^n if and only if w is antitone (cf. Acerbi 2002); for every r >= 1 (odd n = 2r + 1), cvar (2r + 1) (r + 1) is a concave yield aggregator with dualDistortion = (r + 1)^2, uniquely minimizing dualDistortion over all concave simplex L-estimators."
+    - name: "geomCVaR_even_wall_breaker"
+      informal: "Theorem 10 (Even-n Geometric-CVaR wall-breaker): for every r >= 1 (even n = 2r >= 2), geomCVaR r = sqrt(cvar (2r) r * cvar (2r) (r + 1)) is a concave yield aggregator with dualityUpper = 1, dualityLower = dualDistortion = r(r + 1), and exact k-peer survival factor sqrt((r - k)(r + 1 - k)/(r(r + 1))) > 0 for 1 <= k <= r - 1 and 0 for r <= k <= 2r."
+    - name: "concave_duality_breakdown_tradeoff_and_balanced_mean"
+      informal: "Theorem 11 (Universal concave duality-breakdown trade-off and simultaneous sharpness via B_n): for n >= 3, positive symmetric homogeneous concave psi, and 1 <= k < n/2, ((n - k)/(n - 2k)) * survivalFactor psi k <= dualityUpper psi * (dualityLower psi)^(1/2) and <= (dualDistortion psi)^(3/2) (so dualDistortion = 1 implies survivalFactor <= (n - 2k)/(n - k)); for every n >= 2, balancedDeviationMean n is a strictly coordinatewise increasing concave yield aggregator with dualDistortion = 1, survivalFactor = max((n - 2k)/(n - k), 0) for 1 <= k < n (0 at k = n), attaining simultaneous equality at every admissible (n, k), and extending continuously and uniquely as a positive root to balancedDomain n."
+    - name: "half_sample_breakdown_impossibility"
+      informal: "Theorem 12 (Half-sample breakdown impossibility): for n >= 2, n/2 <= k <= n, and positive symmetric homogeneous monotone psi, k <= n - 1 and dualityUpper < infty imply psi(dropVec n k u) <= sqrt(u * dualityUpper) for 0 < u < 1, and survivalFactor psi k > 0 forces dualityUpper = dualDistortion = infty; at even n = 2r, both balancedDeviationMean (2r) and centralElemSymQuot (2r) attain sqrt(u) identically at k = r."
+    - name: "parallelSum_recurrence_and_marcusLopes_superadditivity"
+      informal: "Classical Background Lemma 13 (Parallel-sum recurrence and Marcus-Lopes superadditivity; credited to Marcus & Lopes 1957, McLeod 1959, Bullen & Marcus 1961, Ando 1983, Anderson, Morley & Trapp 1984, and Sra 2018/2020): scalar parallel-sum recurrence elemSymQuot (m+1) k y = k^-1 sum_i parallelSum (y_i) (elemSymQuot m (k-1) (deleteCoord y i)) for m >= 1, 2 <= k <= m + 1, and y in R_{>0}^{m+1}; for all scalars a, b, c, d > 0, exact nonnegative parallel-sum superadditivity defect (ad - bc)^2 / ((a+b)(c+d)(a+b+c+d)) >= 0 and strict monotonicity of parallelSum on R_{>0}^2; and superadditivity, concavity, and strict coordinatewise monotonicity of elemSymQuot n k on R_{>0}^n for n >= 1 and 1 <= k <= n."
+    - name: "centralElemSymQuotient_properties_and_gap"
+      informal: "Theorem 14 (Central elementary symmetric quotient aggregator Q_n^* and exact gap to B_n): for n >= 2, centralElemSymQuot n is a strictly coordinatewise increasing concave yield aggregator with exact reciprocal self-duality (dualDistortion = 1); both parity survival curves are explicit, with odd n = 2r + 1 matching B_{2r+1} at k = r with c_r(Q_{2r+1}^*) = c_r(B_{2r+1}) = 1/(r + 1), even n = 2r vanishing at k = r (c_r(Q_{2r}^*) = 0), and strictly positive closed-form survival gap (odd, 1 <= k < r) and squared-survival gap (even r >= 2, 1 <= k < r) between B_n and Q_n^* at every other admissible (n, k)."
+    - name: "zeroEarnings_cliffs_and_centralQuotient_smooth_extension"
+      informal: "Theorem 15 (Positive-filtered valuation cliffs vs. real-analytic zero-earnings continuation of Q_n^*): for n >= 2 with positive prices P > 0 and all earnings except i_0 strictly positive, exact downward cliff ratios (n - 1)/n for filteredHM, 1 - P_{i_0} / sum P_i for filteredAgg, and 0+ divergence vs. finite 0- limit for filteredAM; for n >= 3, openness, positive homogeneity, nonnegative slice |posIdx y| >= floor(n/2) + 1, positivity, real-analyticity (AnalyticOnNhd R) of Q_n^* and 1/Q_n^* on centralQuotientDomain n, and strictly positive partial derivatives dQ_n^*/dy_i > 0 (dM_n^*/dy_i < 0) at every zero coordinate of every nonnegative vector in centralQuotientDomain n even with simultaneous zeros, plus n = 2, n = 4 signed non-monotonicity, and n = 3 domain caveats."
+    - name: "variadic_pair_merge_envelope_and_breakdown"
+      informal: "Companion Proposition 16 (Merge-invariance vs. 1-peer breakdown for variadic pair aggregators): for rho >= 1, singleton calibration and rho-bounded last-two-pair merge on nonempty positive pair vectors (V_i, X_i) in R_{>0}^2 (n >= 1) force the sharp envelope rho^{+/-(n-1)} (sum V_i / sum X_i) without symmetry (unique at rho = 1, attained by Fplus and Fminus), and single-coordinate replacement (holding all other inputs fixed) drives the output to +infty (as V_i -> +infty) or 0 (as X_i -> +infty)."
+    - name: "mm_tau_enterprise_multiple_uniqueness_and_gap"
+      informal: "Companion Proposition 17 (Axiomatic MM(tau) perpetual-debt tax-shield enterprise multiple): for 0 <= tau < 1, unlevered singleton calibration, exact last-two-triple merge invariance, and unary MM(tau) perpetual-debt recapitalization invariance uniquely characterize mmTaxMultiple tau on nonempty admissible pools, which satisfies full n-ary recapitalization invariance and carries the exact deterministic gap mmTaxMultiple 0 - mmTaxMultiple tau = tau (sum D_i)/(sum X_i) >= 0 (strictly positive when tau > 0 and sum D_i > 0), where mmTaxMultiple 0 is the gross equity-plus-debt multiple (matching aggregate EV/EBIT when X_i = EBIT_i and net enterprise-value adjustments vanish)."

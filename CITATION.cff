@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+title: "Yield-Multiple Duality Impossibility, L-Estimator Parity Dichotomy, and Breakdown-Optimal Concave Peer-Multiple Aggregators"
+abstract: "Generated and checked by AI systems directed by the author. Covers all 8 core theorems, 1 classical background lemma, and 2 companion axiomatic propositions (11 of 11 compared declarations) in pure-kernel Lean 4. No human mathematician has yet refereed the proof."
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators"
