@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": "DualityConcavityMultipleAggregators",
-  "sources_sha256": "0893410c8b52dcdccf8b85dbe3ef9069fb9fd92703dd14c440dc6625a7c17b0b",
+  "sources_sha256": "b1b5f74aadc73ad0787faa41f7d979b34f398f9fa4fc7878012a67d3bbf2be9e",
   "external_hypotheses": [],
   "open_problems": [],
   "verdict": "PASS",
@@ -12,646 +12,654 @@
     "specification_definitions": 0,
     "compared_theorems": 11,
     "supporting": 122,
-    "note": "The 133 reports count standalone #print axioms queries in Verify.lean, comprising 11 compared theorems and 122 supporting results. Zero of those queries target definitions. The 45 reachable definitions, the additional source definition recipMultipleAgg and the Sanity.lean checks are audited separately."
+    "note": "The axiom ledger counts theorems and lemmas only. The definition review separately covers 45 reachable definitions plus recipMultipleAgg. Sanity tests are separate from the 133 reports."
   },
   "domain_model_checks": [
     {
-      "decl": "DualityConcavityMultipleAggregators.dualityLower",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib, ENNReal.ofReal and complete lattice iSup on ENNReal | Mathlib inv_pos",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Project lower factor inverts the real product before embedding it. On positive maps the factors are nonzero. No finite cap or attained maximum is assumed."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.invVec",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib inv_inv, inv_pos and inv_zero on ℝ",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Inverts individual yields before aggregation. Positive entries remain positive. Zero maps to zero only in the total extension."
-    },
-    {
       "decl": "DualityConcavityMultipleAggregators.IsPosVec",
       "discipline": "econ-finance",
-      "canonical_reference": "Boyd and Vandenberghe, Convex Optimization (2004), §§2.2, 2.4 and 3.1 | Mathlib Set.Ioi on ℝ",
+      "canonical_reference": "Mathlib 4, Set.Ioi, Set.pi",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "Each coordinate lies in (0,∞). A single positive coordinate would be insufficient. The empty vector satisfies the test vacuously."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.dualityUpper",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib, ENNReal.ofReal and complete lattice iSup on ENNReal",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Project upper factor takes the supremum of reciprocal-input products over every positive vector. Negative clipping cannot alter products of positive outputs."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.maxSupportOne",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib Finset.filter and Finset.sup on ℕ",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Takes the maximum of j.val+1 over positive weights, with empty supremum zero. Thus gaps in support do not change the meaning to a count."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.lEstimator",
-      "discipline": "econ-finance",
-      "canonical_reference": "Acerbi, arXiv:cond-mat/0107190, Definitions 5.1 and 5.2 (finite spectral statistic)",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Ascending rank sum with arbitrary real coefficients. The simplex is a separate assumption. Acerbi uses the opposite sign for risk, while this is a yield."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.orderStat",
-      "discipline": "econ-finance",
-      "canonical_reference": "Acerbi, arXiv:cond-mat/0107190, Definitions 5.1 and 5.2 (finite spectral statistic) | Mathlib Tuple.sort and its monotonicity property",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "A sorting permutation preserves multiplicity. Rank zero selects the smallest value and rank n−1 the largest for n positive."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.dualDistortion",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib max, le_max_left and le_max_right on ENNReal",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The larger of the two directional suprema is the worst multiplicative deviation from product one. Either direction can be infinite."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsProbSimplex",
-      "discipline": "econ-finance",
-      "canonical_reference": "Boyd and Vandenberghe, Convex Optimization (2004), §§2.2, 2.4 and 3.1 | Mathlib stdSimplex",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Nonnegative weights sum to one. Zeros and point masses are allowed, and empty support is impossible."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsConcaveOnPos",
-      "discipline": "econ-finance",
-      "canonical_reference": "Boyd and Vandenberghe, Convex Optimization (2004), §§2.2, 2.4 and 3.1 | Mathlib ConcaveOn",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The orthant is convex. Both mixing endpoints are present and Jensen’s inequality has the concave orientation."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.cvarWeights",
-      "discipline": "econ-finance",
-      "canonical_reference": "Acerbi, arXiv:cond-mat/0107190, Definitions 5.1 and 5.2 (finite spectral statistic)",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Uniform mass 1/m on the first m ranks and zero after them. For 1≤m≤n this is a spectrum of total mass one, including m=n."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.cvar",
-      "discipline": "econ-finance",
-      "canonical_reference": "Acerbi, arXiv:cond-mat/0107190, Definitions 5.1 and 5.2 (finite spectral statistic) | Acerbi and Tasche, Expected Shortfall: a natural coherent alternative to Value at Risk, arXiv:cond-mat/0105191",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "With explicit n,m this averages the lowest m of n equally weighted yields at tail mass m/n. Ties count by rank. It uses the payoff convention and makes no population-law claim."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsConcaveYieldAggregator",
-      "discipline": "econ-finance",
-      "canonical_reference": "Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means | Boyd and Vandenberghe, Convex Optimization (2004), §§2.2, 2.4 and 3.1",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Conjoins precisely the five yield requirements with concavity in the same dimension. Strict increase is separate."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsYieldAggregator",
-      "discipline": "econ-finance",
-      "canonical_reference": "Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The report defines this class by positivity, symmetry, positive degree-one homogeneity, weak monotonicity and normalization. There is no imposed risk translation law or differentiability."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsNormalized",
-      "discipline": "econ-finance",
-      "canonical_reference": "Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The unit input has value one. Together with positive homogeneity this gives idempotence on every positive constant vector."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.onesVec",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib Pi.one_apply",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Constant one at every Fin n index, with n explicit. This is the multiplicative unit for coordinatewise products."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsMonotoneOnPos",
-      "discipline": "econ-finance",
-      "canonical_reference": "Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means | Mathlib MonotoneOn",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Weak comparison for every ordered pair of positive vectors using pointwise order."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsPosHomog",
-      "discipline": "econ-finance",
-      "canonical_reference": "Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means | Boyd and Vandenberghe, Convex Optimization (2004), §§2.2, 2.4 and 3.1",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Degree one under every positive real scale on the open orthant. Scaling by zero would leave that domain."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsSymmetric",
-      "discipline": "econ-finance",
-      "canonical_reference": "Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means | Mathlib Equiv.Perm",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "All permutations act by precomposition on all positive vectors, including those with ties."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsPosMap",
-      "discipline": "econ-finance",
-      "canonical_reference": "Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means | Mathlib Set.MapsTo",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Maps the open orthant into the open positive ray. No assumption on other inputs or continuity."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.survivalFactor",
-      "discipline": "econ-finance",
-      "canonical_reference": "Donoho and Huber, The Notion of Breakdown Point (1983), replacement contamination as a comparison | Mathlib le_csInf and csInf_le",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Real infimum along the stated baseline over all ε>0 including ε>1. It need not be attained. The report defines this statistic explicitly and makes no general replacement-breakdown identification."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.dropVec",
-      "discipline": "econ-finance",
-      "canonical_reference": "Donoho and Huber, The Notion of Breakdown Point (1983), replacement contamination as a comparison | Mathlib Fin.val and Nat.sub",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Specific common-shock experiment with n−k ones and k equal ε entries. Theorem ranges ensure k≤n. This is a deterministic scenario, with no arbitrary replacement quantifier."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.geomCVaR",
-      "discipline": "econ-finance",
-      "canonical_reference": "Acerbi, arXiv:cond-mat/0107190, Definitions 5.1 and 5.2 (finite spectral statistic) | Hardy, Littlewood and Pólya, Inequalities, chapter II, arithmetic, geometric and harmonic means",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The project composite is the geometric mean of the lower r and r+1 averages in dimension 2r. It does not assert that this composite is a linear spectral statistic."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.balancedDomain",
-      "discipline": "econ-finance",
-      "canonical_reference": "Páles and Pasteczka, arXiv:1710.02060, §2.2, homogeneous deviation means E(x,t) = f(x/t) | Mathlib Finset.card",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "With p positive entries and all others zero the limiting score sum at zero from above is 2p−n. The strict majority test excludes equality. C5 asserts continuity there without a separate maximality theorem."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.posIdx",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib Finset.univ and Finset.filter",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Tests strict positivity at each index. Both zeros and negative entries are excluded and equal positive observations keep their distinct indices."
+      "notes": "Every coordinate must exceed zero. A single zero fails."
     },
     {
       "decl": "DualityConcavityMultipleAggregators.IsNonnegVec",
       "discipline": "econ-finance",
-      "canonical_reference": "Boyd and Vandenberghe, Convex Optimization (2004), §§2.2, 2.4 and 3.1 | Mathlib Pi pointwise order",
+      "canonical_reference": "Mathlib 4, Set.Ici, Set.pi",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "The closed orthant includes zero entries. No condition on the number of positive entries is hidden here."
+      "notes": "Every coordinate is nonnegative. The zero vector qualifies and one negative entry fails."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.invVec",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Pi.inv_apply, inv_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Inverts each coordinate. Reciprocal yields use positive inputs, so the zero fallback is outside positive-vector duality."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.onesVec",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Pi.one_apply",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real unit is repeated at every index."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.IsPosMap",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Set.MapsTo, Set.Ioi",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The output must be strictly positive on every strictly positive input vector."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.IsSymmetric",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Equiv.Perm, Function.comp",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "On positive inputs, precomposition ranges over every permutation, including transpositions."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.IsPosHomog",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Pi.smul_apply, smul_eq_mul",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For positive inputs and c > 0, scaling the input by c scales the output by c."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.IsMonotoneOnPos",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, MonotoneOn, Pi.le_def",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For two positive vectors, weak product order gives weak output order."
     },
     {
       "decl": "DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos",
       "discipline": "econ-finance",
-      "canonical_reference": "Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means | Mathlib StrictMonoOn",
+      "canonical_reference": "Mathlib 4, StrictMonoOn, Pi.le_def",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "Weak order in every coordinate and strict order somewhere is the strict product order. One or many coordinates can increase."
+      "notes": "For two positive vectors, all coordinates weakly increase and at least one strictly increases. This is strict product order."
     },
     {
-      "decl": "DualityConcavityMultipleAggregators.balancedScoreSum",
+      "decl": "DualityConcavityMultipleAggregators.IsNormalized",
       "discipline": "econ-finance",
-      "canonical_reference": "Páles and Pasteczka, arXiv:1710.02060, §2.2, homogeneous deviation means E(x,t) = f(x/t) | Mathlib Finset.sum",
+      "canonical_reference": "Mathlib 4, Pi.one_apply",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "Sums all deviations h(yᵢ/t) at a common positive scale. Zero observations still contribute to the equation."
+      "notes": "The output at the all-ones vector is exactly one."
     },
     {
-      "decl": "DualityConcavityMultipleAggregators.balancedScore",
+      "decl": "DualityConcavityMultipleAggregators.IsConcaveOnPos",
       "discipline": "econ-finance",
-      "canonical_reference": "Páles and Pasteczka, arXiv:1710.02060, §2.2, homogeneous deviation means E(x,t) = f(x/t)",
+      "canonical_reference": "Mathlib 4, ConcaveOn",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "The particular generator is u−1 up to one and 1−1/u above one. It vanishes at one and is inversion-antisymmetric for u>0. At zero it contributes −1."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.balancedDeviationMean",
-      "discipline": "econ-finance",
-      "canonical_reference": "Páles and Pasteczka, arXiv:1710.02060, §2.2, homogeneous deviation means E(x,t) = f(x/t) | Lean Classical.epsilon_spec",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The named n-ary choice is pinned by existence and uniqueness of the positive root on the stated domains. A total choice off those domains carries no statistical guarantee."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.centralElemSymQuot",
-      "discipline": "econ-finance",
-      "canonical_reference": "Sra, arXiv:1803.10141, §2, equations (2.1), (2.3) and (2.5) | Hardy, Littlewood and Pólya, Inequalities, chapter II, arithmetic, geometric and harmonic means",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The named family takes n explicitly. For n=2r+1 the ratio is e_(r+1)/e_r. For n=2r the square root spans two degrees, giving homogeneity one and the geometric mean for n=2."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.elemSym",
-      "discipline": "econ-finance",
-      "canonical_reference": "Sra, arXiv:1803.10141, §2, equations (2.1), (2.3) and (2.5) | Mathlib Finset.powersetCard",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Unnormalized sum of square-free products over index subsets. Degree zero gives one, degree above dimension gives zero, and repeated values at distinct indices count separately."
+      "notes": "For positive vectors and real θ in [0,1], pointwise convex combinations stay positive. Both endpoints and the concave inequality direction agree."
     },
     {
       "decl": "DualityConcavityMultipleAggregators.IsSuperadditiveOnPos",
       "discipline": "econ-finance",
-      "canonical_reference": "Boyd and Vandenberghe, Convex Optimization (2004), §§2.2, 2.4 and 3.1 | Grabisch, Marichal, Mesiar and Pap, Aggregation Functions (2009), aggregation properties and means",
+      "canonical_reference": "Mathlib 4, Pi.add_apply, Set.Ioi",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "The sum of outputs is bounded above by the output on the sum. Scaling by a positive scalar bridges this and Jensen concavity under homogeneity."
+      "notes": "For positive input vectors, the value on the sum dominates the sum of values."
     },
     {
-      "decl": "DualityConcavityMultipleAggregators.deleteCoord",
+      "decl": "DualityConcavityMultipleAggregators.IsYieldAggregator",
       "discipline": "econ-finance",
-      "canonical_reference": "Sra, arXiv:1803.10141, §2, equations (2.1), (2.3) and (2.5) | Mathlib Fin.succAbove",
+      "canonical_reference": "Mathlib 4, Set.MapsTo, Equiv.Perm, MonotoneOn, Pi.smul_apply, Pi.one_apply",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "Precomposition skips the selected index and retains all other indices in order, changing length m+1 to m."
+      "notes": "Combines positivity, symmetry, degree one, weak monotonicity and normalization on the positive orthant."
     },
     {
-      "decl": "DualityConcavityMultipleAggregators.parallelSum",
+      "decl": "DualityConcavityMultipleAggregators.IsConcaveYieldAggregator",
       "discipline": "econ-finance",
-      "canonical_reference": "Sra, arXiv:1803.10141, §2, equations (2.1), (2.3) and (2.5)",
+      "canonical_reference": "Mathlib 4, ConcaveOn, MonotoneOn",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "ab/(a+b) equals the inverse of the sum of the inverses on positive scalars. It is half the harmonic mean, so no factor of two enters the recurrence."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.elemSymQuot",
-      "discipline": "econ-finance",
-      "canonical_reference": "Sra, arXiv:1803.10141, §2, equations (2.1), (2.3) and (2.5)",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The raw consecutive ratio e_k/e_(k−1) takes n,k explicitly. It has no binomial factor. At k=1 it is the sum, and at k=n it is the inverse of the sum of reciprocals on positive data."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.centralQuotientDomain",
-      "discipline": "econ-finance",
-      "canonical_reference": "Sra, arXiv:1803.10141, §2, equations (2.1), (2.3) and (2.5) | Mathlib AnalyticOnNhd and IsOpen",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The specified open region tests both polynomial signs separately. It allows signed coordinates. The positive-count criterion applies only to nonnegative vectors. No assertion of a largest analytic domain."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.filteredAM",
-      "discipline": "econ-finance",
-      "canonical_reference": "Hardy, Littlewood and Pólya, Inequalities, chapter II, arithmetic, geometric and harmonic means | Damodaran, Investment Valuation, 3rd ed., chapters 17 and 18 on relative valuation and earnings multiples",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Arithmetic average of individual P/E ratios over E>0. The denominator counts firms, with each firm receiving equal weight."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.filteredAgg",
-      "discipline": "econ-finance",
-      "canonical_reference": "Damodaran, Investment Valuation, 3rd ed., chapters 17 and 18 on relative valuation and earnings multiples | Mathlib Finset.sum",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Both totals use exactly E>0. Their ratio is the earnings-weighted mean of retained multiples. The formula omits the excluded prices too."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.filteredHM",
-      "discipline": "econ-finance",
-      "canonical_reference": "Hardy, Littlewood and Pólya, Inequalities, chapter II, arithmetic, geometric and harmonic means | Damodaran, Investment Valuation, 3rd ed., chapters 17 and 18 on relative valuation and earnings multiples",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Input is yield E/P. Count divided by the sum of positive yields is the harmonic mean of the retained multiples P/E. The retained prices are positive in C9."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.mergeLastTwoPairs",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib Prod componentwise addition and Fin | Damodaran, Investment Valuation, 3rd ed., chapters 17 and 18 on relative valuation and earnings multiples",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Preserves the first k pairs and adds the final two by component. Both total amounts are conserved, including the two-to-one case."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsPosPairVec",
-      "discipline": "econ-finance",
-      "canonical_reference": "Damodaran, Investment Valuation, 3rd ed., chapters 17 and 18 on relative valuation and earnings multiples | Boyd and Vandenberghe, Convex Optimization (2004), §§2.2, 2.4 and 3.1",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Each numerator and denominator is strictly positive. C10 separately gives the nonempty dimension wherever an aggregate ratio is asserted."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.mmTaxMultiple",
-      "discipline": "econ-finance",
-      "canonical_reference": "Modigliani and Miller, Corporate Income Taxes and the Cost of Capital: A Correction (1963), permanent debt tax shield | Damodaran, Investment Valuation, 3rd ed., chapters 17 and 18 on relative valuation and earnings multiples",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "The assumed permanent shield τD leaves P+D−τD. The project divides its sum by total X. This is a conditional three-input model with one common tax rate, without a separate cash adjustment or a general empirical valuation assertion."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.mergeLastTwoTriples",
-      "discipline": "econ-finance",
-      "canonical_reference": "Mathlib Prod componentwise addition and Fin | Modigliani and Miller, Corporate Income Taxes and the Cost of Capital: A Correction (1963), permanent debt tax shield",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Preserves the first k and adds P, D and X separately at index k. With common τ this preserves the adjusted numerator as well as total earnings."
-    },
-    {
-      "decl": "DualityConcavityMultipleAggregators.IsAdmissibleTriple",
-      "discipline": "econ-finance",
-      "canonical_reference": "Modigliani and Miller, Corporate Income Taxes and the Cost of Capital: A Correction (1963), permanent debt tax shield | Damodaran, Investment Valuation, 3rd ed., chapters 17 and 18 on relative valuation and earnings multiples",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Equity P and operating earnings X are positive and perpetual debt D can be zero. The report states this admissibility test. Negative debt and loss firms are outside C11."
+      "notes": "Adds concavity on the positive orthant to all five yield conditions with the same map."
     },
     {
       "decl": "DualityConcavityMultipleAggregators.recipMultipleAgg",
       "discipline": "econ-finance",
-      "canonical_reference": "Mathlib Pi.inv_apply, inv_pos and inv_zero on ℝ",
+      "canonical_reference": "Mathlib 4, inv_pos, Pi.inv_apply",
       "restrictions": [],
       "stated_in": [
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "The 46th Challenge.lean definition lies outside the 45 theorem-reachable definitions. It converts multiples to yields coordinatewise, applies ψ, then inverts the result. For positive inputs and a positive map both inversions are well-defined. Lean assigns zero to the inverse of zero in the total extension."
+      "notes": "Invert positive multiples, aggregate the yields, then invert the positive output. The total function itself has no guard. No compared claim uses it."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.dualityUpper",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, iSup, ENNReal.ofReal",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Takes the supremum of the product over positive vectors, with unbounded values represented by top. A map positive on that orthant prevents clipping."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.dualityLower",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, iSup, ENNReal.ofReal, inv_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Takes the supremum over positive vectors after inverting the real product and embedding it. A map positive on that orthant ensures the product cannot vanish."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.dualDistortion",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, max, ENNReal.ofReal",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For maps positive on the positive orthant, distortion is the greater of the two extended suprema and retains infinity."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.dropVec",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Fin.val, Nat.sub",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For k ≤ n, indices below n−k carry one. The final k carry ε, including all positions at k=n."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.survivalFactor",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, sInf, csInf_le, le_csInf",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For k ≤ n the real infimum uses every ε > 0. Taking ε=1 supplies a sample. Positivity of the map on positive vectors gives zero as a lower bound."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.orderStat",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Tuple.sort, Tuple.monotone_sort",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A permutation sorts upwards and retains ties. The rank j in Fin n starts at zero."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.IsProbSimplex",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, stdSimplex",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Weights are nonnegative and sum to one. Zeros are allowed. Empty weights cannot sum to one."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.maxSupportOne",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.filter, Finset.sup",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The last strictly positive position plus one is returned, with zero for empty support."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.lEstimator",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Tuple.sort, Finset.sum",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Weights attach to ascending ranks. Repeated observations retain distinct positions. The OWA claims use simplex weights."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.cvarWeights",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.filter, inv_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For 1 ≤ m ≤ n, exactly the first m ranks receive reciprocal real mass 1/m each."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.cvar",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Tuple.sort, Finset.sum, Finset.filter",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The equal-mass empirical lower tail uses 1 ≤ m ≤ n in yield units. No loss sign or interpolation."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.geomCVaR",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Real.sqrt, Real.sqrt_pos, Tuple.sort",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For r ≥ 1, averages the lowest r and the lowest r+1 of the same 2r positive yields separately. Takes their geometric mean."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.elemSym",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.powersetCard, Finset.prod, Finset.sum",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Sums once per index subset without normalization. Degree zero gives one and degrees above n give zero."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.elemSymQuot",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.powersetCard, div_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For 1 ≤ k ≤ n and positive entries, consecutive degrees are k and k−1. The latter polynomial is positive, including e₀=1."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.parallelSum",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, div_pos, add_pos, mul_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For positive a and b, the ratio ab/(a+b) is half the two-input harmonic mean."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.deleteCoord",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Fin.succAbove",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For i in Fin (m+1), composition skips exactly i in order, giving length m."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.centralElemSymQuot",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.powersetCard, Real.sqrt, div_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Uses h=floor(n/2). Odd uses e(h+1)/e(h), even takes the root of e(h+1)/e(h−1). C8 gives positivity on positive inputs for n ≥ 2 and C9 extends positivity to Ω for n ≥ 3. The two-peer boundary has root zero."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.balancedScore",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Set.Iic, inv_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The lower branch includes one and yields −1 at zero. Only u>1 is inverted. For positive u inversion swaps the sign."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.balancedScoreSum",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.sum, div_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For a positive trial root t, scores each ratio yᵢ/t before summing. Zero yields contribute −1."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.balancedDeviationMean",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Classical.epsilon_spec, ExistsUnique",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Choice requires a positive root of the score sum. For n ≥ 2, C5 proves existence and uniqueness on positive vectors and on nonnegative vectors with a strict majority of positive entries. No value outside is interpreted."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.posIdx",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.filter, Set.Ioi",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Strictly positive indices only. Both zeros and losses are omitted."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.balancedDomain",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.card, Set.Ici",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "All entries are nonnegative and strictly more than half are positive. The integer test 2 count > n excludes a tie. C5 asserts relative continuity on this set."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.filteredHM",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.filter, Finset.sum_pos, div_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For a nonempty set of positive yields, count divided by their sum is the harmonic mean of retained reciprocal multiples."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.filteredAgg",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.filter, Finset.sum_pos, div_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "With positive prices and at least one positive earning, both totals use the positive earnings filter. Dividing totals weights individual multiples by earnings."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.filteredAM",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.filter, Finset.sum, div_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "With positive prices and at least one positive earning, averages individual P/E values with equal weight over peers with positive earnings."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.centralQuotientDomain",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.powersetCard, Set.Ioi, AnalyticOnNhd",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Both polynomials selected by the parity of n must be strictly positive. Signed vectors can qualify. The support test in C9 requires nonnegativity."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.IsPosPairVec",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Set.Ioi, Set.prod",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Both V and X must be strictly positive for every peer."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.mergeLastTwoPairs",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Fin.val, Prod.fst_add, Prod.snd_add",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For input length k+2, retains the prefix of length k and adds V and X separately. At k=0 this leaves one pair."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.IsAdmissibleTriple",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Set.Ioi, Set.Ici, Set.prod",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Equity P > 0, debt D ≥ 0 and operating earnings X > 0. Zero debt is admissible."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.mergeLastTwoTriples",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Fin.val, Prod.fst_add, Prod.snd_add",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For input length k+2, the last two firms contribute separate sums of equity, debt and earnings. The prefix is unchanged."
+    },
+    {
+      "decl": "DualityConcavityMultipleAggregators.mmTaxMultiple",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathlib 4, Finset.sum_add_distrib, Finset.mul_sum, Finset.sum_pos",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "C11 uses n ≥ 1 admissible triples and 0 ≤ τ < 1. The formula subtracts τD from P+D per firm before dividing the total by aggregate X. The perpetual-debt shield is a model assumption."
     }
   ],
   "claims": [
     {
-      "id": "C1",
       "claim_id": "C1",
       "lean_theorem": "DualityConcavityMultipleAggregators.lEstimator_even_duality_infinite",
-      "is_main": true,
-      "informal_statement": "For every natural number `r >= 1` (even peer count `n = 2r >= 2`) and every probability-simplex weight vector `w : Fin (2 * r) -> R` (`IsProbSimplex w`), writing `s = maxSupportOne w`:\n1. `dualDistortion (lEstimator w) = +infty`.\n2. If `r + 1 <= s`, then `dualityUpper (lEstimator w) = +infty`.\n3. If `s <= r`, then `dualityLower (lEstimator w) = +infty` and `dualityUpper (lEstimator w) = 1`.",
-      "lean_statement_sha256": "f66e58da31aabf1d4a513eacb3ae990bc85d7ed48b10a44792fb5092ad883d6e",
       "nonvacuous_witness": "DualityConcavityMultipleAggregators.Sanity.lEstimator_even_duality_infinite_nonvacuous",
       "witness_coverage": "required",
+      "is_main": true,
+      "informal_statement": "Statement: For every natural number `r >= 1` (even peer count `n = 2r >= 2`) and every probability-simplex weight vector `w : Fin (2 * r) -> R` (`IsProbSimplex w`), writing `s = maxSupportOne w`:\n1. `dualDistortion (lEstimator w) = +infty`.\n2. If `r + 1 <= s`, then `dualityUpper (lEstimator w) = +infty`.\n3. If `s <= r`, then `dualityLower (lEstimator w) = +infty` and `dualityUpper (lEstimator w) = 1`.",
+      "lean_statement_sha256": "f66e58da31aabf1d4a513eacb3ae990bc85d7ed48b10a44792fb5092ad883d6e",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C2",
       "claim_id": "C2",
       "lean_theorem": "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness",
-      "is_main": true,
-      "informal_statement": "For every natural number `r >= 1` (odd peer count `n = 2r + 1 >= 3`) and every probability-simplex weight vector `w : Fin (2 * r + 1) -> R` (`IsProbSimplex w`), writing `s = maxSupportOne w` and `midIdx = <r, ...>`:\n1. `dualDistortion (lEstimator w) < +infty` if and only if `s = r + 1`.\n2. `s = r + 1` if and only if `0 < w midIdx` and `w j = 0` for all `j : Fin (2 * r + 1)` with `r < j.val`.\n3. If `r + 2 <= s`, then `dualityUpper (lEstimator w) = +infty`.\n4. If `s <= r`, then `dualityLower (lEstimator w) = +infty`.\n5. If `s = r + 1`, then `dualityUpper (lEstimator w) = 1`, `dualityLower (lEstimator w) = ENNReal.ofReal ((w midIdx)^2)^{-1}`, and `dualDistortion (lEstimator w) = ENNReal.ofReal ((w midIdx)^2)^{-1}`.\n6. `dualDistortion (lEstimator w) = 1` if and only if `w = Pi.single midIdx 1` (the sample median).\n7. The sample median `lEstimator (Pi.single midIdx 1)` is not concave on `R_{>0}^{2r + 1}` (`not IsConcaveOnPos`).",
-      "lean_statement_sha256": "9146c54500c91f610b41718c4ff305716b3652cd5cca4312d124440b88b3a8a5",
       "nonvacuous_witness": "DualityConcavityMultipleAggregators.Sanity.lEstimator_odd_support_and_median_uniqueness_nonvacuous",
       "witness_coverage": "required",
+      "is_main": true,
+      "informal_statement": "Statement: For every natural number `r >= 1` (odd peer count `n = 2r + 1 >= 3`) and every probability-simplex weight vector `w : Fin (2 * r + 1) -> R` (`IsProbSimplex w`), writing `s = maxSupportOne w` and `midIdx = <r, ...>`:\n1. `dualDistortion (lEstimator w) < +infty` if and only if `s = r + 1`.\n2. `s = r + 1` if and only if `0 < w midIdx` and `w j = 0` for all `j : Fin (2 * r + 1)` with `r < j.val`.\n3. If `r + 2 <= s`, then `dualityUpper (lEstimator w) = +infty`.\n4. If `s <= r`, then `dualityLower (lEstimator w) = +infty`.\n5. If `s = r + 1`, then `dualityUpper (lEstimator w) = 1`, `dualityLower (lEstimator w) = ENNReal.ofReal ((w midIdx)^2)^{-1}`, and `dualDistortion (lEstimator w) = ENNReal.ofReal ((w midIdx)^2)^{-1}`.\n6. `dualDistortion (lEstimator w) = 1` if and only if `w = Pi.single midIdx 1` (the sample median).\n7. The sample median `lEstimator (Pi.single midIdx 1)` is not concave on `R_{>0}^{2r + 1}` (`not IsConcaveOnPos`).",
+      "lean_statement_sha256": "32420f0254a5353f29dd8000d54a371d353bcca00a2523d9982a38eb69357f04",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C3",
       "claim_id": "C3",
       "lean_theorem": "DualityConcavityMultipleAggregators.coherent_owa_concavity_and_minimax_duality",
-      "is_main": true,
-      "informal_statement": "1. For every natural number `n >= 1` and every `w : Fin n -> R` with `IsProbSimplex w`, `lEstimator w` is concave on `R_{>0}^n` (`IsConcaveOnPos (lEstimator w)`) if and only if `w` is nonincreasing (`Antitone w`) (classical spectral-risk coherence; cf. Acerbi, 2002).\n2. For every natural number `r >= 1` (odd peer count `n = 2r + 1 >= 3`), `cvar (2 * r + 1) (r + 1)` on `Fin (2 * r + 1) -> R` is a concave yield aggregator with `dualDistortion (cvar (2 * r + 1) (r + 1)) = ENNReal.ofReal ((r + 1)^2)`, and for every `w : Fin (2 * r + 1) -> R` with `IsProbSimplex w` and `IsConcaveOnPos (lEstimator w)`, `ENNReal.ofReal ((r + 1)^2) <= dualDistortion (lEstimator w)`, with equality if and only if `w = cvarWeights (2 * r + 1) (r + 1)`.",
-      "lean_statement_sha256": "e44bd888538f28d733d8620c2ff256854003a1675445c4a9e6d4fb2e61f8bc1d",
-      "nonvacuous_witness": "",
+      "nonvacuous_witness": null,
       "witness_coverage": "inapplicable",
+      "is_main": true,
+      "informal_statement": "Statement:\n1. For every natural number `n >= 1` and every `w : Fin n -> R` with `IsProbSimplex w`, `lEstimator w` is concave on `R_{>0}^n` (`IsConcaveOnPos (lEstimator w)`) if and only if `w` is nonincreasing (`Antitone w`) (classical spectral-risk coherence; cf. Acerbi, 2002).\n2. For every natural number `r >= 1` (odd peer count `n = 2r + 1 >= 3`), `cvar (2 * r + 1) (r + 1)` on `Fin (2 * r + 1) -> R` is a concave yield aggregator with `dualDistortion (cvar (2 * r + 1) (r + 1)) = ENNReal.ofReal ((r + 1)^2)`, and for every `w : Fin (2 * r + 1) -> R` with `IsProbSimplex w` and `IsConcaveOnPos (lEstimator w)`, `ENNReal.ofReal ((r + 1)^2) <= dualDistortion (lEstimator w)`, with equality if and only if `w = cvarWeights (2 * r + 1) (r + 1)`.",
+      "lean_statement_sha256": "e44bd888538f28d733d8620c2ff256854003a1675445c4a9e6d4fb2e61f8bc1d",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C4",
       "claim_id": "C4",
       "lean_theorem": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
-      "is_main": true,
-      "informal_statement": "For every natural number `r >= 1` (even peer count `n = 2r >= 2`), the even-`n` Geometric-CVaR aggregator `geomCVaR r y = sqrt(cvar (2 * r) r y * cvar (2 * r) (r + 1) y)` satisfies:\n1. `IsConcaveYieldAggregator (geomCVaR r)`.\n2. `dualityUpper (geomCVaR r) = 1`, `dualityLower (geomCVaR r) = ENNReal.ofReal (r * (r + 1))`, and `dualDistortion (geomCVaR r) = ENNReal.ofReal (r * (r + 1))`.\n3. For every natural number `k` with `1 <= k <= 2 * r`, `survivalFactor (geomCVaR r) k` equals `sqrt(((r - k) * (r + 1 - k)) / (r * (r + 1)))` if `k <= r - 1`, and `0` otherwise.\n4. For every natural number `k` with `1 <= k <= r - 1`, `0 < survivalFactor (geomCVaR r) k`.",
-      "lean_statement_sha256": "80eb131857e302df7864db0e4f44dbc8956175ce7bb1d5181c06058288171552",
       "nonvacuous_witness": "DualityConcavityMultipleAggregators.Sanity.geomCVaR_even_wall_breaker_nonvacuous",
       "witness_coverage": "required",
+      "is_main": true,
+      "informal_statement": "Statement: For every natural number `r >= 1` (even peer count `n = 2r >= 2`), the even-`n` Geometric-CVaR aggregator `geomCVaR r y = sqrt(cvar (2 * r) r y * cvar (2 * r) (r + 1) y)` satisfies:\n1. `IsConcaveYieldAggregator (geomCVaR r)`.\n2. `dualityUpper (geomCVaR r) = 1`, `dualityLower (geomCVaR r) = ENNReal.ofReal (r * (r + 1))`, and `dualDistortion (geomCVaR r) = ENNReal.ofReal (r * (r + 1))`.\n3. For every natural number `k` with `1 <= k <= 2 * r`, `survivalFactor (geomCVaR r) k` equals `sqrt(((r - k) * (r + 1 - k)) / (r * (r + 1)))` if `k <= r - 1`, and `0` otherwise.\n4. For every natural number `k` with `1 <= k <= r - 1`, `0 < survivalFactor (geomCVaR r) k`.",
+      "lean_statement_sha256": "80eb131857e302df7864db0e4f44dbc8956175ce7bb1d5181c06058288171552",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C5",
       "claim_id": "C5",
       "lean_theorem": "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean",
-      "is_main": true,
-      "informal_statement": "1. For every natural number `n >= 3`, every map `psi : (Fin n -> R) -> R` satisfying `IsPosMap psi`, `IsSymmetric psi`, `IsPosHomog psi`, and `IsConcaveOnPos psi` (without assuming monotonicity or normalization), and every natural number `k` with `1 <= k` and `2 * k < n`:\n   - `ENNReal.ofReal (((n - k) / (n - 2 * k)) * survivalFactor psi k) <= dualityUpper psi * (dualityLower psi)^(1/2)`.\n   - `ENNReal.ofReal (((n - k) / (n - 2 * k)) * survivalFactor psi k) <= (dualDistortion psi)^(3/2)`.\n   - If `dualDistortion psi = 1`, then `survivalFactor psi k <= (n - 2 * k) / (n - k)`.\n2. For every natural number `n >= 2`, the Balanced-Score Deviation Mean `balancedDeviationMean n` on `Fin n -> R` satisfies:\n   - On every `y` with `IsPosVec y`, `0 < balancedDeviationMean n y`, `balancedScoreSum y (balancedDeviationMean n y) = 0`, and `balancedDeviationMean n y` is the unique positive root `t > 0` of `balancedScoreSum y t = 0`.\n   - `IsConcaveYieldAggregator (balancedDeviationMean n)`, `IsStrictMonoCoordOnPos (balancedDeviationMean n)`, and `dualDistortion (balancedDeviationMean n) = 1`.\n   - For every `k` with `1 <= k < n`, `survivalFactor (balancedDeviationMean n) k = max ((n - 2 * k) / (n - k)) 0`, and `survivalFactor (balancedDeviationMean n) n = 0` (simultaneously attaining Part 1 equality at every admissible `(n, k)`).\n   - On every `y in balancedDomain n`, `0 < balancedDeviationMean n y`, `balancedScoreSum y (balancedDeviationMean n y) = 0`, and `balancedDeviationMean n y` is the unique positive root `t > 0` of `balancedScoreSum y t = 0`.\n   - `ContinuousOn (balancedDeviationMean n) (balancedDomain n)`.",
-      "lean_statement_sha256": "c6932f4ab9ef8776e1e02dfe88236ca2ad9606a9cff9999104f40d478b4fa427",
-      "nonvacuous_witness": "",
+      "nonvacuous_witness": null,
       "witness_coverage": "inapplicable",
+      "is_main": true,
+      "informal_statement": "Statement:\n1. For every natural number `n >= 3`, every map `psi : (Fin n -> R) -> R` satisfying `IsPosMap psi`, `IsSymmetric psi`, `IsPosHomog psi`, and `IsConcaveOnPos psi` (without assuming monotonicity or normalization), and every natural number `k` with `1 <= k` and `2 * k < n`:\n   - `ENNReal.ofReal (((n - k) / (n - 2 * k)) * survivalFactor psi k) <= dualityUpper psi * (dualityLower psi)^(1/2)`.\n   - `ENNReal.ofReal (((n - k) / (n - 2 * k)) * survivalFactor psi k) <= (dualDistortion psi)^(3/2)`.\n   - If `dualDistortion psi = 1`, then `survivalFactor psi k <= (n - 2 * k) / (n - k)`.\n2. For every natural number `n >= 2`, the Balanced-Score Deviation Mean `balancedDeviationMean n` on `Fin n -> R` satisfies:\n   - On every `y` with `IsPosVec y`, `0 < balancedDeviationMean n y`, `balancedScoreSum y (balancedDeviationMean n y) = 0`, and `balancedDeviationMean n y` is the unique positive root `t > 0` of `balancedScoreSum y t = 0`.\n   - `IsConcaveYieldAggregator (balancedDeviationMean n)`, `IsStrictMonoCoordOnPos (balancedDeviationMean n)`, and `dualDistortion (balancedDeviationMean n) = 1`.\n   - For every `k` with `1 <= k < n`, `survivalFactor (balancedDeviationMean n) k = max ((n - 2 * k) / (n - k)) 0`, and `survivalFactor (balancedDeviationMean n) n = 0` (simultaneously attaining Part 1 equality at every admissible `(n, k)`).\n   - On every `y in balancedDomain n`, `0 < balancedDeviationMean n y`, `balancedScoreSum y (balancedDeviationMean n y) = 0`, and `balancedDeviationMean n y` is the unique positive root `t > 0` of `balancedScoreSum y t = 0`.\n   - `ContinuousOn (balancedDeviationMean n) (balancedDomain n)`.",
+      "lean_statement_sha256": "c6932f4ab9ef8776e1e02dfe88236ca2ad9606a9cff9999104f40d478b4fa427",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C6",
       "claim_id": "C6",
       "lean_theorem": "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
-      "is_main": true,
-      "informal_statement": "1. For all natural numbers `n, k` with `2 <= n`, `n <= 2 * k`, `k <= n`, and every map `psi : (Fin n -> R) -> R` satisfying `IsPosMap psi`, `IsSymmetric psi`, `IsPosHomog psi`, and `IsMonotoneOnPos psi` (without assuming concavity or normalization):\n   - If `k <= n - 1` and `dualityUpper psi < +infty`, then for every real `u` with `0 < u < 1`, `psi (dropVec n k u) <= sqrt(u * (dualityUpper psi).toReal)`.\n   - If `0 < survivalFactor psi k`, then `dualityUpper psi = +infty` and `dualDistortion psi = +infty`.\n2. Sharpness at even `n = 2r`: for every natural number `r >= 1` and every real `u` with `0 < u < 1`, both `balancedDeviationMean (2 * r) (dropVec (2 * r) r u) = sqrt u` and `centralElemSymQuot (2 * r) (dropVec (2 * r) r u) = sqrt u`.",
-      "lean_statement_sha256": "d57e7bd90b42d2bb9df6fe385e37978794193e7366d2423a8a5d1e049f568873",
-      "nonvacuous_witness": "",
+      "nonvacuous_witness": null,
       "witness_coverage": "inapplicable",
+      "is_main": true,
+      "informal_statement": "Statement:\n1. For all natural numbers `n, k` with `2 <= n`, `n <= 2 * k`, `k <= n`, and every map `psi : (Fin n -> R) -> R` satisfying `IsPosMap psi`, `IsSymmetric psi`, `IsPosHomog psi`, and `IsMonotoneOnPos psi` (without assuming concavity or normalization):\n   - If `k <= n - 1` and `dualityUpper psi < +infty`, then for every real `u` with `0 < u < 1`, `psi (dropVec n k u) <= sqrt(u * (dualityUpper psi).toReal)`.\n   - If `0 < survivalFactor psi k`, then `dualityUpper psi = +infty` and `dualDistortion psi = +infty`.\n2. Sharpness at even `n = 2r`: for every natural number `r >= 1` and every real `u` with `0 < u < 1`, both `balancedDeviationMean (2 * r) (dropVec (2 * r) r u) = sqrt u` and `centralElemSymQuot (2 * r) (dropVec (2 * r) r u) = sqrt u`.",
+      "lean_statement_sha256": "d57e7bd90b42d2bb9df6fe385e37978794193e7366d2423a8a5d1e049f568873",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C7",
       "claim_id": "C7",
       "lean_theorem": "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
-      "is_main": true,
-      "informal_statement": "1. For all natural numbers `m >= 1` and `2 <= k <= m + 1`, and every `y : Fin (m + 1) -> R` with `IsPosVec y`, `elemSymQuot (m + 1) k y = k^{-1} * sum_{i : Fin (m + 1)} parallelSum (y i) (elemSymQuot m (k - 1) (deleteCoord y i))`.\n2. For all real numbers `a, b, c, d > 0`, `parallelSum (a + c) (b + d) - (parallelSum a b + parallelSum c d) = (a * d - b * c)^2 / ((a + b) * (c + d) * (a + b + c + d))` and `0 <= parallelSum (a + c) (b + d) - (parallelSum a b + parallelSum c d)`.\n3. For all real numbers `a, b, a', b' > 0` with `a <= a'`, `b <= b'`, and `a < a' or b < b'`, `parallelSum a b < parallelSum a' b'`.\n4. For all natural numbers `n >= 1` and `1 <= k <= n`, `elemSymQuot n k` on `Fin n -> R` satisfies `IsSuperadditiveOnPos`, `IsConcaveOnPos`, and `IsStrictMonoCoordOnPos`.",
-      "lean_statement_sha256": "bcc379fd8234a2f30abb5e2602ce25761861f70960ed6cb88aacd35612a5b6fe",
-      "nonvacuous_witness": "",
+      "nonvacuous_witness": null,
       "witness_coverage": "inapplicable",
+      "is_main": false,
+      "informal_statement": "Statement (Classical Background Lemma 13, crediting Marcus & Lopes 1957, McLeod 1959, Bullen & Marcus 1961, Ando 1983, Anderson, Morley & Trapp 1984, and Sra 2018/2020):\n1. For all natural numbers `m >= 1` and `2 <= k <= m + 1`, and every `y : Fin (m + 1) -> R` with `IsPosVec y`, `elemSymQuot (m + 1) k y = k^{-1} * sum_{i : Fin (m + 1)} parallelSum (y i) (elemSymQuot m (k - 1) (deleteCoord y i))`.\n2. For all real numbers `a, b, c, d > 0`, `parallelSum (a + c) (b + d) - (parallelSum a b + parallelSum c d) = (a * d - b * c)^2 / ((a + b) * (c + d) * (a + b + c + d))` and `0 <= parallelSum (a + c) (b + d) - (parallelSum a b + parallelSum c d)`.\n3. For all real numbers `a, b, a', b' > 0` with `a <= a'`, `b <= b'`, and `a < a' or b < b'`, `parallelSum a b < parallelSum a' b'`.\n4. For all natural numbers `n >= 1` and `1 <= k <= n`, `elemSymQuot n k` on `Fin n -> R` satisfies `IsSuperadditiveOnPos`, `IsConcaveOnPos`, and `IsStrictMonoCoordOnPos`.",
+      "lean_statement_sha256": "bcc379fd8234a2f30abb5e2602ce25761861f70960ed6cb88aacd35612a5b6fe",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C8",
       "claim_id": "C8",
       "lean_theorem": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
-      "is_main": true,
-      "informal_statement": "1. For every natural number `n >= 2`, `centralElemSymQuot n` on `Fin n -> R` satisfies `IsConcaveYieldAggregator`, `IsStrictMonoCoordOnPos`, exact reciprocal self-duality `centralElemSymQuot n y * centralElemSymQuot n (invVec y) = 1` for all `y` with `IsPosVec y`, and `dualDistortion (centralElemSymQuot n) = 1`.\n2. For every natural number `r >= 1`:\n   - For every `k` with `1 <= k <= 2 * r + 1`, `survivalFactor (centralElemSymQuot (2 * r + 1)) k` equals `(r + 1 - k) / (r + 1)` if `k <= r`, and `0` otherwise.\n   - For every `k` with `1 <= k <= 2 * r`, `survivalFactor (centralElemSymQuot (2 * r)) k` equals `sqrt(((r - k) * (r + 1 - k)) / (r * (r + 1)))` if `k <= r - 1`, and `0` otherwise.\n3. For every natural number `r >= 1`, `survivalFactor (centralElemSymQuot (2 * r + 1)) r = 1 / (r + 1) = survivalFactor (balancedDeviationMean (2 * r + 1)) r`, and for every `k` with `1 <= k < r`, the survival difference `survivalFactor (balancedDeviationMean (2 * r + 1)) k - survivalFactor (centralElemSymQuot (2 * r + 1)) k` equals `(k * (r - k)) / ((2 * r + 1 - k) * (r + 1)) > 0`.\n4. For every natural number `r >= 2` and every `k` with `1 <= k <= r - 1`, setting `d = r - k`, the squared survival difference `(survivalFactor (balancedDeviationMean (2 * r)) k)^2 - (survivalFactor (centralElemSymQuot (2 * r)) k)^2` equals `(d * (r - d) * ((3 * d - 1) * r + d * (d + 1))) / ((r + d)^2 * r * (r + 1)) > 0`.",
-      "lean_statement_sha256": "909098831220a282f9b9778bf2540e2f10daaea6796d2a98f61d2d1c5d93cb6d",
-      "nonvacuous_witness": "",
+      "nonvacuous_witness": null,
       "witness_coverage": "inapplicable",
+      "is_main": true,
+      "informal_statement": "Statement:\n1. For every natural number `n >= 2`, `centralElemSymQuot n` on `Fin n -> R` satisfies `IsConcaveYieldAggregator`, `IsStrictMonoCoordOnPos`, exact reciprocal self-duality `centralElemSymQuot n y * centralElemSymQuot n (invVec y) = 1` for all `y` with `IsPosVec y`, and `dualDistortion (centralElemSymQuot n) = 1`.\n2. For every natural number `r >= 1`:\n   - For every `k` with `1 <= k <= 2 * r + 1`, `survivalFactor (centralElemSymQuot (2 * r + 1)) k` equals `(r + 1 - k) / (r + 1)` if `k <= r`, and `0` otherwise.\n   - For every `k` with `1 <= k <= 2 * r`, `survivalFactor (centralElemSymQuot (2 * r)) k` equals `sqrt(((r - k) * (r + 1 - k)) / (r * (r + 1)))` if `k <= r - 1`, and `0` otherwise.\n3. For every natural number `r >= 1`, `survivalFactor (centralElemSymQuot (2 * r + 1)) r = 1 / (r + 1) = survivalFactor (balancedDeviationMean (2 * r + 1)) r`, and for every `k` with `1 <= k < r`, the survival difference `survivalFactor (balancedDeviationMean (2 * r + 1)) k - survivalFactor (centralElemSymQuot (2 * r + 1)) k` equals `(k * (r - k)) / ((2 * r + 1 - k) * (r + 1)) > 0`.\n4. For every natural number `r >= 2` and every `k` with `1 <= k <= r - 1`, setting `d = r - k`, the squared survival difference `(survivalFactor (balancedDeviationMean (2 * r)) k)^2 - (survivalFactor (centralElemSymQuot (2 * r)) k)^2` equals `(d * (r - d) * ((3 * d - 1) * r + d * (d + 1))) / ((r + d)^2 * r * (r + 1)) > 0`.",
+      "lean_statement_sha256": "909098831220a282f9b9778bf2540e2f10daaea6796d2a98f61d2d1c5d93cb6d",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C9",
       "claim_id": "C9",
       "lean_theorem": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
-      "is_main": true,
-      "informal_statement": "1. Positive-filtered valuation cliffs: for every natural number `n >= 2`, all vectors `P, E : Fin n -> R` and peer index `i_0 : Fin n` with `0 < P i` for all `i` and `0 < E i` for all `i != i_0`, setting `E_eps eps = Function.update E i_0 eps` and `y_eps eps i = E_eps eps i / P i`, as `eps -> 0+` and `eps -> 0-`:\n   - `filteredHM (y_eps eps) -> n / sum_{i != i_0} (E i / P i)` as `eps -> 0+`, and `-> (n - 1) / sum_{i != i_0} (E i / P i)` as `eps -> 0-`, with exact ratio `(n - 1) / n`.\n   - `filteredAgg P (E_eps eps) -> (sum_i P i) / sum_{i != i_0} E i` as `eps -> 0+`, and `-> (sum_{i != i_0} P i) / sum_{i != i_0} E i` as `eps -> 0-`, with exact ratio `1 - P i_0 / sum_i P i`, which equals `(n - 1) / n` if and only if `P i_0 = (sum_{i != i_0} P i) / (n - 1)`.\n   - For every `eps > 0`, `filteredAM P (E_eps eps) = P i_0 / (n * eps) + (sum_{i != i_0} P i / E i) / n`, so `filteredAM P (E_eps eps) -> +infty` as `eps -> 0+`, while `filteredAM P (E_eps eps) -> (sum_{i != i_0} P i / E i) / (n - 1)` as `eps -> 0-`.\n2. Smooth real-analytic extension and simultaneous-zero positive slope: for every natural number `n >= 3`:\n   - `centralQuotientDomain n` is open and positively homogeneous (`0 < c` and `y in Omega_n` implies `c * y in Omega_n`).\n   - For every `y` with `IsNonnegVec y`, `y in centralQuotientDomain n` if and only if `n / 2 + 1 <= (posIdx y).card`.\n   - On `centralQuotientDomain n`, both `centralElemSymQuot n` and `y |-> (centralElemSymQuot n y)^{-1}` are strictly positive and real-analytic (`AnalyticOnNhd R`).\n   - For every `y in centralQuotientDomain n` with `IsNonnegVec y` and every coordinate `i : Fin n` with `y i = 0`, there exist reals `dQ > 0` and `dM < 0` such that `t |-> centralElemSymQuot n (Function.update y i t)` has derivative `dQ` at `0` and `t |-> (centralElemSymQuot n (Function.update y i t))^{-1}` has derivative `dM` at `0`.\n3. Domain caveats:\n   - For `n = 2` and every `y_1 > 0`, `centralElemSymQuot 2 ![y_1, 0] = 0`.\n   - For `n = 4` and `yBad = ![4, -1, -1, 0]`, `yBad in centralQuotientDomain 4`, the partial derivative of `e_3 / e_1` in coordinate `3` at `0` is `-9 / 2`, and the partial derivative of `centralElemSymQuot 4` in coordinate `3` at `0` is `-9 / (4 * sqrt 2)`.\n   - For `n = 3` and all reals `y_1, y_2, y_3` with `0 < y_1` and `0 < y_2`, `![y_1, y_2, y_3] in centralQuotientDomain 3` if and only if `-parallelSum y_1 y_2 < y_3`.",
-      "lean_statement_sha256": "70b0a2cde67c27a95132082d492509feb52b7e4453c3fbc151fcb823984d4bb3",
-      "nonvacuous_witness": "",
+      "nonvacuous_witness": null,
       "witness_coverage": "inapplicable",
+      "is_main": true,
+      "informal_statement": "Statement:\n1. Positive-filtered valuation cliffs: for every natural number `n >= 2`, all vectors `P, E : Fin n -> R` and peer index `i_0 : Fin n` with `0 < P i` for all `i` and `0 < E i` for all `i != i_0`, setting `E_eps eps = Function.update E i_0 eps` and `y_eps eps i = E_eps eps i / P i`, as `eps -> 0+` and `eps -> 0-`:\n   - `filteredHM (y_eps eps) -> n / sum_{i != i_0} (E i / P i)` as `eps -> 0+`, and `-> (n - 1) / sum_{i != i_0} (E i / P i)` as `eps -> 0-`, with exact ratio `(n - 1) / n`.\n   - `filteredAgg P (E_eps eps) -> (sum_i P i) / sum_{i != i_0} E i` as `eps -> 0+`, and `-> (sum_{i != i_0} P i) / sum_{i != i_0} E i` as `eps -> 0-`, with exact ratio `1 - P i_0 / sum_i P i`, which equals `(n - 1) / n` if and only if `P i_0 = (sum_{i != i_0} P i) / (n - 1)`.\n   - For every `eps > 0`, `filteredAM P (E_eps eps) = P i_0 / (n * eps) + (sum_{i != i_0} P i / E i) / n`, so `filteredAM P (E_eps eps) -> +infty` as `eps -> 0+`, while `filteredAM P (E_eps eps) -> (sum_{i != i_0} P i / E i) / (n - 1)` as `eps -> 0-`.\n2. Smooth real-analytic extension and simultaneous-zero positive slope: for every natural number `n >= 3`:\n   - `centralQuotientDomain n` is open and positively homogeneous (`0 < c` and `y in Omega_n` implies `c * y in Omega_n`).\n   - For every `y` with `IsNonnegVec y`, `y in centralQuotientDomain n` if and only if `n / 2 + 1 <= (posIdx y).card`.\n   - On `centralQuotientDomain n`, both `centralElemSymQuot n` and `y |-> (centralElemSymQuot n y)^{-1}` are strictly positive and real-analytic (`AnalyticOnNhd R`).\n   - For every `y in centralQuotientDomain n` with `IsNonnegVec y` and every coordinate `i : Fin n` with `y i = 0`, there exist reals `dQ > 0` and `dM < 0` such that `t |-> centralElemSymQuot n (Function.update y i t)` has derivative `dQ` at `0` and `t |-> (centralElemSymQuot n (Function.update y i t))^{-1}` has derivative `dM` at `0`.\n3. Domain caveats:\n   - For `n = 2` and every `y_1 > 0`, `centralElemSymQuot 2 ![y_1, 0] = 0`.\n   - For `n = 4` and `yBad = ![4, -1, -1, 0]`, `yBad in centralQuotientDomain 4`, the partial derivative of `e_3 / e_1` in coordinate `3` at `0` is `-9 / 2`, and the partial derivative of `centralElemSymQuot 4` in coordinate `3` at `0` is `-9 / (4 * sqrt 2)`.\n   - For `n = 3` and all reals `y_1, y_2, y_3` with `0 < y_1` and `0 < y_2`, `![y_1, y_2, y_3] in centralQuotientDomain 3` if and only if `-parallelSum y_1 y_2 < y_3`.",
+      "lean_statement_sha256": "70b0a2cde67c27a95132082d492509feb52b7e4453c3fbc151fcb823984d4bb3",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C10",
       "claim_id": "C10",
       "lean_theorem": "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
-      "is_main": true,
-      "informal_statement": "1. For every real `rho >= 1` and every variadic family `F : (n : Nat) -> (Fin n -> R x R) -> R` satisfying single-peer calibration `F 1 (fun _ => (V, X)) = V / X` for all `V, X > 0` and bounded last-two-pair merge distortion `rho^{-1} * F (k + 1) (mergeLastTwoPairs xs) <= F (k + 2) xs <= rho * F (k + 1) (mergeLastTwoPairs xs)` for all `k` and positive pair vectors `xs`:\n   - For every `n >= 1` and every positive pair vector `xs`, `rho^{-(n - 1)} * (sum V_i / sum X_i) <= F n xs <= rho^{n - 1} * (sum V_i / sum X_i)`.\n   - If `rho = 1`, then `F n xs = sum V_i / sum X_i` for every `n >= 1` and every positive pair vector `xs`.\n   - For every `n >= 1`, every positive pair vector `xs`, and every coordinate `i : Fin n`, `F n (Function.update xs i (V, (xs i).2)) -> +infty` as `V -> +infty` and `F n (Function.update xs i ((xs i).1, X)) -> 0` as `X -> +infty`.\n2. Sharpness: for every real `rho >= 1`, the families `Fplus n xs = rho^{n - 1} * (sum V_i / sum X_i)` and `Fminus n xs = rho^{-(n - 1)} * (sum V_i / sum X_i)` both satisfy single-peer calibration and the bounded last-two-pair merge distortion inequality on all positive pair vectors.",
-      "lean_statement_sha256": "186f721be27105e0d0b9cb1e00aabf471130139815ae94ddf72c9e33a95f712d",
-      "nonvacuous_witness": "",
+      "nonvacuous_witness": null,
       "witness_coverage": "inapplicable",
+      "is_main": false,
+      "informal_statement": "Statement (Companion Axiomatic Proposition 16):\n1. For every real `rho >= 1` and every variadic family `F : (n : Nat) -> (Fin n -> R x R) -> R` satisfying single-peer calibration `F 1 (fun _ => (V, X)) = V / X` for all `V, X > 0` and bounded last-two-pair merge distortion `rho^{-1} * F (k + 1) (mergeLastTwoPairs xs) <= F (k + 2) xs <= rho * F (k + 1) (mergeLastTwoPairs xs)` for all `k` and positive pair vectors `xs`:\n   - For every `n >= 1` and every positive pair vector `xs`, `rho^{-(n - 1)} * (sum V_i / sum X_i) <= F n xs <= rho^{n - 1} * (sum V_i / sum X_i)`.\n   - If `rho = 1`, then `F n xs = sum V_i / sum X_i` for every `n >= 1` and every positive pair vector `xs`.\n   - For every `n >= 1`, every positive pair vector `xs`, and every coordinate `i : Fin n`, `F n (Function.update xs i (V, (xs i).2)) -> +infty` as `V -> +infty` and `F n (Function.update xs i ((xs i).1, X)) -> 0` as `X -> +infty`.\n2. Sharpness: for every real `rho >= 1`, the families `Fplus n xs = rho^{n - 1} * (sum V_i / sum X_i)` and `Fminus n xs = rho^{-(n - 1)} * (sum V_i / sum X_i)` both satisfy single-peer calibration and the bounded last-two-pair merge distortion inequality on all positive pair vectors.",
+      "lean_statement_sha256": "186f721be27105e0d0b9cb1e00aabf471130139815ae94ddf72c9e33a95f712d",
       "fidelity": "exact",
       "counts_as_lean": true
     },
     {
-      "id": "C11",
       "claim_id": "C11",
       "lean_theorem": "DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap",
-      "is_main": true,
-      "informal_statement": "For every real tax rate `tau` with `0 <= tau < 1`:\n1. Uniqueness: any variadic family `G : (n : Nat) -> (Fin n -> R x R x R) -> R` satisfying unlevered single-firm calibration `G 1 (fun _ => (P, 0, X)) = P / X` (`P, X > 0`), exact last-two-triple merge invariance `G (k + 2) xs = G (k + 1) (mergeLastTwoTriples xs)` on admissible triples, and unary Modigliani-Miller(`tau`) perpetual-debt recapitalization invariance (`P' + (1 - tau) * D' = P + (1 - tau) * D` with `P, P', X > 0`, `D, D' >= 0` implies `G 1 (fun _ => (P', D', X)) = G 1 (fun _ => (P, D, X))`) equals `mmTaxMultiple tau` on every admissible peer vector `xs` of length `n >= 1`.\n2. Existence and `n`-ary invariance: `mmTaxMultiple tau` satisfies unlevered single-firm calibration, exact last-two-triple merge invariance, and full `n`-ary single-firm recapitalization invariance on admissible triples.\n3. Exact deterministic leverage gap: for every `n >= 1` and every admissible triple vector `xs`, `mmTaxMultiple 0 xs - mmTaxMultiple tau xs = tau * ((sum D_i) / (sum X_i)) >= 0`, and if `0 < tau` and `0 < sum D_i`, then `0 < mmTaxMultiple 0 xs - mmTaxMultiple tau xs`.",
-      "lean_statement_sha256": "67b6761b16632843c388bb122356f7f59c06d84849dc58f34db1deda1b23332b",
       "nonvacuous_witness": "DualityConcavityMultipleAggregators.Sanity.mm_tau_enterprise_multiple_uniqueness_and_gap_nonvacuous",
       "witness_coverage": "required",
+      "is_main": false,
+      "informal_statement": "Statement (Companion Axiomatic Proposition 17): For every real tax rate `tau` with `0 <= tau < 1`:\n1. Uniqueness: any variadic family `G : (n : Nat) -> (Fin n -> R x R x R) -> R` satisfying unlevered single-firm calibration `G 1 (fun _ => (P, 0, X)) = P / X` (`P, X > 0`), exact last-two-triple merge invariance `G (k + 2) xs = G (k + 1) (mergeLastTwoTriples xs)` on admissible triples, and unary Modigliani-Miller(`tau`) perpetual-debt recapitalization invariance (`P' + (1 - tau) * D' = P + (1 - tau) * D` with `P, P', X > 0`, `D, D' >= 0` implies `G 1 (fun _ => (P', D', X)) = G 1 (fun _ => (P, D, X))`) equals `mmTaxMultiple tau` on every admissible peer vector `xs` of length `n >= 1`.\n2. Existence and `n`-ary invariance: `mmTaxMultiple tau` satisfies unlevered single-firm calibration, exact last-two-triple merge invariance, and full `n`-ary single-firm recapitalization invariance on admissible triples.\n3. Exact deterministic leverage gap: for every `n >= 1` and every admissible triple vector `xs`, `mmTaxMultiple 0 xs - mmTaxMultiple tau xs = tau * ((sum D_i) / (sum X_i)) >= 0`, and if `0 < tau` and `0 < sum D_i`, then `0 < mmTaxMultiple 0 xs - mmTaxMultiple tau xs`.",
+      "lean_statement_sha256": "67b6761b16632843c388bb122356f7f59c06d84849dc58f34db1deda1b23332b",
       "fidelity": "exact",
       "counts_as_lean": true
     }
@@ -667,8 +675,7 @@
       "sources": [
         "static"
       ],
-      "source": "static",
-      "justification": "θ is real. Both copies of 1−θ lie in [0,1] by the mixing hypotheses. There is no Nat subtraction."
+      "justification": "θ is real in [0,1]. Both complements 1−θ are real and nonnegative."
     },
     {
       "file": "Challenge.lean",
@@ -683,24 +690,22 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The BalancedMean proof module (lines 609-724) proves a unique positive root on balancedDomain n for n≥2 and applies epsilon_spec. Positive inputs belong by 726-732, including every ε>0 drop used in C5, C6 and C8. ContinuousOn restricts to the domain. No value is asserted for a failed choice."
+      "justification": "C5 asserts a positive solution and uniqueness on positive inputs and the strict-majority domain for n≥2. All drop samples used for this mean have ε>0. No off-domain choice is needed."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.balancedScore",
       "details": [
         "Inv.inv",
         "Inv.inv at Real"
       ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "The inverse branch is selected only when u>1. At u=0 the first branch gives −1. The separate score inversion identity assumes u>0."
+      "justification": "The inverse branch requires u>1. At zero and at one the affine branch applies."
     },
     {
       "file": "Challenge.lean",
@@ -716,8 +721,7 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The scale is positive in root tests and on Ioi 0 in the monotonicity and continuity lemmas. For evaluation at the chosen root, existence plus epsilon_spec proves positivity before using the equation. A zero numerator is allowed."
+      "justification": "The chosen root and every competing root in C5 must be positive. A zero coordinate therefore contributes the score at zero without a zero divisor."
     },
     {
       "file": "Challenge.lean",
@@ -734,8 +738,7 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The index divisor is 2. Positive inputs make the required degrees positive by elemSym_pos. The odd helper assumes a nonzero denominator and the even helper a positive one. C9 requires positive denominators on Ω and near derivative points by continuity. At (a,0) in dimension two e₀=1. The auxiliary dimension-three example also has e₁>0."
+      "justification": "Natural division by two computes h. Positive inputs give positive e_h or e_(h−1), and Ω requires that denominator positive explicitly. The two-peer zero example divides by e₀=1."
     },
     {
       "file": "Challenge.lean",
@@ -750,24 +753,22 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "For positive vectors or points of Ω the even numerator and denominator are positive. The even rewrite lemma allows numerator zero with positive denominator. At (a,0) the radicand is exactly zero. At the signed example (4−7t)/(2+t)>0 for |t|<1/2, sufficient for the derivative."
+      "justification": "The even ratio is positive on positive vectors and Ω. For [y₁,0] at n=2 the radicand is exactly zero. The signed example belongs to Ω."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "modulo_operator",
       "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuot",
       "details": [
         "HMod.hMod",
         "HMod.hMod at Nat"
       ],
+      "kind": "modulo_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "The literal Nat modulus is 2, so the test selects exactly the odd branch for remainder one and the even branch for remainder zero."
+      "justification": "Remainder modulo the fixed natural 2 selects odd exactly at remainder one. The other branch is even."
     },
     {
       "file": "Challenge.lean",
@@ -782,12 +783,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The even branch has n=2r with r≥1 whenever used, including n=2. Its lower degree is r−1≥0. The odd identity can include n=1 and never selects this branch."
+      "justification": "Even dimensions in use have n≥2, hence h=n/2≥1. At h=1 the lower degree is exactly zero."
     },
     {
       "file": "Challenge.lean",
-      "line": 439,
+      "line": 450,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
       "snippet": "if k ≤ r then ((r : ℝ) + 1 - (k : ℝ)) / ((r : ℝ) + 1) else 0) ∧",
@@ -799,12 +799,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The divisors r+1 and r(r+1) are positive. For k<r the odd gap also has 2r+1−k>0. In the even gap d=r−k≥1 gives (r+d)²r(r+1)>0."
+      "justification": "For r≥1 the survival denominators r+1 and r(r+1) are positive. The odd gap has k<r, so 2r+1−k>0. The even gap has d=r−k≥1, hence r+d>0."
     },
     {
       "file": "Challenge.lean",
-      "line": 443,
+      "line": 454,
       "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
       "snippet": "Real.sqrt ((((r : ℝ) - (k : ℝ)) * ((r : ℝ) + 1 - (k : ℝ))) /",
@@ -815,12 +814,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The square root is in the even k≤r−1 branch, where both real numerator factors are positive and r(r+1)>0. The zero branch contains no evaluated radical."
+      "justification": "The even root is taken only for 1≤k≤r−1. Both factors and r(r+1) are positive. The remaining branch returns zero directly."
     },
     {
       "file": "Challenge.lean",
-      "line": 439,
+      "line": 450,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
       "snippet": "if k ≤ r then ((r : ℝ) + 1 - (k : ℝ)) / ((r : ℝ) + 1) else 0) ∧",
@@ -831,8 +829,7 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The printed odd numerator is real. Actual Nat cutoffs r−1 use r≥1, including the empty range at r=1. The even gap uses a real d and r≥2."
+      "justification": "The displayed odd numerator is real. The natural cutoff r−1 elsewhere has r≥1 and d is a real difference with k≤r−1."
     },
     {
       "file": "Challenge.lean",
@@ -848,24 +845,22 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Natural division by the constant 2 gives the intended floor in both parity branches."
+      "justification": "The only quotient of indices is natural floor division by the constant 2. The positivity tests use precisely the two intended degrees."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "modulo_operator",
       "declaration": "DualityConcavityMultipleAggregators.centralQuotientDomain",
       "details": [
         "HMod.hMod",
         "HMod.hMod at Nat"
       ],
+      "kind": "modulo_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "Remainder modulo the nonzero natural 2 distinguishes odd from even, with no further possible remainder."
+      "justification": "Modulo two separates the parity cases using a nonzero modulus and the same test as the central quotient."
     },
     {
       "file": "Challenge.lean",
@@ -880,12 +875,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Domain tests in C9 have n≥3, hence even n≥4 when h−1 is used. The degree is at least one and does not truncate."
+      "justification": "In the even analytic case n≥3 implies n≥4. The index n/2−1 is then at least one."
     },
     {
       "file": "Challenge.lean",
-      "line": 348,
+      "line": 358,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean",
       "snippet": "ENNReal.ofReal ((((n : ℝ) - (k : ℝ)) / ((n : ℝ) - 2 * (k : ℝ))) * survivalFactor ψ k) ≤",
@@ -897,12 +891,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The first part assumes 2k<n so n−2k and n−k are positive in ℝ. Both real exponents divide by 2. The second part uses n−k only for k<n and treats k=n independently."
+      "justification": "The tradeoff assumes 2k<n, hence n−2k and n−k are positive. The mean formula requires k<n and handles k=n separately. Both fractional powers divide reals by 2."
     },
     {
       "file": "Challenge.lean",
-      "line": 348,
+      "line": 358,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean",
       "snippet": "ENNReal.ofReal ((((n : ℝ) - (k : ℝ)) / ((n : ℝ) - 2 * (k : ℝ))) * survivalFactor ψ k) ≤",
@@ -910,40 +903,37 @@
       "sources": [
         "static"
       ],
-      "source": "static",
-      "justification": "The differences are taken after casting to ℝ. When 2k>n the negative numerator is deliberate and the explicit maximum clips it. No Nat subtraction implements this clipping."
+      "justification": "Casts precede subtraction. In particular n−2k may be negative in the mean formula and the real maximum with zero does the clipping."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.cvar",
       "details": [
         "Inv.inv",
         "Inv.inv at Real"
       ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "All cvar helper statements require 1≤m≤n. In C3 m=r+1≤2r+1, and in C4 m=r or r+1≤2r with r≥1. All examples use positive m."
+      "justification": "The averages use m=r or r+1 for r≥1 within the respective dimensions. The inverse of the real cast of m is positive."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.cvarWeights",
       "details": [
         "Inv.inv",
         "Inv.inv at Real"
       ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "The branch j.val<m itself forces m>0. The simplex, antitone and identification lemmas also require 1≤m≤n, and the minimizer uses m=r+1."
+      "justification": "The minimizer has m=r+1 in dimension 2r+1 with r≥1. There are exactly m nonzero weights, each 1/m."
     },
     {
       "file": "Challenge.lean",
@@ -958,54 +948,50 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "All drop arguments have k≤n explicitly or by 2k<n, k<n, k=n or k=r in dimension 2r. The supporting order, positivity and infimum lemmas retain this bound. Equality leaves zero ones as intended."
+      "justification": "All survival and sharpness ranges require k≤n or imply it. The cutoff n−k reaches zero exactly at full replacement."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.dualityLower",
       "details": [
         "Inv.inv",
         "Inv.inv at Real"
       ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "The inverse is of ψ(y)ψ(y⁻¹) with positive y. IsPosMap supplies two positive factors, directly or via the aggregator proofs. The OrderStats proof module (lines 489, 509 and 539) requires positivity even in the supporting lower-factor lemmas."
+      "justification": "For positive y the inverse vector is positive. Positive maps and simplex averages of positive ranks have positive output on both, so the real product can be inverted."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.dualityLower",
       "details": [
         "iSup"
       ],
+      "kind": "junk_value_api",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "The all-ones vector inhabits the positive orthant. The inner supremum for an inadmissible vector is bottom by design and contributes nothing to the outer supremum. Positive products have genuine reciprocals and unbounded families legitimately give top."
+      "justification": "The all-ones vector qualifies. Empty inner indices contribute bottom and unbounded inverse products have supremum top in the extended nonnegative reals."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.dualityUpper",
       "details": [
         "iSup"
       ],
+      "kind": "junk_value_api",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "The all-ones vector supplies a valid index. Proof indices encode restriction to positive vectors, with zero as the neutral bottom for excluded vectors. The unrestricted upper-bound helpers compare ofReal products directly and need no inverse of a product."
+      "justification": "The positive locus contains all ones. Products there are positive for the maps used, so the embedding retains values and the complete lattice records unboundedness."
     },
     {
       "file": "Challenge.lean",
@@ -1021,8 +1007,7 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Positive vectors and 1≤k≤n give e_(k−1)>0 including e₀=1. Deletion keeps positivity and 1≤k−1≤m. The auxiliary odd rewrite for signed data explicitly assumes e_r≠0."
+      "justification": "For positive entries and 1≤k≤n there is a positive product of degree k−1 and all terms are positive, including the empty product at k=1."
     },
     {
       "file": "Challenge.lean",
@@ -1037,8 +1022,7 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The consecutive quotient uses k≥1. The recurrence calls it at k−1 only for k≥2 and the odd rewrite calls it at r+1. The minimum valid denominator degree is zero."
+      "justification": "The consecutive quotient starts at k=1. The smaller quotient in the recurrence has index k−1≥1 because the original k≥2."
     },
     {
       "file": "Challenge.lean",
@@ -1054,8 +1038,7 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Each included E is positive. At least n−1≥1 positive earnings remain for every replacement, and the concrete signed test retains two. Both individual denominators and the count are positive."
+      "justification": "Every retained E is positive. At least n−1≥1 other earnings are positive throughout the update, keeping the count divisor positive."
     },
     {
       "file": "Challenge.lean",
@@ -1071,24 +1054,22 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The earnings sum contains n−1≥1 strictly positive unaffected entries, and the changing entry is included only if positive. The signed test retains 1 and 3."
+      "justification": "With n≥2 every update retains a positive earner distinct from the changed peer. The sum of retained earnings is positive."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.filteredHM",
       "details": [
         "HDiv.hDiv",
         "HDiv.hDiv at Real"
       ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "Positive prices and positive unaffected earnings give at least one positive yield. The sum over the positive filter is strictly positive even at the crossing. The test vector has sum 4 on the filter."
+      "justification": "Positive prices and n−1 positive unchanged earnings give a nonempty positive yield set and strictly positive sum."
     },
     {
       "file": "Challenge.lean",
@@ -1103,12 +1084,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Both tail lengths lie in [1,2r]. Their averages on positive data, including all positive drops and inverse vectors, are positive. The auxiliary geometric inequality assumes nonnegative factors."
+      "justification": "For r≥1 the two tail sizes lie between 1 and 2r. Positive vectors give positive tail means and hence a positive product."
     },
     {
       "file": "Challenge.lean",
-      "line": 326,
+      "line": 336,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
       "snippet": "Real.sqrt ((((r : ℝ) - (k : ℝ)) * ((r : ℝ) + 1 - (k : ℝ))) /",
@@ -1120,12 +1100,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Here r≥1 so the displayed real denominator r(r+1) is positive, also at r=1."
+      "justification": "The survival ratio has denominator r(r+1)>0 since r≥1. All operations in the ratio use real casts."
     },
     {
       "file": "Challenge.lean",
-      "line": 326,
+      "line": 336,
       "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
       "snippet": "Real.sqrt ((((r : ℝ) - (k : ℝ)) * ((r : ℝ) + 1 - (k : ℝ))) /",
@@ -1136,12 +1115,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The evaluated branch k≤r−1 has r−k≥1 and r+1−k≥2 over a positive divisor. For k≥r survival is specified separately as zero."
+      "justification": "For k≤r−1 both numerator factors are positive. At and above r the formula directly assigns zero."
     },
     {
       "file": "Challenge.lean",
-      "line": 325,
+      "line": 335,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
       "snippet": "if k ≤ r - 1 then",
@@ -1152,12 +1130,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The Nat cutoff uses r≥1. At r=1 it is exactly zero and the positivity interval is empty. Numerator arithmetic is in ℝ."
+      "justification": "The natural cutoff r−1 uses r≥1. At r=1 no positive k meets it. The amounts under the root use real subtraction."
     },
     {
       "file": "Challenge.lean",
-      "line": 387,
+      "line": 397,
       "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
       "snippet": "ψ (dropVec n k u) ≤ Real.sqrt (u * (dualityUpper ψ).toReal)) ∧",
@@ -1170,12 +1147,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Both C6 and the GeomCVaR proof module (line 645) require upper<⊤ before toReal. Its image is nonnegative and u>0, so the product has a real square root. Sharpness uses √u for 0<u<1. The infinite case has no conversion."
+      "justification": "The bound assumes a finite upper factor before conversion to a real. Its product with u>0 is nonnegative. Both sharpness roots also have positive input."
     },
     {
       "file": "Challenge.lean",
-      "line": 385,
+      "line": 395,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
       "snippet": "(k ≤ n - 1 → dualityUpper ψ < ⊤ →",
@@ -1186,55 +1162,51 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The bound n≥2 implies n−1≥1. Only the first implication uses this cutoff and the second still covers k=n."
+      "justification": "With n≥2 the natural difference n−1 is exact. It restricts only the pointwise estimate, leaving the survival implication valid through k=n."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.invVec",
       "details": [
         "Inv.inv",
         "Inv.inv at Real"
       ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "In dual products and the rank reversal lemma the input is positive. The involution lemma requires every entry nonzero. Auxiliary reciprocal vectors use M>0 or M≠0, and the unity and numerical tests also exclude zero."
+      "justification": "Inversion in duality acts on positive vectors only. Each coordinate is nonzero. A reciprocal multiple likewise has the positive-input interpretation."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness",
       "details": [
         "Inv.inv",
         "Inv.inv at Real"
       ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "At s=r+1 the support equivalence forces w at zero-based r to be strictly positive. The reciprocal of its real square occurs only under this condition."
+      "justification": "At s=r+1 the support characterization gives w at zero-based index r strictly positive. Its real square is nonzero before inversion."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.maxSupportOne",
       "details": [
         "Finset.sup"
       ],
+      "kind": "junk_value_api",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "Simplex total one and nonnegative coordinates force a positive weight by simplex_exists_pos. The finite supremum therefore lies in [1,n]. Subtraction of one in support helpers is guarded, and the documented empty default is unused."
+      "justification": "The empty finite supremum in the naturals is the intended zero. Simplex mass one ensures nonempty positive support and gives an index from 1 to n."
     },
     {
       "file": "Challenge.lean",
@@ -1250,8 +1222,7 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Every evaluated vector is an admissible singleton, a positive-length aggregate or a merge preserving positive X. An indexed update implies nonempty Fin n and preserves X. The sanity pair of firms has total X=40."
+      "justification": "Admissible nonempty vectors have positive total X. An update has an index, hence nonzero length, and preserves X. No empty-vector value is claimed."
     },
     {
       "file": "Challenge.lean",
@@ -1263,12 +1234,11 @@
       "sources": [
         "static"
       ],
-      "source": "static",
-      "justification": "The parameter τ is real. The expression 1−τ uses real subtraction and is positive for 0≤τ<1 in the theorem."
+      "justification": "Both 1 and τ are real in this subtraction. The assumed rate interval makes the coefficient positive."
     },
     {
       "file": "Challenge.lean",
-      "line": 576,
+      "line": 591,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap",
       "snippet": "(∀ P X : ℝ, 0 < P → 0 < X → G 1 (fun _ => (P, 0, X)) = P / X) →",
@@ -1280,12 +1250,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Calibration assumes X>0. The gap assumes n≥1 and all X positive, so total X>0. No division by debt or the tax rate occurs even at zero."
+      "justification": "Calibration assumes X>0. Nonempty admissible vectors and their additive merges have positive total X. The gap uses that same total."
     },
     {
       "file": "Challenge.lean",
-      "line": 580,
+      "line": 595,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap",
       "snippet": "P' + (1 - τ) * D' = P + (1 - τ) * D →",
@@ -1293,8 +1262,7 @@
       "sources": [
         "static"
       ],
-      "source": "static",
-      "justification": "The recapitalization terms 1−τ and both differences of multiples are real. Equality at zero tax or zero debt is literal cancellation."
+      "justification": "The recapitalization coefficient 1−τ and the difference of multiples are real. The rate bound ensures a positive coefficient and allows τ=0."
     },
     {
       "file": "Challenge.lean",
@@ -1310,12 +1278,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Both scalar arguments are positive in the identity, monotonicity and C9 threshold. In the recurrence deletion leaves a positive valid quotient by elemSym_pos. Thus the argument sum is positive."
+      "justification": "Positive scalar inputs give a positive sum. Deleted-vector quotients are positive in the recurrence and the three-peer test assumes its first two entries positive."
     },
     {
       "file": "Challenge.lean",
-      "line": 411,
+      "line": 421,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
       "snippet": "(a * d - b * c) ^ 2 / ((a + b) * (c + d) * (a + b + c + d)) ∧",
@@ -1329,12 +1296,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The real cast of k is at least two in the recurrence. All three sums in the defect denominator are strictly positive by the four scalar hypotheses."
+      "justification": "The recurrence has k≥2. Positive components and positive reduced quotients give positive parallel denominators. All three sums in the defect denominator are strictly positive."
     },
     {
       "file": "Challenge.lean",
-      "line": 408,
+      "line": 418,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
       "snippet": "(k : ℝ)⁻¹ * ∑ i : Fin (m + 1), parallelSum (y i) (elemSymQuot m (k - 1) (deleteCoord y i))) ∧",
@@ -1345,24 +1311,22 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The deleted vector is used at k−1 with 2≤k≤m+1, giving a genuine degree in [1,m]. The scalar determinant subtraction is real."
+      "justification": "With 2≤k≤m+1, the smaller index k−1 lies in [1,m]. The determinant and additive defect use real subtraction."
     },
     {
-      "file": "Challenge",
-      "line": null,
-      "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.recipMultipleAgg",
       "details": [
         "Inv.inv",
         "Inv.inv at Real"
       ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
       "source": "kernel",
       "sources": [
         "kernel"
       ],
-      "snippet": "",
-      "justification": "This extra definition occurs in no compared or supporting theorem. Its two sanity assertions evaluate it at onesVec 2 with cvar 2 1, whose value on inverse ones is exactly one."
+      "justification": "For positive multiples and a map positive on positive yields, the reciprocal vector and the map value are positive. This total helper is absent from compared claims and makes no assertion at zero."
     },
     {
       "file": "Challenge.lean",
@@ -1378,12 +1342,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The set contains the ε=1 value. Positive maps on positive drops give a lower bound zero, including k=n. In the OrderStats proof module (line 572) the general limit lemma instead supplies its own uniform lower bound c via hge."
+      "justification": "The sample ε=1 gives a member. Every positive ε gives a positive vector and a positive output in the stated uses. Zero is a lower bound for the real infimum."
     },
     {
       "file": "Challenge.lean",
-      "line": 538,
+      "line": 550,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
       "snippet": "(∀ V X : ℝ, 0 < V → 0 < X → F 1 (fun _ => (V, X)) = V / X) →",
@@ -1397,12 +1360,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "ρ≥1 protects inversion. Calibration divides by X>0 and each evaluated aggregate has at least one positive X and no nonpositive X. Both explicit families are applied only at length one or to positive vectors of length k+1 and k+2. Updates in the limits are eventually positive."
+      "justification": "ρ≥1 makes its inverse defined. Calibration has X>0 and positive nonempty vectors have positive total X, including after merging. Variable updates are eventually positive at infinity."
     },
     {
       "file": "Challenge.lean",
-      "line": 543,
+      "line": 555,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
       "snippet": "ρ⁻¹ ^ (n - 1) * ((∑ i, (xs i).1) / (∑ i, (xs i).2)) ≤ F n xs ∧",
@@ -1413,12 +1375,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "All applied powers use n≥1, including n=1 with exponent zero. The local sharpness formulas are total functions, but every use is at 1, k+1 or k+2. There is no assertion about a zero-length evaluation."
+      "justification": "The envelope uses n≥1, so the exponent counts n−1 merges, including zero at n=1. Both sharp families are tested only at positive lengths."
     },
     {
       "file": "Challenge.lean",
-      "line": 484,
+      "line": 495,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
       "snippet": "let y_eps : ℝ → Fin n → ℝ := fun ε i => E_eps ε i / P i",
@@ -1433,12 +1394,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "Prices and unaffected earnings are positive and the erased set has n−1≥1 members. Thus yield and earnings totals, total price and both right limits are positive. The pole identity assumes ε>0. Floor division uses 2. Ω gives Q>0 locally, and the signed ratio has denominator 2+t near zero. Other fixed divisors are 2 and 4√2."
+      "justification": "Positive prices, n≥2 and the other positive earnings protect all filtered sums, counts, right limits and ratios. The pole uses ε>0. Ω protects the reciprocal, e₁ at the signed example is 2, the first two three-peer entries are positive, and n/2 is floor division."
     },
     {
       "file": "Challenge.lean",
-      "line": 525,
+      "line": 536,
       "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
       "snippet": "(-9 / (4 * Real.sqrt 2)) 0) ∧",
@@ -1449,12 +1409,11 @@
         "static",
         "kernel"
       ],
-      "source": "static",
-      "justification": "The displayed constant has radicand 2>0. The derivative of the even quotient uses a positive ratio near zero, with value 2 at the signed base point."
+      "justification": "The displayed root has input 2>0 and gives a nonzero divisor. The signed example has e₃/e₁=4/2. The two-peer boundary instead has a genuine zero radicand."
     },
     {
       "file": "Challenge.lean",
-      "line": 486,
+      "line": 497,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
       "snippet": "let limMinusHM : ℝ := ((n : ℝ) - 1) / ∑ i ∈ Finset.univ.erase i₀, E i / P i",
@@ -1462,9 +1421,7 @@
       "sources": [
         "static"
       ],
-      "source": "static",
-      "justification": "The count n is cast to ℝ before subtracting one. Thus n−1 is a positive real by n≥2. No truncated natural difference occurs here."
+      "justification": "n is cast before subtracting one and n≥2. The price share complement and the signed derivatives are real. No natural difference truncates these expressions."
     }
-  ],
-  "shipped_source_files": 11
+  ]
 }

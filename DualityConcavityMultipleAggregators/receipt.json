@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "DualityConcavityMultipleAggregators/Verify.lean",
-  "print_axioms_statements": 133,
+  "declarations_verified": 133,
+  "axioms_stdout_sha256": "d33c983b6feb6477395d069f659c37de5b3e0231e8213e5ea8225034684b3c6d",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -120,7 +121,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 443,
+      "line": 450,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
       "snippet": "if k ≤ r then ((r : ℝ) + 1 - (k : ℝ)) / ((r : ℝ) + 1) else 0) ∧",
@@ -135,7 +136,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 447,
+      "line": 454,
       "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
       "api": "Real.sqrt",
@@ -150,7 +151,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 443,
+      "line": 450,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.centralElemSymQuotient_properties_and_gap",
       "snippet": "if k ≤ r then ((r : ℝ) + 1 - (k : ℝ)) / ((r : ℝ) + 1) else 0) ∧",
@@ -207,7 +208,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 351,
+      "line": 358,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean",
       "snippet": "ENNReal.ofReal ((((n : ℝ) - (k : ℝ)) / ((n : ℝ) - 2 * (k : ℝ))) * survivalFactor ψ k) ≤",
@@ -222,7 +223,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 351,
+      "line": 358,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean",
       "snippet": "ENNReal.ofReal ((((n : ℝ) - (k : ℝ)) / ((n : ℝ) - 2 * (k : ℝ))) * survivalFactor ψ k) ≤",
@@ -403,7 +404,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 329,
+      "line": 336,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
       "snippet": "Real.sqrt ((((r : ℝ) - (k : ℝ)) * ((r : ℝ) + 1 - (k : ℝ))) /",
@@ -418,7 +419,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 329,
+      "line": 336,
       "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
       "api": "Real.sqrt",
@@ -433,7 +434,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 328,
+      "line": 335,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker",
       "snippet": "if k ≤ r - 1 then",
@@ -447,7 +448,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 390,
+      "line": 397,
       "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
       "api": "Real.sqrt",
@@ -464,7 +465,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 388,
+      "line": 395,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.half_sample_breakdown_impossibility",
       "snippet": "(k ≤ n - 1 → dualityUpper ψ < ⊤ →",
@@ -545,7 +546,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 584,
+      "line": 591,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap",
       "snippet": "(∀ P X : ℝ, 0 < P → 0 < X → G 1 (fun _ => (P, 0, X)) = P / X) →",
@@ -560,7 +561,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 588,
+      "line": 595,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.mm_tau_enterprise_multiple_uniqueness_and_gap",
       "snippet": "P' + (1 - τ) * D' = P + (1 - τ) * D →",
@@ -586,7 +587,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 414,
+      "line": 421,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
       "snippet": "(a * d - b * c) ^ 2 / ((a + b) * (c + d) * (a + b + c + d)) ∧",
@@ -603,7 +604,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 411,
+      "line": 418,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.parallelSum_recurrence_and_marcusLopes_superadditivity",
       "snippet": "(k : ℝ)⁻¹ * ∑ i : Fin (m + 1), parallelSum (y i) (elemSymQuot m (k - 1) (deleteCoord y i))) ∧",
@@ -647,7 +648,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 543,
+      "line": 550,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
       "snippet": "(∀ V X : ℝ, 0 < V → 0 < X → F 1 (fun _ => (V, X)) = V / X) →",
@@ -664,7 +665,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 548,
+      "line": 555,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.variadic_pair_merge_envelope_and_breakdown",
       "snippet": "ρ⁻¹ ^ (n - 1) * ((∑ i, (xs i).1) / (∑ i, (xs i).2)) ≤ F n xs ∧",
@@ -678,7 +679,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 488,
+      "line": 495,
       "kind": "division_operator",
       "declaration": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
       "snippet": "let y_eps : ℝ → Fin n → ℝ := fun ε i => E_eps ε i / P i",
@@ -696,7 +697,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 529,
+      "line": 536,
       "kind": "junk_value_api",
       "declaration": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
       "api": "Real.sqrt",
@@ -711,7 +712,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 490,
+      "line": 497,
       "kind": "nat_truncating_sub",
       "declaration": "DualityConcavityMultipleAggregators.zeroEarnings_cliffs_and_centralQuotient_smooth_extension",
       "snippet": "let limMinusHM : ℝ := ((n : ℝ) - 1) / ∑ i ∈ Finset.univ.erase i₀, E i / P i",
@@ -738,903 +739,6 @@
     },
     "errors": []
   },
-  "target": "DualityConcavityMultipleAggregators",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "DualityConcavityMultipleAggregators/Sanity.lean",
-  "source_files": 11,
-  "sources_sha256": "0893410c8b52dcdccf8b85dbe3ef9069fb9fd92703dd14c440dc6625a7c17b0b",
-  "per_file_sha256": {
-    "DualityConcavityMultipleAggregators.lean": "335ac2da87884063a611fe068b18f1f8f734ec285c7bc4b5aa63886158532348",
-    "DualityConcavityMultipleAggregators/BalancedMean.lean": "9e4c65ef14c0c464f740f26153c1962bba9931045e7f98ea8d984f9c29c8eb2b",
-    "DualityConcavityMultipleAggregators/CompanionAxioms.lean": "988714e93c6105000a31e87e9409f18bd4e7a489f86b6788c15a3130ee7350bf",
-    "DualityConcavityMultipleAggregators/Defs.lean": "6d81e304527b27be897c132f3bd08dfd624459e48cb753fe3af879655e71dc8e",
-    "DualityConcavityMultipleAggregators/ElemSymQuotients.lean": "c163e3b39c74785159800dd1751cbee7ae2c0cf32b536c5094a4ad965a8c8667",
-    "DualityConcavityMultipleAggregators/GeomCVaR.lean": "9800a493bd9ece77fbed95e7f9154fb6073396f36b9f2b27450bfac22df5bdfd",
-    "DualityConcavityMultipleAggregators/LEstimators.lean": "66281a6a4dfb4c4cf9888635714141d00caa708162c47cc5a7bb2f4ee84e396a",
-    "DualityConcavityMultipleAggregators/OrderStats.lean": "db56630a2808c536406e97ed1b5f82b010bcf2fe27bd8318de826dc1a030c957",
-    "DualityConcavityMultipleAggregators/Sanity.lean": "f43dbc113277962dee20d0ec1c4dc3b7a0875f9d1b22f1e38d336dc2b7241b81",
-    "DualityConcavityMultipleAggregators/Verify.lean": "b3b6e6f42b166deb5718297a6a380217ba60f58e19d4c77e7286c073b0fd7602",
-    "DualityConcavityMultipleAggregators/ZeroEarnings.lean": "df9d876bd69ea0547f8a0f4ba52db2b570bd4ca5fca502c4bdf167363ffc0c0a"
-  },
-  "inputs_sha256": {
-    "DualityConcavityMultipleAggregators/Verify.lean": "b3b6e6f42b166deb5718297a6a380217ba60f58e19d4c77e7286c073b0fd7602",
-    "DualityConcavityMultipleAggregators.lean": "335ac2da87884063a611fe068b18f1f8f734ec285c7bc4b5aa63886158532348",
-    "DualityConcavityMultipleAggregators/BalancedMean.lean": "9e4c65ef14c0c464f740f26153c1962bba9931045e7f98ea8d984f9c29c8eb2b",
-    "DualityConcavityMultipleAggregators/CompanionAxioms.lean": "988714e93c6105000a31e87e9409f18bd4e7a489f86b6788c15a3130ee7350bf",
-    "DualityConcavityMultipleAggregators/Defs.lean": "6d81e304527b27be897c132f3bd08dfd624459e48cb753fe3af879655e71dc8e",
-    "DualityConcavityMultipleAggregators/ElemSymQuotients.lean": "c163e3b39c74785159800dd1751cbee7ae2c0cf32b536c5094a4ad965a8c8667",
-    "DualityConcavityMultipleAggregators/GeomCVaR.lean": "9800a493bd9ece77fbed95e7f9154fb6073396f36b9f2b27450bfac22df5bdfd",
-    "DualityConcavityMultipleAggregators/LEstimators.lean": "66281a6a4dfb4c4cf9888635714141d00caa708162c47cc5a7bb2f4ee84e396a",
-    "DualityConcavityMultipleAggregators/OrderStats.lean": "db56630a2808c536406e97ed1b5f82b010bcf2fe27bd8318de826dc1a030c957",
-    "DualityConcavityMultipleAggregators/ZeroEarnings.lean": "df9d876bd69ea0547f8a0f4ba52db2b570bd4ca5fca502c4bdf167363ffc0c0a",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "e17ec1697c88eadf48bf72f14015830b82c45c925fb0eca2544a4d565b6d432e"
-  },
-  "per_file_code_signatures": {
-    "DualityConcavityMultipleAggregators.lean": {
-      "code_sha256": "7c87cbb43a49eb09374a8dc97ac95cc071e79ef8995d2324e5b0796bd110cdd7",
-      "code_lines": 9,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/BalancedMean.lean": {
-      "code_sha256": "dd52c4284c107ce591d0e8537914ba573ae01bce33a6e8eb5905937ee30784da",
-      "code_lines": 1089,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          423,
-          false,
-          "mod_doc"
-        ],
-        [
-          794,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/CompanionAxioms.lean": {
-      "code_sha256": "00bfd970112bcf19ddbb1aeb1a1c8330c12e5fe0bffd657540d3be54f2b0c756",
-      "code_lines": 390,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          243,
-          false,
-          "mod_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/Defs.lean": {
-      "code_sha256": "eaee191e8f179a6339f294dc0728b298e94fd2c18baeaa570170dc314b9e7148",
-      "code_lines": 128,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "mod_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "mod_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "mod_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          80,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          84,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          90,
-          false,
-          "mod_doc"
-        ],
-        [
-          90,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "mod_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ],
-        [
-          112,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/ElemSymQuotients.lean": {
-      "code_sha256": "db9add9a816ceff0581abdcb69d3a4fd1b19f1b6fc1b96cd0634826dfe8b2755",
-      "code_lines": 1411,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          264,
-          false,
-          "mod_doc"
-        ],
-        [
-          443,
-          false,
-          "decl_doc"
-        ],
-        [
-          468,
-          false,
-          "mod_doc"
-        ],
-        [
-          829,
-          false,
-          "decl_doc"
-        ],
-        [
-          1255,
-          false,
-          "mod_doc"
-        ],
-        [
-          1285,
-          false,
-          "decl_doc"
-        ],
-        [
-          1312,
-          false,
-          "mod_doc"
-        ],
-        [
-          1312,
-          false,
-          "decl_doc"
-        ],
-        [
-          1393,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/GeomCVaR.lean": {
-      "code_sha256": "46451ae6933e89986c50f156f9a3a02b7a9ad840c38b2d49f34cfeb8dabf5183",
-      "code_lines": 721,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          107,
-          false,
-          "mod_doc"
-        ],
-        [
-          107,
-          false,
-          "decl_doc"
-        ],
-        [
-          606,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/LEstimators.lean": {
-      "code_sha256": "ae861167d5ecadcbe2a26a48bb80ef315d4e947b189986b269fa6ad6fc4caa8d",
-      "code_lines": 916,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          80,
-          false,
-          "mod_doc"
-        ],
-        [
-          125,
-          false,
-          "mod_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ],
-        [
-          211,
-          false,
-          "mod_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          247,
-          false,
-          "decl_doc"
-        ],
-        [
-          640,
-          false,
-          "mod_doc"
-        ],
-        [
-          659,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/OrderStats.lean": {
-      "code_sha256": "1e9e7ad7e823a3d2ee6b3fc7581502c25955b96d196a1453b47a964296396336",
-      "code_lines": 519,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          65,
-          false,
-          "mod_doc"
-        ],
-        [
-          180,
-          false,
-          "mod_doc"
-        ],
-        [
-          331,
-          false,
-          "mod_doc"
-        ],
-        [
-          422,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/Sanity.lean": {
-      "code_sha256": "420c40c7d0f620e973eda10a4a2286ceebf3cce81e970cd66a994141d3e777b9",
-      "code_lines": 364,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          21,
-          false,
-          "mod_doc"
-        ],
-        [
-          82,
-          false,
-          "mod_doc"
-        ],
-        [
-          120,
-          false,
-          "mod_doc"
-        ],
-        [
-          163,
-          false,
-          "mod_doc"
-        ],
-        [
-          223,
-          false,
-          "mod_doc"
-        ],
-        [
-          288,
-          false,
-          "mod_doc"
-        ],
-        [
-          288,
-          false,
-          "decl_doc"
-        ],
-        [
-          292,
-          false,
-          "decl_doc"
-        ],
-        [
-          297,
-          false,
-          "decl_doc"
-        ],
-        [
-          301,
-          false,
-          "decl_doc"
-        ],
-        [
-          305,
-          false,
-          "decl_doc"
-        ],
-        [
-          310,
-          false,
-          "decl_doc"
-        ],
-        [
-          317,
-          false,
-          "decl_doc"
-        ],
-        [
-          323,
-          false,
-          "decl_doc"
-        ],
-        [
-          328,
-          false,
-          "decl_doc"
-        ],
-        [
-          334,
-          false,
-          "decl_doc"
-        ],
-        [
-          344,
-          false,
-          "decl_doc"
-        ],
-        [
-          351,
-          false,
-          "decl_doc"
-        ],
-        [
-          354,
-          false,
-          "decl_doc"
-        ],
-        [
-          357,
-          false,
-          "decl_doc"
-        ],
-        [
-          360,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/Verify.lean": {
-      "code_sha256": "4c4ca03db780b3ce03b4378311cfdbbfbbf71ac3f2f17015bc92644730603d6c",
-      "code_lines": 135,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DualityConcavityMultipleAggregators/ZeroEarnings.lean": {
-      "code_sha256": "70cb9c48cb8ba17af7d16c3a2a9d4771f6eafc49f2d8c58d37cd2e6b0a201e5a",
-      "code_lines": 702,
-      "doc_slots": [
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          15,
-          false,
-          "mod_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          167,
-          false,
-          "mod_doc"
-        ],
-        [
-          216,
-          false,
-          "mod_doc"
-        ],
-        [
-          216,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "e17ec1697c88eadf48bf72f14015830b82c45c925fb0eca2544a4d565b6d432e",
-    "lakefile.toml": "807fcff8dd8cc402f3fb4b12982211c7e1893d39da5510545845040f66850b96"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "DualityConcavityMultipleAggregators.Sanity.isYieldAggregator_zero_neg",
-      "DualityConcavityMultipleAggregators.Sanity.elemSym_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isAdmissibleTriple_aff",
-      "DualityConcavityMultipleAggregators.Sanity.witness_theorem2_odd_median",
-      "DualityConcavityMultipleAggregators.Sanity.isMonotoneOnPos_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.balancedScore_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.geomCVaR_ones_aff",
-      "DualityConcavityMultipleAggregators.Sanity.invVec_two_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isPosVec_ones_aff",
-      "DualityConcavityMultipleAggregators.Sanity.deleteCoord_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.dualityLower_geomCVaR_neg",
-      "DualityConcavityMultipleAggregators.Sanity.witness_theorem3_minimax_cvar",
-      "DualityConcavityMultipleAggregators.Sanity.dualDistortion_geomCVaR1_neg",
-      "DualityConcavityMultipleAggregators.Sanity.elemSymQuot_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.parallelSum_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.mergeLastTwoPairs_aff",
-      "DualityConcavityMultipleAggregators.Sanity.onesVec_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.mmTaxMultiple_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isMonotoneOnPos_neg_id_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isPosPairVec_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isPosPairVec_neg",
-      "DualityConcavityMultipleAggregators.Sanity.dualityUpper_geomCVaR_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isNonnegVec_neg_entry_neg",
-      "DualityConcavityMultipleAggregators.Sanity.balancedScoreSum_ones_neg",
-      "DualityConcavityMultipleAggregators.Sanity.maxSupportOne_cvar_neg",
-      "DualityConcavityMultipleAggregators.Sanity.dropVec_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isSymmetric_proj0_neg",
-      "DualityConcavityMultipleAggregators.Sanity.geomCVaR_ones_neg",
-      "DualityConcavityMultipleAggregators.Sanity.balancedScoreSum_ones_aff",
-      "DualityConcavityMultipleAggregators.Sanity.lEstimator_ones_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isConcaveYieldAggregator_median3_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isNormalized_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.lEstimator_ones_aff",
-      "DualityConcavityMultipleAggregators.Sanity.mergeLastTwoTriples_aff",
-      "DualityConcavityMultipleAggregators.Sanity.filteredHM_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.maxSupportOne_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.orderStat_swap_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isPosVec_zero_neg",
-      "DualityConcavityMultipleAggregators.Sanity.centralQuotientDomain_notMem_neg",
-      "DualityConcavityMultipleAggregators.Sanity.cvarWeights_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.balancedDomain_mem_aff",
-      "DualityConcavityMultipleAggregators.Sanity.dropVec_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.onesVec_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.centralQuotientDomain_mem_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isStrictMonoCoordOnPos_elemSym1_aff",
-      "DualityConcavityMultipleAggregators.Sanity.filteredHM_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.dualDistortion_central3_aff",
-      "DualityConcavityMultipleAggregators.Sanity.witness_theorem6_half_sample_sharp",
-      "DualityConcavityMultipleAggregators.Sanity.isProbSimplex_zero_neg",
-      "DualityConcavityMultipleAggregators.Sanity.witness_prop9_apply_theorem",
-      "DualityConcavityMultipleAggregators.Sanity.filteredAM_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.survivalFactor_Q3_aff",
-      "DualityConcavityMultipleAggregators.Sanity.orderStat_swap_neg",
-      "DualityConcavityMultipleAggregators.Sanity.cvar_ones_aff",
-      "DualityConcavityMultipleAggregators.Sanity.centralElemSymQuot_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.deleteCoord_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.balancedDeviationMean_ones_neg",
-      "DualityConcavityMultipleAggregators.Sanity.invVec_two_neg",
-      "DualityConcavityMultipleAggregators.Sanity.geomCVaR_even_wall_breaker_nonvacuous",
-      "DualityConcavityMultipleAggregators.Sanity.mergeLastTwoTriples_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isConcaveOnPos_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isSuperadditiveOnPos_elemSym1_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isPosHomog_const_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isAdmissibleTriple_neg",
-      "DualityConcavityMultipleAggregators.Sanity.parallelSum_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.witness_prop10_mm_tau_gap",
-      "DualityConcavityMultipleAggregators.Sanity.witness_theorem4_geomCVaR_four",
-      "DualityConcavityMultipleAggregators.Sanity.elemSymQuot_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.dualityUpper_geomCVaR_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isSymmetric_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isProbSimplex_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.witness_theorem5_balanced_four",
-      "DualityConcavityMultipleAggregators.Sanity.mmTaxMultiple_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.cvar_ones_neg",
-      "DualityConcavityMultipleAggregators.Sanity.dualityLower_geomCVaR_aff",
-      "DualityConcavityMultipleAggregators.Sanity.lEstimator_even_duality_infinite_nonvacuous",
-      "DualityConcavityMultipleAggregators.Sanity.posIdx_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.cvarWeights_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.mm_tau_enterprise_multiple_uniqueness_and_gap_nonvacuous",
-      "DualityConcavityMultipleAggregators.Sanity.isPosMap_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isStrictMonoCoordOnPos_const_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isNonnegVec_zero_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isYieldAggregator_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.balancedDomain_notMem_neg",
-      "DualityConcavityMultipleAggregators.Sanity.lEstimator_odd_support_and_median_uniqueness_nonvacuous",
-      "DualityConcavityMultipleAggregators.Sanity.recipMultipleAgg_ones_aff",
-      "DualityConcavityMultipleAggregators.Sanity.balancedDeviationMean_ones_aff",
-      "DualityConcavityMultipleAggregators.Sanity.survivalFactor_Q3_neg",
-      "DualityConcavityMultipleAggregators.Sanity.posIdx_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.filteredAgg_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.witness_theorem1_even_impossibility",
-      "DualityConcavityMultipleAggregators.Sanity.filteredAgg_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isPosMap_zero_neg",
-      "DualityConcavityMultipleAggregators.Sanity.mergeLastTwoPairs_neg",
-      "DualityConcavityMultipleAggregators.Sanity.recipMultipleAgg_ones_neg",
-      "DualityConcavityMultipleAggregators.Sanity.filteredAM_eval_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isNormalized_two_neg",
-      "DualityConcavityMultipleAggregators.Sanity.witness_lemma1_parallel_recurrence",
-      "DualityConcavityMultipleAggregators.Sanity.isConcaveOnPos_median3_neg",
-      "DualityConcavityMultipleAggregators.Sanity.isSuperadditiveOnPos_const_neg",
-      "DualityConcavityMultipleAggregators.Sanity.elemSym_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.centralElemSymQuot_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.isPosHomog_cvar_aff",
-      "DualityConcavityMultipleAggregators.Sanity.witness_theorem8_zero_slope",
-      "DualityConcavityMultipleAggregators.Sanity.isConcaveYieldAggregator_geomCVaR_aff",
-      "DualityConcavityMultipleAggregators.Sanity.balancedScore_eval_aff",
-      "DualityConcavityMultipleAggregators.Sanity.witness_theorem7_gap_five"
-    ],
-    "nonvacuous_witnesses": 4,
-    "positive_tests": 56,
-    "negative_tests": 46,
-    "errors": []
-  },
-  "declarations_verified": 133,
-  "axioms_stdout_sha256": "d33c983b6feb6477395d069f659c37de5b3e0231e8213e5ea8225034684b3c6d",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1729,7 +833,7 @@
       "DualityConcavityMultipleAggregators.lEstimator_even_duality_infinite": "∀ {r : Nat},   instLENat.le 1 r →     ∀ {w : Fin (instHMul.hMul 2 r) → Real},       DualityConcavityMultipleAggregators.IsProbSimplex w →         And           (Eq (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w))             ENNReal.instTop.top)           (And             (instLENat.le (instHAdd.hAdd r 1) (DualityConcavityMultipleAggregators.maxSupportOne w) →               Eq (DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w))                 ENNReal.instTop.top)             (instLENat.le (DualityConcavityMultipleAggregators.maxSupportOne w) r →               And                 (Eq                   (DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w))                   ENNReal.instTop.top)                 (Eq                   (DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w))                   1)))",
       "DualityConcavityMultipleAggregators.lEstimator_isYieldAggregator": "∀ {n : Nat} {w : Fin n → Real},   DualityConcavityMultipleAggregators.IsProbSimplex w →     DualityConcavityMultipleAggregators.IsYieldAggregator (DualityConcavityMultipleAggregators.lEstimator w)",
       "DualityConcavityMultipleAggregators.lEstimator_le_sum_perm_of_antitone": "∀ {n : Nat} {w : Fin n → Real},   Antitone w →     ∀ (y : Fin n → Real) (π : Equiv.Perm (Fin n)),       Real.instLE.le (DualityConcavityMultipleAggregators.lEstimator w y)         (Finset.univ.sum fun j => instHMul.hMul (w j) (y (EquivLike.toFunLike.coe π j)))",
-      "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness": "∀ {r : Nat} (hr : instLENat.le 1 r) {w : Fin (instHAdd.hAdd (instHMul.hMul 2 r) 1) → Real},   DualityConcavityMultipleAggregators.IsProbSimplex w →     And       (Iff         (ENNReal.instPartialOrder.lt           (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w))           ENNReal.instTop.top)         (Eq (DualityConcavityMultipleAggregators.maxSupportOne w) (instHAdd.hAdd r 1)))       (And         (Iff (Eq (DualityConcavityMultipleAggregators.maxSupportOne w) (instHAdd.hAdd r 1))           (And (Real.instLT.lt 0 (w ⟨r, ⋯⟩))             (∀ (j : Fin (instHAdd.hAdd (instHMul.hMul 2 r) 1)), instLTNat.lt r j.val → Eq (w j) 0)))         (And           (instLENat.le (instHAdd.hAdd r 2) (DualityConcavityMultipleAggregators.maxSupportOne w) →             Eq (DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w))               ENNReal.instTop.top)           (And             (instLENat.le (DualityConcavityMultipleAggregators.maxSupportOne w) r →               Eq (DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w))                 ENNReal.instTop.top)             (And               (Eq (DualityConcavityMultipleAggregators.maxSupportOne w) (instHAdd.hAdd r 1) →                 And                   (Eq                     (DualityConcavityMultipleAggregators.dualityUpper                       (DualityConcavityMultipleAggregators.lEstimator w))                     1)                   (And                     (Eq                       (DualityConcavityMultipleAggregators.dualityLower                         (DualityConcavityMultipleAggregators.lEstimator w))                       (ENNReal.ofReal (Real.instInv.inv (instHPow.hPow (w ⟨r, ⋯⟩) 2))))                     (Eq                       (DualityConcavityMultipleAggregators.dualDistortion                         (DualityConcavityMultipleAggregators.lEstimator w))                       (ENNReal.ofReal (Real.instInv.inv (instHPow.hPow (w ⟨r, ⋯⟩) 2))))))               (And                 (Iff                   (Eq                     (DualityConcavityMultipleAggregators.dualDistortion                       (DualityConcavityMultipleAggregators.lEstimator w))                     1)                   (Eq w (Pi.single ⟨r, ⋯⟩ 1)))                 (Not                   (DualityConcavityMultipleAggregators.IsConcaveOnPos                     (DualityConcavityMultipleAggregators.lEstimator (Pi.single ⟨r, ⋯⟩ 1)))))))))",
+      "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness": "∀ {r : Nat},   instLENat.le 1 r →     ∀ {w : Fin (instHAdd.hAdd (instHMul.hMul 2 r) 1) → Real},       DualityConcavityMultipleAggregators.IsProbSimplex w →         And           (Iff             (ENNReal.instPartialOrder.lt               (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w))               ENNReal.instTop.top)             (Eq (DualityConcavityMultipleAggregators.maxSupportOne w) (instHAdd.hAdd r 1)))           (And             (Iff (Eq (DualityConcavityMultipleAggregators.maxSupportOne w) (instHAdd.hAdd r 1))               (And (Real.instLT.lt 0 (w ⟨r, ⋯⟩))                 (∀ (j : Fin (instHAdd.hAdd (instHMul.hMul 2 r) 1)), instLTNat.lt r j.val → Eq (w j) 0)))             (And               (instLENat.le (instHAdd.hAdd r 2) (DualityConcavityMultipleAggregators.maxSupportOne w) →                 Eq (DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w))                   ENNReal.instTop.top)               (And                 (instLENat.le (DualityConcavityMultipleAggregators.maxSupportOne w) r →                   Eq                     (DualityConcavityMultipleAggregators.dualityLower                       (DualityConcavityMultipleAggregators.lEstimator w))                     ENNReal.instTop.top)                 (And                   (Eq (DualityConcavityMultipleAggregators.maxSupportOne w) (instHAdd.hAdd r 1) →                     And                       (Eq                         (DualityConcavityMultipleAggregators.dualityUpper                           (DualityConcavityMultipleAggregators.lEstimator w))                         1)                       (And                         (Eq                           (DualityConcavityMultipleAggregators.dualityLower                             (DualityConcavityMultipleAggregators.lEstimator w))                           (ENNReal.ofReal (Real.instInv.inv (instHPow.hPow (w ⟨r, ⋯⟩) 2))))                         (Eq                           (DualityConcavityMultipleAggregators.dualDistortion                             (DualityConcavityMultipleAggregators.lEstimator w))                           (ENNReal.ofReal (Real.instInv.inv (instHPow.hPow (w ⟨r, ⋯⟩) 2))))))                   (And                     (Iff                       (Eq                         (DualityConcavityMultipleAggregators.dualDistortion                           (DualityConcavityMultipleAggregators.lEstimator w))                         1)                       (Eq w (Pi.single ⟨r, ⋯⟩ 1)))                     (Not                       (DualityConcavityMultipleAggregators.IsConcaveOnPos                         (DualityConcavityMultipleAggregators.lEstimator (Pi.single ⟨r, ⋯⟩ 1)))))))))",
       "DualityConcavityMultipleAggregators.lEstimator_product_bracket": "∀ {n : Nat} {w : Fin n → Real},   DualityConcavityMultipleAggregators.IsProbSimplex w →     ∀ {sIdx : Fin n},       Eq (instHAdd.hAdd sIdx.val 1) (DualityConcavityMultipleAggregators.maxSupportOne w) →         ∀ {y : Fin n → Real},           DualityConcavityMultipleAggregators.IsPosVec y →             And               (Real.instLE.le                 (instHMul.hMul (instHPow.hPow (w sIdx) 2)                   (instHDiv.hDiv (DualityConcavityMultipleAggregators.orderStat y sIdx)                     (DualityConcavityMultipleAggregators.orderStat y sIdx.rev)))                 (instHMul.hMul (DualityConcavityMultipleAggregators.lEstimator w y)                   (DualityConcavityMultipleAggregators.lEstimator w (DualityConcavityMultipleAggregators.invVec y))))               (Real.instLE.le                 (instHMul.hMul (DualityConcavityMultipleAggregators.lEstimator w y)                   (DualityConcavityMultipleAggregators.lEstimator w (DualityConcavityMultipleAggregators.invVec y)))                 (instHDiv.hDiv (DualityConcavityMultipleAggregators.orderStat y sIdx)                   (DualityConcavityMultipleAggregators.orderStat y sIdx.rev)))",
       "DualityConcavityMultipleAggregators.maxSupportOne_bounds": "∀ {n : Nat} {w : Fin n → Real},   DualityConcavityMultipleAggregators.IsProbSimplex w →     And (instLENat.le 1 (DualityConcavityMultipleAggregators.maxSupportOne w))       (instLENat.le (DualityConcavityMultipleAggregators.maxSupportOne w) n)",
       "DualityConcavityMultipleAggregators.maxSupportOne_eq_iff": "∀ {n : Nat} {w : Fin n → Real},   DualityConcavityMultipleAggregators.IsProbSimplex w →     ∀ {s : Nat} (hs1 : instLENat.le 1 s) (hsn : instLENat.le s n),       Iff (Eq (DualityConcavityMultipleAggregators.maxSupportOne w) s)         (And (Real.instLT.lt 0 (w ⟨instHSub.hSub s 1, ⋯⟩)) (∀ (j : Fin n), instLENat.le s j.val → Eq (w j) 0))",
@@ -1812,7 +916,6 @@
       "DualityConcavityMultipleAggregators.geomCVaR (DualityConcavityMultipleAggregators.Defs)",
       "DualityConcavityMultipleAggregators.invVec (DualityConcavityMultipleAggregators.Defs)",
       "DualityConcavityMultipleAggregators.lEstimator (DualityConcavityMultipleAggregators.Defs)",
-      "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness._proof_2 (DualityConcavityMultipleAggregators.LEstimators)",
       "DualityConcavityMultipleAggregators.maxSupportOne (DualityConcavityMultipleAggregators.Defs)",
       "DualityConcavityMultipleAggregators.maxSupportOne_eq_iff._proof_2 (DualityConcavityMultipleAggregators.LEstimators)",
       "DualityConcavityMultipleAggregators.maxSupportOne_spec._proof_2 (DualityConcavityMultipleAggregators.LEstimators)",
@@ -1829,7 +932,7 @@
       "DualityConcavityMultipleAggregators.posIdx (DualityConcavityMultipleAggregators.Defs)",
       "DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.Defs)"
     ],
-    "custom_definition_count": 54,
+    "custom_definition_count": 53,
     "spec_comparator_checked": 56,
     "spec_comparator_theorems_checked": 11,
     "spec_comparator_definitions_checked": 45,
@@ -1841,7 +944,7 @@
     "spec_module": "Challenge",
     "statements": {
       "DualityConcavityMultipleAggregators.lEstimator_even_duality_infinite": "∀ {r : ℕ}, 1 ≤ r → ∀ {w : Fin (2 * r) → ℝ}, DualityConcavityMultipleAggregators.IsProbSimplex w → DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ⊤ ∧ (r + 1 ≤ DualityConcavityMultipleAggregators.maxSupportOne w → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w ≤ r → DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ⊤ ∧ DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = 1)",
-      "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness": "∀ {r : ℕ} (hr : 1 ≤ r) {w : Fin (2 * r + 1) → ℝ}, DualityConcavityMultipleAggregators.IsProbSimplex w → (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) < ⊤ ↔ DualityConcavityMultipleAggregators.maxSupportOne w = r + 1) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w = r + 1 ↔ 0 < w ⟨r, ⋯⟩ ∧ ∀ (j : Fin (2 * r + 1)), r < ↑j → w j = 0) ∧ (r + 2 ≤ DualityConcavityMultipleAggregators.maxSupportOne w → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w ≤ r → DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w = r + 1 → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = 1 ∧ DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (w ⟨r, ⋯⟩ ^ 2)⁻¹ ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (w ⟨r, ⋯⟩ ^ 2)⁻¹) ∧ (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = 1 ↔ w = Pi.single ⟨r, ⋯⟩ 1) ∧ ¬DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator (Pi.single ⟨r, ⋯⟩ 1))",
+      "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness": "∀ {r : ℕ}, 1 ≤ r → ∀ {w : Fin (2 * r + 1) → ℝ}, DualityConcavityMultipleAggregators.IsProbSimplex w → (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) < ⊤ ↔ DualityConcavityMultipleAggregators.maxSupportOne w = r + 1) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w = r + 1 ↔ 0 < w ⟨r, ⋯⟩ ∧ ∀ (j : Fin (2 * r + 1)), r < ↑j → w j = 0) ∧ (r + 2 ≤ DualityConcavityMultipleAggregators.maxSupportOne w → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w ≤ r → DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ⊤) ∧ (DualityConcavityMultipleAggregators.maxSupportOne w = r + 1 → DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.lEstimator w) = 1 ∧ DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (w ⟨r, ⋯⟩ ^ 2)⁻¹ ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal (w ⟨r, ⋯⟩ ^ 2)⁻¹) ∧ (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = 1 ↔ w = Pi.single ⟨r, ⋯⟩ 1) ∧ ¬DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator (Pi.single ⟨r, ⋯⟩ 1))",
       "DualityConcavityMultipleAggregators.coherent_owa_concavity_and_minimax_duality": "(∀ (n : ℕ), 1 ≤ n → ∀ (w : Fin n → ℝ), DualityConcavityMultipleAggregators.IsProbSimplex w → (DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator w) ↔ Antitone w)) ∧ ∀ (r : ℕ), 1 ≤ r → DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.cvar (2 * r + 1) (r + 1)) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.cvar (2 * r + 1) (r + 1)) = ENNReal.ofReal ((↑r + 1) ^ 2) ∧ ∀ (w : Fin (2 * r + 1) → ℝ), DualityConcavityMultipleAggregators.IsProbSimplex w → DualityConcavityMultipleAggregators.IsConcaveOnPos (DualityConcavityMultipleAggregators.lEstimator w) → ENNReal.ofReal ((↑r + 1) ^ 2) ≤ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) ∧ (DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.lEstimator w) = ENNReal.ofReal ((↑r + 1) ^ 2) ↔ w = DualityConcavityMultipleAggregators.cvarWeights (2 * r + 1) (r + 1))",
       "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker": "∀ {r : ℕ}, 1 ≤ r → DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.geomCVaR r) ∧ DualityConcavityMultipleAggregators.dualityUpper (DualityConcavityMultipleAggregators.geomCVaR r) = 1 ∧ DualityConcavityMultipleAggregators.dualityLower (DualityConcavityMultipleAggregators.geomCVaR r) = ENNReal.ofReal (↑r * (↑r + 1)) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.geomCVaR r) = ENNReal.ofReal (↑r * (↑r + 1)) ∧ (∀ (k : ℕ), 1 ≤ k → k ≤ 2 * r → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.geomCVaR r) k = if k ≤ r - 1 then √((↑r - ↑k) * (↑r + 1 - ↑k) / (↑r * (↑r + 1))) else 0) ∧ ∀ (k : ℕ), 1 ≤ k → k ≤ r - 1 → 0 < DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.geomCVaR r) k",
       "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean": "(∀ (n : ℕ), 3 ≤ n → ∀ (ψ : (Fin n → ℝ) → ℝ), DualityConcavityMultipleAggregators.IsPosMap ψ → DualityConcavityMultipleAggregators.IsSymmetric ψ → DualityConcavityMultipleAggregators.IsPosHomog ψ → DualityConcavityMultipleAggregators.IsConcaveOnPos ψ → ∀ (k : ℕ), 1 ≤ k → 2 * k < n → ENNReal.ofReal ((↑n - ↑k) / (↑n - 2 * ↑k) * DualityConcavityMultipleAggregators.survivalFactor ψ k) ≤ DualityConcavityMultipleAggregators.dualityUpper ψ * DualityConcavityMultipleAggregators.dualityLower ψ ^ (1 / 2) ∧ ENNReal.ofReal ((↑n - ↑k) / (↑n - 2 * ↑k) * DualityConcavityMultipleAggregators.survivalFactor ψ k) ≤ DualityConcavityMultipleAggregators.dualDistortion ψ ^ (3 / 2) ∧ (DualityConcavityMultipleAggregators.dualDistortion ψ = 1 → DualityConcavityMultipleAggregators.survivalFactor ψ k ≤ (↑n - 2 * ↑k) / (↑n - ↑k))) ∧ ∀ (n : ℕ), 2 ≤ n → (∀ (y : Fin n → ℝ), DualityConcavityMultipleAggregators.IsPosVec y → 0 < DualityConcavityMultipleAggregators.balancedDeviationMean n y ∧ DualityConcavityMultipleAggregators.balancedScoreSum y (DualityConcavityMultipleAggregators.balancedDeviationMean n y) = 0 ∧ ∀ (t : ℝ), 0 < t → DualityConcavityMultipleAggregators.balancedScoreSum y t = 0 → t = DualityConcavityMultipleAggregators.balancedDeviationMean n y) ∧ DualityConcavityMultipleAggregators.IsConcaveYieldAggregator (DualityConcavityMultipleAggregators.balancedDeviationMean n) ∧ DualityConcavityMultipleAggregators.IsStrictMonoCoordOnPos (DualityConcavityMultipleAggregators.balancedDeviationMean n) ∧ DualityConcavityMultipleAggregators.dualDistortion (DualityConcavityMultipleAggregators.balancedDeviationMean n) = 1 ∧ (∀ (k : ℕ), 1 ≤ k → k < n → DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean n) k = max ((↑n - 2 * ↑k) / (↑n - ↑k)) 0) ∧ DualityConcavityMultipleAggregators.survivalFactor (DualityConcavityMultipleAggregators.balancedDeviationMean n) n = 0 ∧ (∀ y ∈ DualityConcavityMultipleAggregators.balancedDomain n, 0 < DualityConcavityMultipleAggregators.balancedDeviationMean n y ∧ DualityConcavityMultipleAggregators.balancedScoreSum y (DualityConcavityMultipleAggregators.balancedDeviationMean n y) = 0 ∧ ∀ (t : ℝ), 0 < t → DualityConcavityMultipleAggregators.balancedScoreSum y t = 0 → t = DualityConcavityMultipleAggregators.balancedDeviationMean n y) ∧ ContinuousOn (DualityConcavityMultipleAggregators.balancedDeviationMean n) (DualityConcavityMultipleAggregators.balancedDomain n)",
@@ -1854,7 +957,7 @@
     },
     "statement_sha256": {
       "DualityConcavityMultipleAggregators.lEstimator_even_duality_infinite": "f66e58da31aabf1d4a513eacb3ae990bc85d7ed48b10a44792fb5092ad883d6e",
-      "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness": "9146c54500c91f610b41718c4ff305716b3652cd5cca4312d124440b88b3a8a5",
+      "DualityConcavityMultipleAggregators.lEstimator_odd_support_and_median_uniqueness": "32420f0254a5353f29dd8000d54a371d353bcca00a2523d9982a38eb69357f04",
       "DualityConcavityMultipleAggregators.coherent_owa_concavity_and_minimax_duality": "e44bd888538f28d733d8620c2ff256854003a1675445c4a9e6d4fb2e61f8bc1d",
       "DualityConcavityMultipleAggregators.geomCVaR_even_wall_breaker": "80eb131857e302df7864db0e4f44dbc8956175ce7bb1d5181c06058288171552",
       "DualityConcavityMultipleAggregators.concave_duality_breakdown_tradeoff_and_balanced_mean": "c6932f4ab9ef8776e1e02dfe88236ca2ad9606a9cff9999104f40d478b4fa427",
@@ -4159,6 +3262,901 @@
         "DualityConcavityMultipleAggregators.Sanity.survivalFactor_Q3_neg"
       ]
     }
+  },
+  "target": "DualityConcavityMultipleAggregators",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "DualityConcavityMultipleAggregators/Sanity.lean",
+  "source_files": 11,
+  "sources_sha256": "b1b5f74aadc73ad0787faa41f7d979b34f398f9fa4fc7878012a67d3bbf2be9e",
+  "per_file_sha256": {
+    "DualityConcavityMultipleAggregators.lean": "335ac2da87884063a611fe068b18f1f8f734ec285c7bc4b5aa63886158532348",
+    "DualityConcavityMultipleAggregators/BalancedMean.lean": "9e4c65ef14c0c464f740f26153c1962bba9931045e7f98ea8d984f9c29c8eb2b",
+    "DualityConcavityMultipleAggregators/CompanionAxioms.lean": "988714e93c6105000a31e87e9409f18bd4e7a489f86b6788c15a3130ee7350bf",
+    "DualityConcavityMultipleAggregators/Defs.lean": "6d81e304527b27be897c132f3bd08dfd624459e48cb753fe3af879655e71dc8e",
+    "DualityConcavityMultipleAggregators/ElemSymQuotients.lean": "c163e3b39c74785159800dd1751cbee7ae2c0cf32b536c5094a4ad965a8c8667",
+    "DualityConcavityMultipleAggregators/GeomCVaR.lean": "9800a493bd9ece77fbed95e7f9154fb6073396f36b9f2b27450bfac22df5bdfd",
+    "DualityConcavityMultipleAggregators/LEstimators.lean": "b33ea147dd3af2aa4c24bb8ccba6204501e8146ba5548c08172e6bab61f0767e",
+    "DualityConcavityMultipleAggregators/OrderStats.lean": "db56630a2808c536406e97ed1b5f82b010bcf2fe27bd8318de826dc1a030c957",
+    "DualityConcavityMultipleAggregators/Sanity.lean": "f43dbc113277962dee20d0ec1c4dc3b7a0875f9d1b22f1e38d336dc2b7241b81",
+    "DualityConcavityMultipleAggregators/Verify.lean": "b3b6e6f42b166deb5718297a6a380217ba60f58e19d4c77e7286c073b0fd7602",
+    "DualityConcavityMultipleAggregators/ZeroEarnings.lean": "df9d876bd69ea0547f8a0f4ba52db2b570bd4ca5fca502c4bdf167363ffc0c0a"
+  },
+  "inputs_sha256": {
+    "DualityConcavityMultipleAggregators/Verify.lean": "b3b6e6f42b166deb5718297a6a380217ba60f58e19d4c77e7286c073b0fd7602",
+    "DualityConcavityMultipleAggregators.lean": "335ac2da87884063a611fe068b18f1f8f734ec285c7bc4b5aa63886158532348",
+    "DualityConcavityMultipleAggregators/BalancedMean.lean": "9e4c65ef14c0c464f740f26153c1962bba9931045e7f98ea8d984f9c29c8eb2b",
+    "DualityConcavityMultipleAggregators/CompanionAxioms.lean": "988714e93c6105000a31e87e9409f18bd4e7a489f86b6788c15a3130ee7350bf",
+    "DualityConcavityMultipleAggregators/Defs.lean": "6d81e304527b27be897c132f3bd08dfd624459e48cb753fe3af879655e71dc8e",
+    "DualityConcavityMultipleAggregators/ElemSymQuotients.lean": "c163e3b39c74785159800dd1751cbee7ae2c0cf32b536c5094a4ad965a8c8667",
+    "DualityConcavityMultipleAggregators/GeomCVaR.lean": "9800a493bd9ece77fbed95e7f9154fb6073396f36b9f2b27450bfac22df5bdfd",
+    "DualityConcavityMultipleAggregators/LEstimators.lean": "b33ea147dd3af2aa4c24bb8ccba6204501e8146ba5548c08172e6bab61f0767e",
+    "DualityConcavityMultipleAggregators/OrderStats.lean": "db56630a2808c536406e97ed1b5f82b010bcf2fe27bd8318de826dc1a030c957",
+    "DualityConcavityMultipleAggregators/ZeroEarnings.lean": "df9d876bd69ea0547f8a0f4ba52db2b570bd4ca5fca502c4bdf167363ffc0c0a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e17ec1697c88eadf48bf72f14015830b82c45c925fb0eca2544a4d565b6d432e"
+  },
+  "per_file_code_signatures": {
+    "DualityConcavityMultipleAggregators.lean": {
+      "code_sha256": "7c87cbb43a49eb09374a8dc97ac95cc071e79ef8995d2324e5b0796bd110cdd7",
+      "code_lines": 9,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/BalancedMean.lean": {
+      "code_sha256": "dd52c4284c107ce591d0e8537914ba573ae01bce33a6e8eb5905937ee30784da",
+      "code_lines": 1089,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          423,
+          false,
+          "mod_doc"
+        ],
+        [
+          794,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/CompanionAxioms.lean": {
+      "code_sha256": "00bfd970112bcf19ddbb1aeb1a1c8330c12e5fe0bffd657540d3be54f2b0c756",
+      "code_lines": 390,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "mod_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/Defs.lean": {
+      "code_sha256": "eaee191e8f179a6339f294dc0728b298e94fd2c18baeaa570170dc314b9e7148",
+      "code_lines": 128,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "mod_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "mod_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "mod_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/ElemSymQuotients.lean": {
+      "code_sha256": "db9add9a816ceff0581abdcb69d3a4fd1b19f1b6fc1b96cd0634826dfe8b2755",
+      "code_lines": 1411,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "mod_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "mod_doc"
+        ],
+        [
+          829,
+          false,
+          "decl_doc"
+        ],
+        [
+          1255,
+          false,
+          "mod_doc"
+        ],
+        [
+          1285,
+          false,
+          "decl_doc"
+        ],
+        [
+          1312,
+          false,
+          "mod_doc"
+        ],
+        [
+          1312,
+          false,
+          "decl_doc"
+        ],
+        [
+          1393,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/GeomCVaR.lean": {
+      "code_sha256": "46451ae6933e89986c50f156f9a3a02b7a9ad840c38b2d49f34cfeb8dabf5183",
+      "code_lines": 721,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "mod_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/LEstimators.lean": {
+      "code_sha256": "4b24166bba60f8ddff2af8e040a7e88582913a92db2921c98c183bb4a98cd249",
+      "code_lines": 923,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          125,
+          false,
+          "mod_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          647,
+          false,
+          "mod_doc"
+        ],
+        [
+          666,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/OrderStats.lean": {
+      "code_sha256": "1e9e7ad7e823a3d2ee6b3fc7581502c25955b96d196a1453b47a964296396336",
+      "code_lines": 519,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "mod_doc"
+        ],
+        [
+          180,
+          false,
+          "mod_doc"
+        ],
+        [
+          331,
+          false,
+          "mod_doc"
+        ],
+        [
+          422,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/Sanity.lean": {
+      "code_sha256": "420c40c7d0f620e973eda10a4a2286ceebf3cce81e970cd66a994141d3e777b9",
+      "code_lines": 364,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          120,
+          false,
+          "mod_doc"
+        ],
+        [
+          163,
+          false,
+          "mod_doc"
+        ],
+        [
+          223,
+          false,
+          "mod_doc"
+        ],
+        [
+          288,
+          false,
+          "mod_doc"
+        ],
+        [
+          288,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          328,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ],
+        [
+          351,
+          false,
+          "decl_doc"
+        ],
+        [
+          354,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          360,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/Verify.lean": {
+      "code_sha256": "4c4ca03db780b3ce03b4378311cfdbbfbbf71ac3f2f17015bc92644730603d6c",
+      "code_lines": 135,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DualityConcavityMultipleAggregators/ZeroEarnings.lean": {
+      "code_sha256": "70cb9c48cb8ba17af7d16c3a2a9d4771f6eafc49f2d8c58d37cd2e6b0a201e5a",
+      "code_lines": 702,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "mod_doc"
+        ],
+        [
+          216,
+          false,
+          "mod_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e17ec1697c88eadf48bf72f14015830b82c45c925fb0eca2544a4d565b6d432e",
+    "lakefile.toml": "807fcff8dd8cc402f3fb4b12982211c7e1893d39da5510545845040f66850b96"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "DualityConcavityMultipleAggregators.Sanity.isYieldAggregator_zero_neg",
+      "DualityConcavityMultipleAggregators.Sanity.elemSym_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isAdmissibleTriple_aff",
+      "DualityConcavityMultipleAggregators.Sanity.witness_theorem2_odd_median",
+      "DualityConcavityMultipleAggregators.Sanity.isMonotoneOnPos_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.balancedScore_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.geomCVaR_ones_aff",
+      "DualityConcavityMultipleAggregators.Sanity.invVec_two_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isPosVec_ones_aff",
+      "DualityConcavityMultipleAggregators.Sanity.deleteCoord_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.dualityLower_geomCVaR_neg",
+      "DualityConcavityMultipleAggregators.Sanity.witness_theorem3_minimax_cvar",
+      "DualityConcavityMultipleAggregators.Sanity.dualDistortion_geomCVaR1_neg",
+      "DualityConcavityMultipleAggregators.Sanity.elemSymQuot_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.parallelSum_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.mergeLastTwoPairs_aff",
+      "DualityConcavityMultipleAggregators.Sanity.onesVec_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.mmTaxMultiple_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isMonotoneOnPos_neg_id_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isPosPairVec_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isPosPairVec_neg",
+      "DualityConcavityMultipleAggregators.Sanity.dualityUpper_geomCVaR_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isNonnegVec_neg_entry_neg",
+      "DualityConcavityMultipleAggregators.Sanity.balancedScoreSum_ones_neg",
+      "DualityConcavityMultipleAggregators.Sanity.maxSupportOne_cvar_neg",
+      "DualityConcavityMultipleAggregators.Sanity.dropVec_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isSymmetric_proj0_neg",
+      "DualityConcavityMultipleAggregators.Sanity.geomCVaR_ones_neg",
+      "DualityConcavityMultipleAggregators.Sanity.balancedScoreSum_ones_aff",
+      "DualityConcavityMultipleAggregators.Sanity.lEstimator_ones_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isConcaveYieldAggregator_median3_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isNormalized_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.lEstimator_ones_aff",
+      "DualityConcavityMultipleAggregators.Sanity.mergeLastTwoTriples_aff",
+      "DualityConcavityMultipleAggregators.Sanity.filteredHM_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.maxSupportOne_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.orderStat_swap_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isPosVec_zero_neg",
+      "DualityConcavityMultipleAggregators.Sanity.centralQuotientDomain_notMem_neg",
+      "DualityConcavityMultipleAggregators.Sanity.cvarWeights_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.balancedDomain_mem_aff",
+      "DualityConcavityMultipleAggregators.Sanity.dropVec_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.onesVec_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.centralQuotientDomain_mem_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isStrictMonoCoordOnPos_elemSym1_aff",
+      "DualityConcavityMultipleAggregators.Sanity.filteredHM_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.dualDistortion_central3_aff",
+      "DualityConcavityMultipleAggregators.Sanity.witness_theorem6_half_sample_sharp",
+      "DualityConcavityMultipleAggregators.Sanity.isProbSimplex_zero_neg",
+      "DualityConcavityMultipleAggregators.Sanity.witness_prop9_apply_theorem",
+      "DualityConcavityMultipleAggregators.Sanity.filteredAM_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.survivalFactor_Q3_aff",
+      "DualityConcavityMultipleAggregators.Sanity.orderStat_swap_neg",
+      "DualityConcavityMultipleAggregators.Sanity.cvar_ones_aff",
+      "DualityConcavityMultipleAggregators.Sanity.centralElemSymQuot_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.deleteCoord_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.balancedDeviationMean_ones_neg",
+      "DualityConcavityMultipleAggregators.Sanity.invVec_two_neg",
+      "DualityConcavityMultipleAggregators.Sanity.geomCVaR_even_wall_breaker_nonvacuous",
+      "DualityConcavityMultipleAggregators.Sanity.mergeLastTwoTriples_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isConcaveOnPos_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isSuperadditiveOnPos_elemSym1_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isPosHomog_const_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isAdmissibleTriple_neg",
+      "DualityConcavityMultipleAggregators.Sanity.parallelSum_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.witness_prop10_mm_tau_gap",
+      "DualityConcavityMultipleAggregators.Sanity.witness_theorem4_geomCVaR_four",
+      "DualityConcavityMultipleAggregators.Sanity.elemSymQuot_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.dualityUpper_geomCVaR_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isSymmetric_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isProbSimplex_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.witness_theorem5_balanced_four",
+      "DualityConcavityMultipleAggregators.Sanity.mmTaxMultiple_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.cvar_ones_neg",
+      "DualityConcavityMultipleAggregators.Sanity.dualityLower_geomCVaR_aff",
+      "DualityConcavityMultipleAggregators.Sanity.lEstimator_even_duality_infinite_nonvacuous",
+      "DualityConcavityMultipleAggregators.Sanity.posIdx_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.cvarWeights_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.mm_tau_enterprise_multiple_uniqueness_and_gap_nonvacuous",
+      "DualityConcavityMultipleAggregators.Sanity.isPosMap_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isStrictMonoCoordOnPos_const_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isNonnegVec_zero_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isYieldAggregator_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.balancedDomain_notMem_neg",
+      "DualityConcavityMultipleAggregators.Sanity.lEstimator_odd_support_and_median_uniqueness_nonvacuous",
+      "DualityConcavityMultipleAggregators.Sanity.recipMultipleAgg_ones_aff",
+      "DualityConcavityMultipleAggregators.Sanity.balancedDeviationMean_ones_aff",
+      "DualityConcavityMultipleAggregators.Sanity.survivalFactor_Q3_neg",
+      "DualityConcavityMultipleAggregators.Sanity.posIdx_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.filteredAgg_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.witness_theorem1_even_impossibility",
+      "DualityConcavityMultipleAggregators.Sanity.filteredAgg_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isPosMap_zero_neg",
+      "DualityConcavityMultipleAggregators.Sanity.mergeLastTwoPairs_neg",
+      "DualityConcavityMultipleAggregators.Sanity.recipMultipleAgg_ones_neg",
+      "DualityConcavityMultipleAggregators.Sanity.filteredAM_eval_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isNormalized_two_neg",
+      "DualityConcavityMultipleAggregators.Sanity.witness_lemma1_parallel_recurrence",
+      "DualityConcavityMultipleAggregators.Sanity.isConcaveOnPos_median3_neg",
+      "DualityConcavityMultipleAggregators.Sanity.isSuperadditiveOnPos_const_neg",
+      "DualityConcavityMultipleAggregators.Sanity.elemSym_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.centralElemSymQuot_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.isPosHomog_cvar_aff",
+      "DualityConcavityMultipleAggregators.Sanity.witness_theorem8_zero_slope",
+      "DualityConcavityMultipleAggregators.Sanity.isConcaveYieldAggregator_geomCVaR_aff",
+      "DualityConcavityMultipleAggregators.Sanity.balancedScore_eval_aff",
+      "DualityConcavityMultipleAggregators.Sanity.witness_theorem7_gap_five"
+    ],
+    "nonvacuous_witnesses": 4,
+    "positive_tests": 56,
+    "negative_tests": 46,
+    "errors": []
   },
   "axioms_out": "DualityConcavityMultipleAggregators/axioms.out"
 }

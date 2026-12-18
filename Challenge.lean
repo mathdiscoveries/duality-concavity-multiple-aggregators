@@ -285,15 +285,22 @@ theorem lEstimator_odd_support_and_median_uniqueness {r : ℕ} (hr : 1 ≤ r)
     {w : Fin (2 * r + 1) → ℝ} (hw : IsProbSimplex w) :
     (dualDistortion (lEstimator w) < ⊤ ↔ maxSupportOne w = r + 1) ∧
     (maxSupportOne w = r + 1 ↔
-      0 < w ⟨r, by omega⟩ ∧ ∀ j : Fin (2 * r + 1), r < (j : ℕ) → w j = 0) ∧
+      0 < w ⟨r, Nat.lt_succ_of_le (Nat.le_mul_of_pos_left r (Nat.succ_pos 1))⟩ ∧
+        ∀ j : Fin (2 * r + 1), r < (j : ℕ) → w j = 0) ∧
     (r + 2 ≤ maxSupportOne w → dualityUpper (lEstimator w) = ⊤) ∧
     (maxSupportOne w ≤ r → dualityLower (lEstimator w) = ⊤) ∧
     (maxSupportOne w = r + 1 →
       dualityUpper (lEstimator w) = 1 ∧
-      dualityLower (lEstimator w) = ENNReal.ofReal (((w ⟨r, by omega⟩) ^ 2)⁻¹) ∧
-      dualDistortion (lEstimator w) = ENNReal.ofReal (((w ⟨r, by omega⟩) ^ 2)⁻¹)) ∧
-    (dualDistortion (lEstimator w) = 1 ↔ w = Pi.single (⟨r, by omega⟩ : Fin (2 * r + 1)) 1) ∧
-    ¬ IsConcaveOnPos (lEstimator (Pi.single (⟨r, by omega⟩ : Fin (2 * r + 1)) (1 : ℝ))) := by
+      dualityLower (lEstimator w) = ENNReal.ofReal
+        (((w ⟨r, Nat.lt_succ_of_le (Nat.le_mul_of_pos_left r (Nat.succ_pos 1))⟩) ^ 2)⁻¹) ∧
+      dualDistortion (lEstimator w) = ENNReal.ofReal
+        (((w ⟨r, Nat.lt_succ_of_le (Nat.le_mul_of_pos_left r (Nat.succ_pos 1))⟩) ^ 2)⁻¹)) ∧
+    (dualDistortion (lEstimator w) = 1 ↔
+      w = Pi.single
+        (⟨r, Nat.lt_succ_of_le (Nat.le_mul_of_pos_left r (Nat.succ_pos 1))⟩ : Fin (2 * r + 1)) 1) ∧
+    ¬ IsConcaveOnPos (lEstimator (Pi.single
+      (⟨r, Nat.lt_succ_of_le (Nat.le_mul_of_pos_left r (Nat.succ_pos 1))⟩ : Fin (2 * r + 1))
+      (1 : ℝ))) := by
   sorry
 
 /-- Theorem 9 (`coherent_owa_concavity_and_minimax_duality`, Coherent-OWA Sharp Minimax Duality):
