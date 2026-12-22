@@ -18,12 +18,12 @@ sources:
   - title: "Yield-Multiple Duality Impossibility, L-Estimator Parity Dichotomy, and Breakdown-Optimal Concave Peer-Multiple Aggregators"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators"
+    id: "https://doi.org/10.5281/zenodo.25524906"
     type: paper
-    location: "https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators"
+    location: "https://doi.org/10.5281/zenodo.25524906"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion write-up and archive. Covers all 8 core theorems, 1 classical background lemma, and 2 companion axiomatic propositions (11 of 11 compared declarations in Solution.lean and the audited library use zero sorry, zero native_decide, and standard axioms only, checked locally with the Lean 4 comparator tool against Challenge.lean). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion write-up and archive. Covers all 8 core theorems, 1 classical background lemma, and 2 companion axiomatic propositions (11 of 11 compared declarations in Solution.lean and the audited library use zero sorry, zero native_decide, and standard axioms only, checked locally with the Lean 4 comparator tool against Challenge.lean). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/duality-concavity-multiple-aggregators."
   - title: "Inequalities for Symmetric Functions and Hermitian Matrices"
     authors:
       - "Marvin Marcus"
