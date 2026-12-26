@@ -1,0 +1,3717 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "t1_even_n2_s1_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n2_s2_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n4_s1_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n4_s2_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n4_s3_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n4_s4_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n6_s1_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n6_s2_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n6_s3_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n6_s4_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n6_s5_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n6_s6_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n8_s1_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n8_s2_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n8_s3_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n8_s4_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n8_s5_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n8_s6_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n8_s7_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n8_s8_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s1_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s2_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s3_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s4_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s5_lower",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s6_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s7_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s8_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s9_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t1_even_n10_s10_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_cvar_minimax_r1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_self_recip_r1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_med_nonconcave_r1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n3_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n3_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_cvar_minimax_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_self_recip_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_med_nonconcave_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n5_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n5_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n5_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n5_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_cvar_minimax_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_self_recip_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_med_nonconcave_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n7_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n7_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n7_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n7_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n7_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n7_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_cvar_minimax_r4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_self_recip_r4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_med_nonconcave_r4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n9_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n9_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n9_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n9_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n9_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n9_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n9_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n9_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_cvar_minimax_r5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_self_recip_r5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t2_med_nonconcave_r5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t3_nonanti_n11_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t4_geom_cvar_r1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t4_geom_cvar_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t4_geom_cvar_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t4_geom_cvar_r4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t4_geom_cvar_r5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n3_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n3_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n3_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n4_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n4_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n4_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n5_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n5_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n5_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n5_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n5_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n5_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n5_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n6_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n6_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n6_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n6_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n6_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n6_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n7_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n7_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n7_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n7_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n7_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n7_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n7_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n7_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n7_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n7_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n7_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n8_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n8_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n8_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n8_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n8_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n8_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n8_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n8_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n8_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n9_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n9_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n9_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n9_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n9_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n9_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n9_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n9_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n9_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n9_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n9_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n9_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n9_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n9_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n9_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n10_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n10_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n10_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n10_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n10_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n10_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n10_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n10_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n10_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n10_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n10_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n10_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n11_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n11_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n11_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n11_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n11_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n11_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n11_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n11_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n11_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n11_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n11_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n11_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n11_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n11_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n11_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n11_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n11_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n11_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n11_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n12_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n12_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n12_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n12_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n12_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n12_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n12_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n12_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n12_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n12_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n12_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n12_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n12_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n12_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n12_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n13_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n13_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n13_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n13_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n13_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n13_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n13_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n13_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n13_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n13_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n13_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n13_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n13_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n13_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n13_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n13_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n13_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n13_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n13_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n13_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n13_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n13_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n13_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n14_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n14_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n14_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n14_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n14_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n14_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n14_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n14_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n14_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n14_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n14_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n14_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n14_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n14_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n14_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n14_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n14_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n14_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n15_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n15_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n15_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n15_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n15_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n15_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n15_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n15_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n15_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n15_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n15_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n15_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n15_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n15_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n15_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n15_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n15_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n15_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n15_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n15_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n15_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n15_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n15_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n15_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n15_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n15_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n15_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n16_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n16_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n16_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n16_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n16_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n16_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n16_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n16_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n16_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n16_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n16_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n16_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n16_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n16_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n16_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n16_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n16_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n16_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n16_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n16_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n16_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n17_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n17_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n17_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n17_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n17_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n17_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n17_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n17_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n17_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n17_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n17_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n17_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n17_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n17_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n17_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n17_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n17_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n17_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n17_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n17_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n17_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n17_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n17_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n17_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n17_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n17_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n17_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n17_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n17_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n17_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n17_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n18_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n18_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n18_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n18_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n18_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n18_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n18_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n18_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n18_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n18_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n18_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n18_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n18_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n18_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n18_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n18_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n18_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n18_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n18_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n18_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n18_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n18_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n18_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n18_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n19_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n19_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n19_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n19_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n19_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n19_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n19_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_pos_n19_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n19_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_odd_n19_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_n19_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_odd_zero_n19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B_root_n20_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_Q_even_n20_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t7_gap_even_n20_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B5_selfdual_bracket",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t5_B5_superadd_bracket",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r1_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r1_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r1_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r1_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r1_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r1_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r2_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r2_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r2_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r2_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r2_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r2_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r3_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r3_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r3_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r3_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r3_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r3_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r4_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r4_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r4_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r4_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r4_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r4_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r5_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r5_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r5_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r5_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r5_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r5_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r6_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r6_d2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r6_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r6_d3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_B_half_r6_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t6_Q_half_r6_d4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n2_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n3_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n3_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n4_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n4_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n4_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n5_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n5_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n5_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n5_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n6_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n6_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n6_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n6_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n6_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n7_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n7_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n7_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n7_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n7_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n7_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n8_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n8_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n8_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n8_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n8_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n8_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_rec_n8_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_par_id_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lem1_par_id_2/3_7/4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "def3_infl_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "def3_scale_bound",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_hm_cliff",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_agg_cliff",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_q5_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_m5_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_dQ5_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_dM5_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_dM5_deps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n3_z1_j2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n3_z1_j2_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n4_z1_j2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n4_z1_j3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n4_z1_j2_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n4_z1_j3_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n5_z1_j3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n5_z1_j3_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n5_z2_j3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n5_z2_j3_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n6_z1_j3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n6_z1_j4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n6_z1_j3_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n6_z1_j4_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n6_z2_j3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n6_z2_j4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n6_z2_j3_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n6_z2_j4_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n7_z1_j4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n7_z1_j4_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n7_z2_j4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n7_z2_j4_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n7_z3_j4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n7_z3_j4_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z1_j4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z1_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z1_j4_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z1_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z2_j4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z2_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z2_j4_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z2_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z3_j4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z3_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z3_j4_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n8_z3_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n9_z1_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n9_z1_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n9_z2_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n9_z2_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n9_z3_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n9_z3_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n9_z4_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n9_z4_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z1_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z1_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z1_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z1_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z2_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z2_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z2_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z2_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z3_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z3_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z3_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z3_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z4_j5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z4_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z4_j5_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n10_z4_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z1_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z1_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z2_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z2_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z3_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z3_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z4_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z4_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z5_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n11_z5_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z1_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z1_j7_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z1_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z1_j7_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z2_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z2_j7_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z2_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z2_j7_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z3_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z3_j7_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z3_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z3_j7_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z4_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z4_j7_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z4_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z4_j7_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z5_j6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z5_j7_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z5_j6_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_newton_n12_z5_j7_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_bad_omega4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t8_bad_deriv",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p9_agg",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p9_env_order",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p10_phi0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p10_phit",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p10_gap",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p10_recap_inv",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_q3_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_summands_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_score_positive",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_quadratic_coefficients",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_quadratic_form_at_6/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_quadratic_form_at_3/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_quadratic_form_at_11/6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_quadratic_form_at_19/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_radicand",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_root_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_strict_order",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_outward_bracket",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_b3_bisection_agrees",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_both_attain_c1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_self_dual",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_zero_surv",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "p10_d1",
+      "note": "input_param: firm 1 debt",
+      "raw": "40"
+    },
+    {
+      "key": "p10_d2",
+      "note": "input_param: firm 2 debt",
+      "raw": "80"
+    },
+    {
+      "key": "p10_p1",
+      "note": "input_param: firm 1 equity",
+      "raw": "100"
+    },
+    {
+      "key": "p10_p2",
+      "note": "input_param: firm 2 equity",
+      "raw": "200"
+    },
+    {
+      "key": "p10_x1",
+      "note": "input_param: firm 1 earnings",
+      "raw": "12"
+    },
+    {
+      "key": "p10_x2",
+      "note": "input_param: firm 2 earnings",
+      "raw": "28"
+    },
+    {
+      "key": "p9_v1",
+      "note": "input_param: firm 1 value",
+      "raw": "50"
+    },
+    {
+      "key": "p9_v2",
+      "note": "input_param: firm 2 value",
+      "raw": "120"
+    },
+    {
+      "key": "p9_v3",
+      "note": "input_param: firm 3 value",
+      "raw": "300"
+    },
+    {
+      "key": "p9_x1",
+      "note": "input_param: firm 1 earnings",
+      "raw": "5"
+    },
+    {
+      "key": "p9_x2",
+      "note": "input_param: firm 2 earnings",
+      "raw": "10"
+    },
+    {
+      "key": "p9_x3",
+      "note": "input_param: firm 3 earnings",
+      "raw": "25"
+    },
+    {
+      "key": "t1_nmax",
+      "note": "input_param: maximum even n in Theorem 7 and Table 1",
+      "raw": "10"
+    },
+    {
+      "key": "t57_nmax",
+      "note": "input_param: maximum n verified for survival & gap checks",
+      "raw": "20"
+    },
+    {
+      "key": "t8_ex_E",
+      "note": "input_param: surviving peer earnings in n=5 cliff example",
+      "raw": "10"
+    },
+    {
+      "key": "t8_ex_P",
+      "note": "input_param: equal peer market cap in n=5 cliff example",
+      "raw": "100"
+    },
+    {
+      "key": "t8_nmax",
+      "note": "input_param: maximum n checked for simultaneous-zero slopes",
+      "raw": "12"
+    },
+    {
+      "key": "witness_lines",
+      "note": "input_param: lines in the Section 1 witness box",
+      "raw": "8"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "duality_table_rows": "2 & 0 & $\\infty$ & $2$ & $1$ & $1$ \\\\\n3 & 1 & $4$ & -- & $1$ & $1$ \\\\\n4 & 1 & $\\infty$ & $6$ & $1$ & $1$ \\\\\n5 & 2 & $9$ & -- & $1$ & $1$ \\\\\n6 & 2 & $\\infty$ & $12$ & $1$ & $1$ \\\\\n7 & 3 & $16$ & -- & $1$ & $1$ \\\\\n8 & 3 & $\\infty$ & $20$ & $1$ & $1$ \\\\\n9 & 4 & $25$ & -- & $1$ & $1$ \\\\\n10 & 4 & $\\infty$ & $30$ & $1$ & $1$ \\\\",
+    "survival_table_rows": "$(3, 1)$ & $1/2$ & $1/2$ & $0$ & $0$ \\\\\n$(4, 1)$ & $2/3$ & $\\sqrt{1/3}$ ($[0.5773, 0.5774]$) & $[0.0892, 0.0894]$ & $1/9$ \\\\\n$(5, 1)$ & $3/4$ & $2/3$ & $1/12$ & $17/144$ \\\\\n$(5, 2)$ & $1/3$ & $1/3$ & $0$ & $0$ \\\\\n$(6, 1)$ & $4/5$ & $\\sqrt{1/2}$ ($[0.7071, 0.7072]$) & $[0.0928, 0.0929]$ & $7/50$ \\\\\n$(6, 2)$ & $1/2$ & $\\sqrt{1/6}$ ($[0.4082, 0.4083]$) & $[0.0917, 0.0918]$ & $1/12$ \\\\\n$(7, 1)$ & $5/6$ & $3/4$ & $1/12$ & $19/144$ \\\\\n$(7, 2)$ & $3/5$ & $1/2$ & $1/10$ & $11/100$ \\\\\n$(7, 3)$ & $1/4$ & $1/4$ & $0$ & $0$ \\\\\n$(8, 1)$ & $6/7$ & $\\sqrt{3/5}$ ($[0.7745, 0.7746]$) & $[0.0825, 0.0827]$ & $33/245$ \\\\\n$(8, 2)$ & $2/3$ & $\\sqrt{3/10}$ ($[0.5477, 0.5478]$) & $[0.1188, 0.1190]$ & $13/90$ \\\\\n$(8, 3)$ & $2/5$ & $\\sqrt{1/10}$ ($[0.3162, 0.3163]$) & $[0.0837, 0.0838]$ & $3/50$ \\\\"
+  },
+  "values": {
+    "c1_B4": {
+      "auxiliary": false,
+      "key": "c1_B4",
+      "note": "c_1(B_4)",
+      "ratio": null,
+      "raw": "2/3",
+      "tex": "2/3",
+      "word": null
+    },
+    "c1_B5": {
+      "auxiliary": false,
+      "key": "c1_B5",
+      "note": "c_1(B_5)",
+      "ratio": null,
+      "raw": "3/4",
+      "tex": "3/4",
+      "word": null
+    },
+    "c1_Q4_hi": {
+      "auxiliary": false,
+      "key": "c1_Q4_hi",
+      "note": "upper 4dp bound on 1/sqrt(3)",
+      "ratio": null,
+      "raw": "0.5774",
+      "tex": "0.5774",
+      "word": null
+    },
+    "c1_Q4_lo": {
+      "auxiliary": false,
+      "key": "c1_Q4_lo",
+      "note": "lower 4dp bound on 1/sqrt(3)",
+      "ratio": null,
+      "raw": "0.5773",
+      "tex": "0.5773",
+      "word": null
+    },
+    "c1_Q4_sq": {
+      "auxiliary": false,
+      "key": "c1_Q4_sq",
+      "note": "c_1(Q_4^*)^2",
+      "ratio": null,
+      "raw": "1/3",
+      "tex": "1/3",
+      "word": null
+    },
+    "c1_Q5": {
+      "auxiliary": false,
+      "key": "c1_Q5",
+      "note": "c_1(Q_5^*)",
+      "ratio": null,
+      "raw": "2/3",
+      "tex": "2/3",
+      "word": null
+    },
+    "c2_B5": {
+      "auxiliary": false,
+      "key": "c2_B5",
+      "note": "c_2(B_5) = c_2(Q_5^*) = 1/3",
+      "ratio": null,
+      "raw": "1/3",
+      "tex": "1/3",
+      "word": null
+    },
+    "c2_B6": {
+      "auxiliary": false,
+      "key": "c2_B6",
+      "note": "c_2(B_6)",
+      "ratio": null,
+      "raw": "1/2",
+      "tex": "1/2",
+      "word": null
+    },
+    "c2_Q6_sq": {
+      "auxiliary": false,
+      "key": "c2_Q6_sq",
+      "note": "c_2(Q_6^*)^2",
+      "ratio": null,
+      "raw": "1/6",
+      "tex": "1/6",
+      "word": null
+    },
+    "cvar_n5_dist": {
+      "auxiliary": false,
+      "key": "cvar_n5_dist",
+      "note": "Coherent OWA minimax distortion at n=5",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": null
+    },
+    "cvar_n9_dist": {
+      "auxiliary": false,
+      "key": "cvar_n9_dist",
+      "note": "Coherent OWA minimax distortion at n=9",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": null
+    },
+    "def3_infl": {
+      "auxiliary": false,
+      "key": "def3_infl",
+      "note": "Exact multiple inflation 3434/67",
+      "ratio": null,
+      "raw": "3434/67",
+      "tex": "3434/67",
+      "word": null
+    },
+    "def3_infl_hi": {
+      "auxiliary": false,
+      "key": "def3_infl_hi",
+      "note": "3434/67 rounded up to 4 decimals",
+      "ratio": null,
+      "raw": "51.2538",
+      "tex": "51.2538",
+      "word": null
+    },
+    "def3_infl_lo": {
+      "auxiliary": false,
+      "key": "def3_infl_lo",
+      "note": "3434/67 rounded down to 4 decimals",
+      "ratio": null,
+      "raw": "51.2537",
+      "tex": "51.2537",
+      "word": null
+    },
+    "def3_t": {
+      "auxiliary": false,
+      "key": "def3_t",
+      "note": "Heterogeneous survivor low yield t = 1/100",
+      "ratio": null,
+      "raw": "1/100",
+      "tex": "1/100",
+      "word": null
+    },
+    "gap_5_1": {
+      "auxiliary": false,
+      "key": "gap_5_1",
+      "note": "c_1(B_5) - c_1(Q_5^*) = 1/12",
+      "ratio": null,
+      "raw": "1/12",
+      "tex": "1/12",
+      "word": null
+    },
+    "gap_sq_4_1": {
+      "auxiliary": false,
+      "key": "gap_sq_4_1",
+      "note": "c_1(B_4)^2 - c_1(Q_4^*)^2 = 1/9",
+      "ratio": null,
+      "raw": "1/9",
+      "tex": "1/9",
+      "word": null
+    },
+    "gap_sq_6_2": {
+      "auxiliary": false,
+      "key": "gap_sq_6_2",
+      "note": "c_2(B_6)^2 - c_2(Q_6^*)^2 = 1/12",
+      "ratio": null,
+      "raw": "1/12",
+      "tex": "1/12",
+      "word": null
+    },
+    "gc_n10_dist": {
+      "auxiliary": false,
+      "key": "gc_n10_dist",
+      "note": "Geom-CVaR distortion at n=10",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "gc_n4_dist": {
+      "auxiliary": false,
+      "key": "gc_n4_dist",
+      "note": "Geom-CVaR distortion at n=4",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "gc_n6_dist": {
+      "auxiliary": false,
+      "key": "gc_n6_dist",
+      "note": "Geom-CVaR distortion at n=6",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "lem1_rec_checks": {
+      "auxiliary": false,
+      "key": "lem1_rec_checks",
+      "note": "Nonbase (n, k) parallel-sum recurrence checks for n = 2..8",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "n3_b3_123_hi": {
+      "auxiliary": false,
+      "key": "n3_b3_123_hi",
+      "note": "Outward upper bound for B_3(1,2,3)",
+      "ratio": null,
+      "raw": "1.8490",
+      "tex": "1.8490",
+      "word": null
+    },
+    "n3_b3_123_lo": {
+      "auxiliary": false,
+      "key": "n3_b3_123_lo",
+      "note": "Outward lower bound for B_3(1,2,3)",
+      "ratio": null,
+      "raw": "1.8489",
+      "tex": "1.8489",
+      "word": null
+    },
+    "n3_b3_radicand": {
+      "auxiliary": false,
+      "key": "n3_b3_radicand",
+      "note": "Radicand in B_3(1,2,3) = (3 + sqrt(39))/5",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "n3_b3_score_at_q3": {
+      "auxiliary": false,
+      "key": "n3_b3_score_at_q3",
+      "note": "B_3 score sum at t = Q_3^*(1,2,3)",
+      "ratio": null,
+      "raw": "7/396",
+      "tex": "7/396",
+      "word": null
+    },
+    "n3_b3_term1": {
+      "auxiliary": false,
+      "key": "n3_b3_term1",
+      "note": "h(1/t) at t = 11/6",
+      "ratio": null,
+      "raw": "-5/11",
+      "tex": "-5/11",
+      "word": null
+    },
+    "n3_b3_term2": {
+      "auxiliary": false,
+      "key": "n3_b3_term2",
+      "note": "h(2/t) at t = 11/6",
+      "ratio": null,
+      "raw": "1/12",
+      "tex": "1/12",
+      "word": null
+    },
+    "n3_b3_term3": {
+      "auxiliary": false,
+      "key": "n3_b3_term3",
+      "note": "h(3/t) at t = 11/6",
+      "ratio": null,
+      "raw": "7/18",
+      "tex": "7/18",
+      "word": null
+    },
+    "n3_q3_123": {
+      "auxiliary": false,
+      "key": "n3_q3_123",
+      "note": "Q_3^*(1,2,3) = 11/6",
+      "ratio": null,
+      "raw": "11/6",
+      "tex": "11/6",
+      "word": null
+    },
+    "p10_d1": {
+      "auxiliary": false,
+      "key": "p10_d1",
+      "note": "input_param: firm 1 debt",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "p10_d2": {
+      "auxiliary": false,
+      "key": "p10_d2",
+      "note": "input_param: firm 2 debt",
+      "ratio": null,
+      "raw": "80",
+      "tex": "80",
+      "word": "eighty"
+    },
+    "p10_gap": {
+      "auxiliary": false,
+      "key": "p10_gap",
+      "note": "Exact gap Phi_0 - Phi_{1/4} = 3/4",
+      "ratio": null,
+      "raw": "3/4",
+      "tex": "3/4",
+      "word": null
+    },
+    "p10_p1": {
+      "auxiliary": false,
+      "key": "p10_p1",
+      "note": "input_param: firm 1 equity",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "p10_p2": {
+      "auxiliary": false,
+      "key": "p10_p2",
+      "note": "input_param: firm 2 equity",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": "two hundred"
+    },
+    "p10_phi0": {
+      "auxiliary": false,
+      "key": "p10_phi0",
+      "note": "Gross equity-plus-debt multiple Phi_0 = 21/2",
+      "ratio": null,
+      "raw": "21/2",
+      "tex": "21/2",
+      "word": null
+    },
+    "p10_phit": {
+      "auxiliary": false,
+      "key": "p10_phit",
+      "note": "MM(1/4) enterprise multiple Phi_{1/4} = 39/4",
+      "ratio": null,
+      "raw": "39/4",
+      "tex": "39/4",
+      "word": null
+    },
+    "p10_tau": {
+      "auxiliary": false,
+      "key": "p10_tau",
+      "note": "Example corporate tax rate tau = 1/4",
+      "ratio": null,
+      "raw": "1/4",
+      "tex": "1/4",
+      "word": null
+    },
+    "p10_x1": {
+      "auxiliary": false,
+      "key": "p10_x1",
+      "note": "input_param: firm 1 earnings",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "p10_x2": {
+      "auxiliary": false,
+      "key": "p10_x2",
+      "note": "input_param: firm 2 earnings",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "p9_agg": {
+      "auxiliary": false,
+      "key": "p9_agg",
+      "note": "Aggregate ratio sum V / sum X = 47/4",
+      "ratio": null,
+      "raw": "47/4",
+      "tex": "47/4",
+      "word": null
+    },
+    "p9_hi": {
+      "auxiliary": false,
+      "key": "p9_hi",
+      "note": "Upper 3-firm merge envelope rho^2 * agg",
+      "ratio": null,
+      "raw": "1175/36",
+      "tex": "1175/36",
+      "word": null
+    },
+    "p9_lo": {
+      "auxiliary": false,
+      "key": "p9_lo",
+      "note": "Lower 3-firm merge envelope rho^-2 * agg",
+      "ratio": null,
+      "raw": "423/100",
+      "tex": "423/100",
+      "word": null
+    },
+    "p9_rho": {
+      "auxiliary": false,
+      "key": "p9_rho",
+      "note": "Example merge distortion rho = 5/3",
+      "ratio": null,
+      "raw": "5/3",
+      "tex": "5/3",
+      "word": null
+    },
+    "p9_v1": {
+      "auxiliary": false,
+      "key": "p9_v1",
+      "note": "input_param: firm 1 value",
+      "ratio": null,
+      "raw": "50",
+      "tex": "50",
+      "word": "fifty"
+    },
+    "p9_v2": {
+      "auxiliary": false,
+      "key": "p9_v2",
+      "note": "input_param: firm 2 value",
+      "ratio": null,
+      "raw": "120",
+      "tex": "120",
+      "word": "one hundred twenty"
+    },
+    "p9_v3": {
+      "auxiliary": false,
+      "key": "p9_v3",
+      "note": "input_param: firm 3 value",
+      "ratio": null,
+      "raw": "300",
+      "tex": "300",
+      "word": "three hundred"
+    },
+    "p9_x1": {
+      "auxiliary": false,
+      "key": "p9_x1",
+      "note": "input_param: firm 1 earnings",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "p9_x2": {
+      "auxiliary": false,
+      "key": "p9_x2",
+      "note": "input_param: firm 2 earnings",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "p9_x3": {
+      "auxiliary": false,
+      "key": "p9_x3",
+      "note": "input_param: firm 3 earnings",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "t1_even_cases": {
+      "auxiliary": false,
+      "key": "t1_even_cases",
+      "note": "Even-n support cases verified in Theorem 7",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "t1_nmax": {
+      "auxiliary": false,
+      "key": "t1_nmax",
+      "note": "input_param: maximum even n in Theorem 7 and Table 1",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "t2_odd_dims": {
+      "auxiliary": false,
+      "key": "t2_odd_dims",
+      "note": "Odd dimensions verified in Theorems 8-9",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "t57_nmax": {
+      "auxiliary": false,
+      "key": "t57_nmax",
+      "note": "input_param: maximum n verified for survival & gap checks",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "t57_pairs_checked": {
+      "auxiliary": false,
+      "key": "t57_pairs_checked",
+      "note": "Admissible (n, k) pairs verified for n = 3..20",
+      "ratio": null,
+      "raw": "90",
+      "tex": "90",
+      "word": "ninety"
+    },
+    "t8_bad_dQ_hi": {
+      "auxiliary": false,
+      "key": "t8_bad_dQ_hi",
+      "note": "Upper 4dp bound on -9/(4 sqrt(2))",
+      "ratio": null,
+      "raw": "-1.5909",
+      "tex": "-1.5909",
+      "word": null
+    },
+    "t8_bad_dQ_lo": {
+      "auxiliary": false,
+      "key": "t8_bad_dQ_lo",
+      "note": "Lower 4dp bound on -9/(4 sqrt(2))",
+      "ratio": null,
+      "raw": "-1.5910",
+      "tex": "-1.5910",
+      "word": null
+    },
+    "t8_bad_deriv_ratio": {
+      "auxiliary": false,
+      "key": "t8_bad_deriv_ratio",
+      "note": "d(e_3/e_1)/dy_4 at (4, -1, -1, 0)",
+      "ratio": null,
+      "raw": "-9/2",
+      "tex": "-9/2",
+      "word": null
+    },
+    "t8_bad_e1": {
+      "auxiliary": false,
+      "key": "t8_bad_e1",
+      "note": "e_1(4, -1, -1, 0)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": null
+    },
+    "t8_bad_e3": {
+      "auxiliary": false,
+      "key": "t8_bad_e3",
+      "note": "e_3(4, -1, -1, 0)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": null
+    },
+    "t8_cliff_ratio": {
+      "auxiliary": false,
+      "key": "t8_cliff_ratio",
+      "note": "Exact (n-1)/n cliff ratio at n=5",
+      "ratio": null,
+      "raw": "4/5",
+      "tex": "4/5",
+      "word": null
+    },
+    "t8_dM5_deps": {
+      "auxiliary": false,
+      "key": "t8_dM5_deps",
+      "note": "dM_5^*/dE_5 at zero crossing",
+      "ratio": null,
+      "raw": "-5/4",
+      "tex": "-5/4",
+      "word": null
+    },
+    "t8_dM5_zero": {
+      "auxiliary": false,
+      "key": "t8_dM5_zero",
+      "note": "dM_5^*/dy_5 at zero crossing",
+      "ratio": null,
+      "raw": "-125",
+      "tex": "-125",
+      "word": null
+    },
+    "t8_dQ5_zero": {
+      "auxiliary": false,
+      "key": "t8_dQ5_zero",
+      "note": "dQ_5^*/dy_5 at zero crossing",
+      "ratio": null,
+      "raw": "5/9",
+      "tex": "5/9",
+      "word": null
+    },
+    "t8_ex_E": {
+      "auxiliary": false,
+      "key": "t8_ex_E",
+      "note": "input_param: surviving peer earnings in n=5 cliff example",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "t8_ex_P": {
+      "auxiliary": false,
+      "key": "t8_ex_P",
+      "note": "input_param: equal peer market cap in n=5 cliff example",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "t8_hm_minus": {
+      "auxiliary": false,
+      "key": "t8_hm_minus",
+      "note": "M_HM^+ limit as eps -> 0- at n=5",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": null
+    },
+    "t8_hm_plus": {
+      "auxiliary": false,
+      "key": "t8_hm_plus",
+      "note": "M_HM^+ limit as eps -> 0+ at n=5",
+      "ratio": null,
+      "raw": "25/2",
+      "tex": "25/2",
+      "word": null
+    },
+    "t8_m5_zero": {
+      "auxiliary": false,
+      "key": "t8_m5_zero",
+      "note": "M_5^* = 1/Q_5^* at zero crossing",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": null
+    },
+    "t8_nmax": {
+      "auxiliary": false,
+      "key": "t8_nmax",
+      "note": "input_param: maximum n checked for simultaneous-zero slopes",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "t8_q5_zero": {
+      "auxiliary": false,
+      "key": "t8_q5_zero",
+      "note": "Q_5^* at (1/10,1/10,1/10,1/10,0)",
+      "ratio": null,
+      "raw": "1/15",
+      "tex": "1/15",
+      "word": null
+    },
+    "t8_slope_checks": {
+      "auxiliary": false,
+      "key": "t8_slope_checks",
+      "note": "Simultaneous-zero positive slope checks for n = 3..12",
+      "ratio": null,
+      "raw": "90",
+      "tex": "90",
+      "word": "ninety"
+    },
+    "total_checks": {
+      "auxiliary": false,
+      "key": "total_checks",
+      "note": "Total exact assertions executed by compute.py",
+      "ratio": null,
+      "raw": "586",
+      "tex": "586",
+      "word": "five hundred eighty-six"
+    },
+    "witness_lines": {
+      "auxiliary": false,
+      "key": "witness_lines",
+      "note": "input_param: lines in the Section 1 witness box",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "witness_prod": {
+      "auxiliary": false,
+      "key": "witness_prod",
+      "note": "Witness box Q_5^*(y)*Q_5^*(y^-1)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": null
+    },
+    "witness_surv": {
+      "auxiliary": false,
+      "key": "witness_surv",
+      "note": "Witness box Q_5^*(1,1,1,1,0)",
+      "ratio": null,
+      "raw": "2/3",
+      "tex": "2/3",
+      "word": null
+    }
+  }
+}
